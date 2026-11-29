@@ -1,11 +1,11 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 166,
+  "n": 167,
   "suWins": 113,
-  "suLosses": 53,
+  "suLosses": 54,
   "atsWins": 83,
-  "atsLosses": 76,
+  "atsLosses": 77,
   "atsPushes": 7,
   "confidenceBuckets": [
     {
@@ -45,12 +45,12 @@
       "bucket": "65-70",
       "min": 65,
       "max": 70,
-      "n": 21,
+      "n": 22,
       "suWins": 16,
-      "suLosses": 5,
-      "suWinPct": 0.7619047619047619,
-      "avgPredictedProb": 67.49714615276953,
-      "actualWinRate": 0.7619047619047619
+      "suLosses": 6,
+      "suWinPct": 0.7272727272727273,
+      "avgPredictedProb": 67.46318938062616,
+      "actualWinRate": 0.7272727272727273
     },
     {
       "bucket": "70-75",
@@ -169,6 +169,18 @@
       "atsWinPct": 0.45
     },
     {
+      "key": "AFC West",
+      "label": "AFC West",
+      "n": 19,
+      "suWins": 15,
+      "suLosses": 4,
+      "suWinPct": 0.7894736842105263,
+      "atsWins": 13,
+      "atsLosses": 6,
+      "atsPushes": 0,
+      "atsWinPct": 0.6842105263157895
+    },
+    {
       "key": "AFC East",
       "label": "AFC East",
       "n": 18,
@@ -179,18 +191,6 @@
       "atsLosses": 7,
       "atsPushes": 1,
       "atsWinPct": 0.5882352941176471
-    },
-    {
-      "key": "AFC West",
-      "label": "AFC West",
-      "n": 18,
-      "suWins": 15,
-      "suLosses": 3,
-      "suWinPct": 0.8333333333333334,
-      "atsWins": 13,
-      "atsLosses": 5,
-      "atsPushes": 0,
-      "atsWinPct": 0.7222222222222222
     },
     {
       "key": "NFC East",
@@ -221,14 +221,14 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 165,
+      "n": 166,
       "suWins": 113,
-      "suLosses": 52,
-      "suWinPct": 0.6848484848484848,
+      "suLosses": 53,
+      "suWinPct": 0.6807228915662651,
       "atsWins": 83,
-      "atsLosses": 75,
+      "atsLosses": 76,
       "atsPushes": 7,
-      "atsWinPct": 0.5253164556962026
+      "atsWinPct": 0.5220125786163522
     },
     {
       "key": "underdog",
@@ -271,14 +271,14 @@
     {
       "key": "away",
       "label": "Picked away team",
-      "n": 62,
+      "n": 63,
       "suWins": 43,
-      "suLosses": 19,
-      "suWinPct": 0.6935483870967742,
+      "suLosses": 20,
+      "suWinPct": 0.6825396825396826,
       "atsWins": 35,
-      "atsLosses": 25,
+      "atsLosses": 26,
       "atsPushes": 2,
-      "atsWinPct": 0.5833333333333334
+      "atsWinPct": 0.5737704918032787
     }
   ],
   "weekLog": [
@@ -1677,8 +1677,8 @@
     {
       "columnId": "2026-week-w12",
       "label": "Week 12",
-      "runningSU": "113-53",
-      "runningATS": "83-77",
+      "runningSU": "113-54",
+      "runningATS": "83-78",
       "games": [
         {
           "gameId": 3483466621,
@@ -1711,6 +1711,14 @@
           "confidence": 61.066287038975716,
           "result": "Buffalo Bills 13-10 Kansas City Chiefs",
           "correct": true
+        },
+        {
+          "gameId": 1666818629,
+          "matchup": "Denver Broncos @ Pittsburgh Steelers",
+          "pick": "Denver Broncos",
+          "confidence": 66.7500971656155,
+          "result": "Pittsburgh Steelers 27-5 Denver Broncos",
+          "correct": false
         }
       ]
     }
