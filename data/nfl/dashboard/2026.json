@@ -1,11 +1,11 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 177,
+  "n": 178,
   "suWins": 121,
-  "suLosses": 56,
+  "suLosses": 57,
   "atsWins": 89,
-  "atsLosses": 81,
+  "atsLosses": 82,
   "atsPushes": 7,
   "confidenceBuckets": [
     {
@@ -34,12 +34,12 @@
       "bucket": "60-65",
       "min": 60,
       "max": 65,
-      "n": 48,
+      "n": 49,
       "suWins": 32,
-      "suLosses": 16,
-      "suWinPct": 0.6666666666666666,
-      "avgPredictedProb": 62.26449406686169,
-      "actualWinRate": 0.6666666666666666
+      "suLosses": 17,
+      "suWinPct": 0.6530612244897959,
+      "avgPredictedProb": 62.28555493487334,
+      "actualWinRate": 0.6530612244897959
     },
     {
       "bucket": "65-70",
@@ -207,28 +207,28 @@
     {
       "key": "NFC South",
       "label": "NFC South",
-      "n": 13,
+      "n": 14,
       "suWins": 6,
-      "suLosses": 7,
-      "suWinPct": 0.46153846153846156,
+      "suLosses": 8,
+      "suWinPct": 0.42857142857142855,
       "atsWins": 4,
-      "atsLosses": 9,
+      "atsLosses": 10,
       "atsPushes": 0,
-      "atsWinPct": 0.3076923076923077
+      "atsWinPct": 0.2857142857142857
     }
   ],
   "byFavoriteUnderdog": [
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 176,
+      "n": 177,
       "suWins": 121,
-      "suLosses": 55,
-      "suWinPct": 0.6875,
+      "suLosses": 56,
+      "suWinPct": 0.6836158192090396,
       "atsWins": 89,
-      "atsLosses": 80,
+      "atsLosses": 81,
       "atsPushes": 7,
-      "atsWinPct": 0.5266272189349113
+      "atsWinPct": 0.5235294117647059
     },
     {
       "key": "underdog",
@@ -247,14 +247,14 @@
     {
       "key": "home",
       "label": "Picked home team",
-      "n": 100,
+      "n": 101,
       "suWins": 67,
-      "suLosses": 33,
-      "suWinPct": 0.67,
+      "suLosses": 34,
+      "suWinPct": 0.6633663366336634,
       "atsWins": 46,
-      "atsLosses": 50,
+      "atsLosses": 51,
       "atsPushes": 4,
-      "atsWinPct": 0.4791666666666667
+      "atsWinPct": 0.4742268041237113
     },
     {
       "key": "neutral",
@@ -1677,8 +1677,8 @@
     {
       "columnId": "2026-week-w12",
       "label": "Week 12",
-      "runningSU": "121-56",
-      "runningATS": "89-82",
+      "runningSU": "121-57",
+      "runningATS": "89-83",
       "games": [
         {
           "gameId": 3483466621,
@@ -1798,6 +1798,14 @@
           "pick": "Cleveland Browns",
           "confidence": 71.24609790377569,
           "result": "Cleveland Browns 13-16 Las Vegas Raiders",
+          "correct": false
+        },
+        {
+          "gameId": 3946685517,
+          "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
+          "pick": "Tampa Bay Buccaneers",
+          "confidence": 63.296476599432296,
+          "result": "Tampa Bay Buccaneers 20-38 Carolina Panthers",
           "correct": false
         }
       ]
