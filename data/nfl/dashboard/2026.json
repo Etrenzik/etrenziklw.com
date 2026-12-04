@@ -1,23 +1,23 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 178,
+  "n": 179,
   "suWins": 121,
-  "suLosses": 57,
+  "suLosses": 58,
   "atsWins": 89,
-  "atsLosses": 82,
+  "atsLosses": 83,
   "atsPushes": 7,
   "confidenceBuckets": [
     {
       "bucket": "50-55",
       "min": 50,
       "max": 55,
-      "n": 13,
+      "n": 14,
       "suWins": 6,
-      "suLosses": 7,
-      "suWinPct": 0.46153846153846156,
-      "avgPredictedProb": 53.55159454316594,
-      "actualWinRate": 0.46153846153846156
+      "suLosses": 8,
+      "suWinPct": 0.42857142857142855,
+      "avgPredictedProb": 53.57388047047438,
+      "actualWinRate": 0.42857142857142855
     },
     {
       "bucket": "55-60",
@@ -123,14 +123,14 @@
     {
       "key": "NFC West",
       "label": "NFC West",
-      "n": 31,
+      "n": 32,
       "suWins": 20,
-      "suLosses": 11,
-      "suWinPct": 0.6451612903225806,
+      "suLosses": 12,
+      "suWinPct": 0.625,
       "atsWins": 16,
-      "atsLosses": 13,
+      "atsLosses": 14,
       "atsPushes": 2,
-      "atsWinPct": 0.5517241379310345
+      "atsWinPct": 0.5333333333333333
     },
     {
       "key": "NFC North",
@@ -221,14 +221,14 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 177,
+      "n": 178,
       "suWins": 121,
-      "suLosses": 56,
-      "suWinPct": 0.6836158192090396,
+      "suLosses": 57,
+      "suWinPct": 0.6797752808988764,
       "atsWins": 89,
-      "atsLosses": 81,
+      "atsLosses": 82,
       "atsPushes": 7,
-      "atsWinPct": 0.5235294117647059
+      "atsWinPct": 0.52046783625731
     },
     {
       "key": "underdog",
@@ -247,14 +247,14 @@
     {
       "key": "home",
       "label": "Picked home team",
-      "n": 101,
+      "n": 102,
       "suWins": 67,
-      "suLosses": 34,
-      "suWinPct": 0.6633663366336634,
+      "suLosses": 35,
+      "suWinPct": 0.6568627450980392,
       "atsWins": 46,
-      "atsLosses": 51,
+      "atsLosses": 52,
       "atsPushes": 4,
-      "atsWinPct": 0.4742268041237113
+      "atsWinPct": 0.46938775510204084
     },
     {
       "key": "neutral",
@@ -1806,6 +1806,22 @@
           "pick": "Tampa Bay Buccaneers",
           "confidence": 63.296476599432296,
           "result": "Tampa Bay Buccaneers 20-38 Carolina Panthers",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "columnId": "2026-week-w13",
+      "label": "Week 13",
+      "runningSU": "121-58",
+      "runningATS": "89-84",
+      "games": [
+        {
+          "gameId": 1560026087,
+          "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+          "pick": "Los Angeles Rams",
+          "confidence": 53.863597525484096,
+          "result": "Los Angeles Rams 10-17 Kansas City Chiefs",
           "correct": false
         }
       ]
