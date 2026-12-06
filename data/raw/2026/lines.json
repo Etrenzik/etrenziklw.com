@@ -968,6 +968,17 @@
     }
   ],
   [
+    401862844,
+    {
+      "gameId": 401862844,
+      "homeTeam": "Army",
+      "awayTeam": "Navy",
+      "spread": 1.5,
+      "overUnder": 38.5,
+      "provider": "DraftKings"
+    }
+  ],
+  [
     401867912,
     {
       "gameId": 401867912,
@@ -997,17 +1008,6 @@
       "awayTeam": "Texas",
       "spread": -5.5,
       "overUnder": 54.5,
-      "provider": "DraftKings"
-    }
-  ],
-  [
-    401862844,
-    {
-      "gameId": 401862844,
-      "homeTeam": "Army",
-      "awayTeam": "Navy",
-      "spread": 1.5,
-      "overUnder": 40.5,
       "provider": "DraftKings"
     }
   ],
@@ -15950,6 +15950,17 @@
     }
   ],
   [
+    401858318,
+    {
+      "gameId": 401858318,
+      "homeTeam": "Miami",
+      "awayTeam": "Wake Forest",
+      "spread": 3,
+      "overUnder": 58.5,
+      "provider": "DraftKings"
+    }
+  ],
+  [
     401866695,
     {
       "gameId": 401866695,
@@ -15968,17 +15979,6 @@
       "awayTeam": "Sacred Heart",
       "spread": 3,
       "overUnder": 46.5,
-      "provider": "DraftKings"
-    }
-  ],
-  [
-    401858318,
-    {
-      "gameId": 401858318,
-      "homeTeam": "Miami",
-      "awayTeam": "Wake Forest",
-      "spread": 3,
-      "overUnder": 58.5,
       "provider": "DraftKings"
     }
   ],
@@ -16956,7 +16956,7 @@
       "gameId": 401869545,
       "homeTeam": "Georgia",
       "awayTeam": "Texas",
-      "spread": 8.5,
+      "spread": 7.5,
       "overUnder": 43.5,
       "provider": "DraftKings"
     }
@@ -16980,6 +16980,17 @@
       "awayTeam": "Grambling",
       "spread": 2.5,
       "overUnder": 60.5,
+      "provider": "DraftKings"
+    }
+  ],
+  [
+    401869532,
+    {
+      "gameId": 401869532,
+      "homeTeam": "UTSA",
+      "awayTeam": "North Texas",
+      "spread": 4.5,
+      "overUnder": 57.5,
       "provider": "DraftKings"
     }
   ],
@@ -17035,17 +17046,6 @@
       "awayTeam": "Illinois State",
       "spread": 3,
       "overUnder": 53.5,
-      "provider": "DraftKings"
-    }
-  ],
-  [
-    401869532,
-    {
-      "gameId": 401869532,
-      "homeTeam": "UTSA",
-      "awayTeam": "North Texas",
-      "spread": 4.5,
-      "overUnder": 57.5,
       "provider": "DraftKings"
     }
   ],
@@ -17121,8 +17121,8 @@
       "gameId": 401869536,
       "homeTeam": "Buffalo",
       "awayTeam": "Toledo",
-      "spread": -7.5,
-      "overUnder": 49.5,
+      "spread": -8,
+      "overUnder": 49,
       "provider": "Bovada"
     }
   ],
@@ -17133,7 +17133,7 @@
       "homeTeam": "Indiana",
       "awayTeam": "UCLA",
       "spread": 14,
-      "overUnder": 38,
+      "overUnder": 41,
       "provider": "Bovada"
     }
   ],
@@ -17166,7 +17166,7 @@
       "homeTeam": "Mercer",
       "awayTeam": "North Dakota",
       "spread": -6.5,
-      "overUnder": 56.5,
+      "overUnder": 55.5,
       "provider": "DraftKings"
     }
   ],
@@ -17176,7 +17176,7 @@
       "gameId": 401934110,
       "homeTeam": "Youngstown State",
       "awayTeam": "Tennessee Tech",
-      "spread": 11.5,
+      "spread": 12.5,
       "overUnder": 62.5,
       "provider": "DraftKings"
     }
@@ -17188,29 +17188,7 @@
       "homeTeam": "Lamar",
       "awayTeam": "Austin Peay",
       "spread": -1.5,
-      "overUnder": 55.5,
-      "provider": "DraftKings"
-    }
-  ],
-  [
-    401934107,
-    {
-      "gameId": 401934107,
-      "homeTeam": "South Dakota State",
-      "awayTeam": "Weber State",
-      "spread": 21,
-      "overUnder": 62.5,
-      "provider": "DraftKings"
-    }
-  ],
-  [
-    401934106,
-    {
-      "gameId": 401934106,
-      "homeTeam": "Tarleton State",
-      "awayTeam": "Montana",
-      "spread": 7,
-      "overUnder": 68.5,
+      "overUnder": 56.5,
       "provider": "DraftKings"
     }
   ],
@@ -17221,7 +17199,29 @@
       "homeTeam": "South Dakota",
       "awayTeam": "Northern Arizona",
       "spread": 7.5,
-      "overUnder": 58.5,
+      "overUnder": 60.5,
+      "provider": "DraftKings"
+    }
+  ],
+  [
+    401934106,
+    {
+      "gameId": 401934106,
+      "homeTeam": "Tarleton State",
+      "awayTeam": "Montana",
+      "spread": 7,
+      "overUnder": 70.5,
+      "provider": "DraftKings"
+    }
+  ],
+  [
+    401934107,
+    {
+      "gameId": 401934107,
+      "homeTeam": "South Dakota State",
+      "awayTeam": "Weber State",
+      "spread": 20.5,
+      "overUnder": 61.5,
       "provider": "DraftKings"
     }
   ],
@@ -17231,8 +17231,19 @@
       "gameId": 401934105,
       "homeTeam": "Montana State",
       "awayTeam": "Harvard",
-      "spread": 19.5,
+      "spread": 20.5,
       "overUnder": 55.5,
+      "provider": "DraftKings"
+    }
+  ],
+  [
+    401872642,
+    {
+      "gameId": 401872642,
+      "homeTeam": "Prairie View A&M",
+      "awayTeam": "Alabama A&M",
+      "spread": 1.5,
+      "overUnder": 50.5,
       "provider": "DraftKings"
     }
   ],
@@ -17244,17 +17255,6 @@
       "awayTeam": "Lehigh",
       "spread": 17.5,
       "overUnder": 50.5,
-      "provider": "DraftKings"
-    }
-  ],
-  [
-    401872642,
-    {
-      "gameId": 401872642,
-      "homeTeam": "Prairie View A&M",
-      "awayTeam": "Alabama A&M",
-      "spread": 1.5,
-      "overUnder": 48.5,
       "provider": "DraftKings"
     }
   ]
