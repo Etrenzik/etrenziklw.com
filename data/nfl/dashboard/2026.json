@@ -1,10 +1,10 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 191,
-  "suWins": 128,
+  "n": 192,
+  "suWins": 129,
   "suLosses": 63,
-  "atsWins": 96,
+  "atsWins": 97,
   "atsLosses": 88,
   "atsPushes": 7,
   "confidenceBuckets": [
@@ -45,12 +45,12 @@
       "bucket": "65-70",
       "min": 65,
       "max": 70,
-      "n": 25,
-      "suWins": 18,
+      "n": 26,
+      "suWins": 19,
       "suLosses": 7,
-      "suWinPct": 0.72,
-      "avgPredictedProb": 67.52870645695755,
-      "actualWinRate": 0.72
+      "suWinPct": 0.7307692307692307,
+      "avgPredictedProb": 67.59009032942546,
+      "actualWinRate": 0.7307692307692307
     },
     {
       "bucket": "70-75",
@@ -123,14 +123,14 @@
     {
       "key": "NFC West",
       "label": "NFC West",
-      "n": 33,
-      "suWins": 21,
+      "n": 34,
+      "suWins": 22,
       "suLosses": 12,
-      "suWinPct": 0.6363636363636364,
-      "atsWins": 17,
+      "suWinPct": 0.6470588235294118,
+      "atsWins": 18,
       "atsLosses": 14,
       "atsPushes": 2,
-      "atsWinPct": 0.5483870967741935
+      "atsWinPct": 0.5625
     },
     {
       "key": "NFC North",
@@ -221,14 +221,14 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 190,
-      "suWins": 128,
+      "n": 191,
+      "suWins": 129,
       "suLosses": 62,
-      "suWinPct": 0.6736842105263158,
-      "atsWins": 96,
+      "suWinPct": 0.675392670157068,
+      "atsWins": 97,
       "atsLosses": 87,
       "atsPushes": 7,
-      "atsWinPct": 0.5245901639344263
+      "atsWinPct": 0.5271739130434783
     },
     {
       "key": "underdog",
@@ -247,14 +247,14 @@
     {
       "key": "home",
       "label": "Picked home team",
-      "n": 106,
-      "suWins": 71,
+      "n": 107,
+      "suWins": 72,
       "suLosses": 35,
-      "suWinPct": 0.6698113207547169,
-      "atsWins": 50,
+      "suWinPct": 0.6728971962616822,
+      "atsWins": 51,
       "atsLosses": 52,
       "atsPushes": 4,
-      "atsWinPct": 0.49019607843137253
+      "atsWinPct": 0.49514563106796117
     },
     {
       "key": "neutral",
@@ -1813,8 +1813,8 @@
     {
       "columnId": "2026-week-w13",
       "label": "Week 13",
-      "runningSU": "128-63",
-      "runningATS": "96-89",
+      "runningSU": "129-63",
+      "runningATS": "97-89",
       "games": [
         {
           "gameId": 1560026087,
@@ -1919,6 +1919,14 @@
           "confidence": 62.08526620740127,
           "result": "Pittsburgh Steelers 13-10 Houston Texans",
           "correct": false
+        },
+        {
+          "gameId": 3761169662,
+          "matchup": "Dallas Cowboys @ Seattle Seahawks",
+          "pick": "Seattle Seahawks",
+          "confidence": 69.12468714112327,
+          "result": "Seattle Seahawks 36-10 Dallas Cowboys",
+          "correct": true
         }
       ]
     }
