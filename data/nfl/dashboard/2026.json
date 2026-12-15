@@ -1,10 +1,10 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 206,
-  "suWins": 138,
+  "n": 207,
+  "suWins": 139,
   "suLosses": 68,
-  "atsWins": 102,
+  "atsWins": 103,
   "atsLosses": 97,
   "atsPushes": 7,
   "confidenceBuckets": [
@@ -45,12 +45,12 @@
       "bucket": "65-70",
       "min": 65,
       "max": 70,
-      "n": 28,
-      "suWins": 21,
+      "n": 29,
+      "suWins": 22,
       "suLosses": 7,
-      "suWinPct": 0.75,
-      "avgPredictedProb": 67.59517744587629,
-      "actualWinRate": 0.75
+      "suWinPct": 0.7586206896551724,
+      "avgPredictedProb": 67.65563818116945,
+      "actualWinRate": 0.7586206896551724
     },
     {
       "bucket": "70-75",
@@ -159,14 +159,14 @@
     {
       "key": "AFC South",
       "label": "AFC South",
-      "n": 24,
-      "suWins": 13,
+      "n": 25,
+      "suWins": 14,
       "suLosses": 11,
-      "suWinPct": 0.5416666666666666,
-      "atsWins": 10,
+      "suWinPct": 0.56,
+      "atsWins": 11,
       "atsLosses": 14,
       "atsPushes": 0,
-      "atsWinPct": 0.4166666666666667
+      "atsWinPct": 0.44
     },
     {
       "key": "AFC West",
@@ -221,14 +221,14 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 205,
-      "suWins": 138,
+      "n": 206,
+      "suWins": 139,
       "suLosses": 67,
-      "suWinPct": 0.6731707317073171,
-      "atsWins": 102,
+      "suWinPct": 0.6747572815533981,
+      "atsWins": 103,
       "atsLosses": 96,
       "atsPushes": 7,
-      "atsWinPct": 0.5151515151515151
+      "atsWinPct": 0.5175879396984925
     },
     {
       "key": "underdog",
@@ -247,14 +247,14 @@
     {
       "key": "home",
       "label": "Picked home team",
-      "n": 115,
-      "suWins": 77,
+      "n": 116,
+      "suWins": 78,
       "suLosses": 38,
-      "suWinPct": 0.6695652173913044,
-      "atsWins": 55,
+      "suWinPct": 0.6724137931034483,
+      "atsWins": 56,
       "atsLosses": 56,
       "atsPushes": 4,
-      "atsWinPct": 0.4954954954954955
+      "atsWinPct": 0.5
     },
     {
       "key": "neutral",
@@ -1933,8 +1933,8 @@
     {
       "columnId": "2026-week-w14",
       "label": "Week 14",
-      "runningSU": "138-68",
-      "runningATS": "102-98",
+      "runningSU": "139-68",
+      "runningATS": "103-98",
       "games": [
         {
           "gameId": 2399709622,
@@ -2046,6 +2046,14 @@
           "pick": "Buffalo Bills",
           "confidence": 62.56642850753342,
           "result": "Green Bay Packers 37-40 Buffalo Bills",
+          "correct": true
+        },
+        {
+          "gameId": 2358589643,
+          "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+          "pick": "Jacksonville Jaguars",
+          "confidence": 69.34853876937814,
+          "result": "Jacksonville Jaguars 27-9 Pittsburgh Steelers",
           "correct": true
         }
       ]
