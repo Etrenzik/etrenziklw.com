@@ -1,10 +1,10 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 207,
-  "suWins": 139,
+  "n": 208,
+  "suWins": 140,
   "suLosses": 68,
-  "atsWins": 103,
+  "atsWins": 104,
   "atsLosses": 97,
   "atsPushes": 7,
   "confidenceBuckets": [
@@ -78,12 +78,12 @@
       "bucket": "80-85",
       "min": 80,
       "max": 85,
-      "n": 14,
-      "suWins": 12,
+      "n": 15,
+      "suWins": 13,
       "suLosses": 2,
-      "suWinPct": 0.8571428571428571,
-      "avgPredictedProb": 82.05392083626772,
-      "actualWinRate": 0.8571428571428571
+      "suWinPct": 0.8666666666666667,
+      "avgPredictedProb": 82.06027114178725,
+      "actualWinRate": 0.8666666666666667
     },
     {
       "bucket": "85-90",
@@ -123,14 +123,14 @@
     {
       "key": "NFC West",
       "label": "NFC West",
-      "n": 36,
-      "suWins": 24,
+      "n": 37,
+      "suWins": 25,
       "suLosses": 12,
-      "suWinPct": 0.6666666666666666,
-      "atsWins": 20,
+      "suWinPct": 0.6756756756756757,
+      "atsWins": 21,
       "atsLosses": 14,
       "atsPushes": 2,
-      "atsWinPct": 0.5882352941176471
+      "atsWinPct": 0.6
     },
     {
       "key": "NFC North",
@@ -221,14 +221,14 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 206,
-      "suWins": 139,
+      "n": 207,
+      "suWins": 140,
       "suLosses": 67,
-      "suWinPct": 0.6747572815533981,
-      "atsWins": 103,
+      "suWinPct": 0.6763285024154589,
+      "atsWins": 104,
       "atsLosses": 96,
       "atsPushes": 7,
-      "atsWinPct": 0.5175879396984925
+      "atsWinPct": 0.52
     },
     {
       "key": "underdog",
@@ -271,14 +271,14 @@
     {
       "key": "away",
       "label": "Picked away team",
-      "n": 82,
-      "suWins": 54,
+      "n": 83,
+      "suWins": 55,
       "suLosses": 28,
-      "suWinPct": 0.6585365853658537,
-      "atsWins": 42,
+      "suWinPct": 0.6626506024096386,
+      "atsWins": 43,
       "atsLosses": 38,
       "atsPushes": 2,
-      "atsWinPct": 0.525
+      "atsWinPct": 0.5308641975308642
     }
   ],
   "weekLog": [
@@ -2054,6 +2054,22 @@
           "pick": "Jacksonville Jaguars",
           "confidence": 69.34853876937814,
           "result": "Jacksonville Jaguars 27-9 Pittsburgh Steelers",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "columnId": "2026-week-w15",
+      "label": "Week 15",
+      "runningSU": "140-68",
+      "runningATS": "104-98",
+      "games": [
+        {
+          "gameId": 3022196393,
+          "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+          "pick": "San Francisco 49ers",
+          "confidence": 82.14917541906065,
+          "result": "Los Angeles Chargers 21-31 San Francisco 49ers",
           "correct": true
         }
       ]
