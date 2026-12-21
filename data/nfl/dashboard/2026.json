@@ -1,67 +1,67 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 210,
-  "suWins": 142,
-  "suLosses": 68,
-  "atsWins": 105,
-  "atsLosses": 98,
+  "n": 221,
+  "suWins": 148,
+  "suLosses": 73,
+  "atsWins": 110,
+  "atsLosses": 104,
   "atsPushes": 7,
   "confidenceBuckets": [
     {
       "bucket": "50-55",
       "min": 50,
       "max": 55,
-      "n": 14,
-      "suWins": 6,
+      "n": 15,
+      "suWins": 7,
       "suLosses": 8,
-      "suWinPct": 0.42857142857142855,
-      "avgPredictedProb": 53.57388047047438,
-      "actualWinRate": 0.42857142857142855
+      "suWinPct": 0.4666666666666667,
+      "avgPredictedProb": 53.38310109447337,
+      "actualWinRate": 0.4666666666666667
     },
     {
       "bucket": "55-60",
       "min": 55,
       "max": 60,
-      "n": 35,
-      "suWins": 20,
-      "suLosses": 15,
-      "suWinPct": 0.5714285714285714,
-      "avgPredictedProb": 58.104867959308955,
-      "actualWinRate": 0.5714285714285714
+      "n": 38,
+      "suWins": 21,
+      "suLosses": 17,
+      "suWinPct": 0.5526315789473685,
+      "avgPredictedProb": 58.11372681045899,
+      "actualWinRate": 0.5526315789473685
     },
     {
       "bucket": "60-65",
       "min": 60,
       "max": 65,
-      "n": 59,
-      "suWins": 37,
-      "suLosses": 22,
-      "suWinPct": 0.6271186440677966,
-      "avgPredictedProb": 62.33760761379595,
-      "actualWinRate": 0.6271186440677966
+      "n": 61,
+      "suWins": 38,
+      "suLosses": 23,
+      "suWinPct": 0.6229508196721312,
+      "avgPredictedProb": 62.38205412875169,
+      "actualWinRate": 0.6229508196721312
     },
     {
       "bucket": "65-70",
       "min": 65,
       "max": 70,
-      "n": 29,
-      "suWins": 22,
-      "suLosses": 7,
-      "suWinPct": 0.7586206896551724,
-      "avgPredictedProb": 67.65563818116945,
-      "actualWinRate": 0.7586206896551724
+      "n": 31,
+      "suWins": 23,
+      "suLosses": 8,
+      "suWinPct": 0.7419354838709677,
+      "avgPredictedProb": 67.62207159898993,
+      "actualWinRate": 0.7419354838709677
     },
     {
       "bucket": "70-75",
       "min": 70,
       "max": 75,
-      "n": 28,
-      "suWins": 21,
-      "suLosses": 7,
-      "suWinPct": 0.75,
-      "avgPredictedProb": 72.86270235909906,
-      "actualWinRate": 0.75
+      "n": 30,
+      "suWins": 22,
+      "suLosses": 8,
+      "suWinPct": 0.7333333333333333,
+      "avgPredictedProb": 72.89906131956431,
+      "actualWinRate": 0.7333333333333333
     },
     {
       "bucket": "75-80",
@@ -89,12 +89,12 @@
       "bucket": "85-90",
       "min": 85,
       "max": 90,
-      "n": 7,
-      "suWins": 6,
+      "n": 8,
+      "suWins": 7,
       "suLosses": 1,
-      "suWinPct": 0.8571428571428571,
-      "avgPredictedProb": 86.87498857219973,
-      "actualWinRate": 0.8571428571428571
+      "suWinPct": 0.875,
+      "avgPredictedProb": 86.97279083958418,
+      "actualWinRate": 0.875
     },
     {
       "bucket": "90-95",
@@ -123,112 +123,112 @@
     {
       "key": "NFC West",
       "label": "NFC West",
-      "n": 38,
-      "suWins": 26,
+      "n": 39,
+      "suWins": 27,
       "suLosses": 12,
-      "suWinPct": 0.6842105263157895,
-      "atsWins": 21,
+      "suWinPct": 0.6923076923076923,
+      "atsWins": 22,
       "atsLosses": 15,
       "atsPushes": 2,
-      "atsWinPct": 0.5833333333333334
+      "atsWinPct": 0.5945945945945946
     },
     {
       "key": "NFC North",
       "label": "NFC North",
-      "n": 36,
-      "suWins": 31,
-      "suLosses": 5,
-      "suWinPct": 0.8611111111111112,
-      "atsWins": 19,
-      "atsLosses": 15,
+      "n": 38,
+      "suWins": 32,
+      "suLosses": 6,
+      "suWinPct": 0.8421052631578947,
+      "atsWins": 20,
+      "atsLosses": 16,
       "atsPushes": 2,
-      "atsWinPct": 0.5588235294117647
+      "atsWinPct": 0.5555555555555556
     },
     {
       "key": "AFC North",
       "label": "AFC North",
-      "n": 28,
+      "n": 29,
       "suWins": 17,
-      "suLosses": 11,
-      "suWinPct": 0.6071428571428571,
+      "suLosses": 12,
+      "suWinPct": 0.5862068965517241,
       "atsWins": 13,
-      "atsLosses": 13,
+      "atsLosses": 14,
       "atsPushes": 2,
-      "atsWinPct": 0.5
+      "atsWinPct": 0.48148148148148145
     },
     {
       "key": "AFC South",
       "label": "AFC South",
-      "n": 25,
-      "suWins": 14,
-      "suLosses": 11,
-      "suWinPct": 0.56,
-      "atsWins": 11,
-      "atsLosses": 14,
+      "n": 27,
+      "suWins": 15,
+      "suLosses": 12,
+      "suWinPct": 0.5555555555555556,
+      "atsWins": 12,
+      "atsLosses": 15,
       "atsPushes": 0,
-      "atsWinPct": 0.44
+      "atsWinPct": 0.4444444444444444
     },
     {
       "key": "AFC East",
       "label": "AFC East",
-      "n": 23,
-      "suWins": 18,
+      "n": 24,
+      "suWins": 19,
       "suLosses": 5,
-      "suWinPct": 0.782608695652174,
-      "atsWins": 14,
+      "suWinPct": 0.7916666666666666,
+      "atsWins": 15,
       "atsLosses": 8,
       "atsPushes": 1,
-      "atsWinPct": 0.6363636363636364
+      "atsWinPct": 0.6521739130434783
     },
     {
       "key": "AFC West",
       "label": "AFC West",
-      "n": 23,
-      "suWins": 17,
+      "n": 24,
+      "suWins": 18,
       "suLosses": 6,
-      "suWinPct": 0.7391304347826086,
+      "suWinPct": 0.75,
       "atsWins": 14,
-      "atsLosses": 9,
+      "atsLosses": 10,
       "atsPushes": 0,
-      "atsWinPct": 0.6086956521739131
+      "atsWinPct": 0.5833333333333334
     },
     {
       "key": "NFC East",
       "label": "NFC East",
-      "n": 21,
-      "suWins": 11,
-      "suLosses": 10,
-      "suWinPct": 0.5238095238095238,
-      "atsWins": 7,
-      "atsLosses": 14,
+      "n": 23,
+      "suWins": 12,
+      "suLosses": 11,
+      "suWinPct": 0.5217391304347826,
+      "atsWins": 8,
+      "atsLosses": 15,
       "atsPushes": 0,
-      "atsWinPct": 0.3333333333333333
+      "atsWinPct": 0.34782608695652173
     },
     {
       "key": "NFC South",
       "label": "NFC South",
-      "n": 16,
+      "n": 17,
       "suWins": 8,
-      "suLosses": 8,
-      "suWinPct": 0.5,
+      "suLosses": 9,
+      "suWinPct": 0.47058823529411764,
       "atsWins": 6,
-      "atsLosses": 10,
+      "atsLosses": 11,
       "atsPushes": 0,
-      "atsWinPct": 0.375
+      "atsWinPct": 0.35294117647058826
     }
   ],
   "byFavoriteUnderdog": [
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 209,
-      "suWins": 142,
-      "suLosses": 67,
-      "suWinPct": 0.6794258373205742,
-      "atsWins": 105,
-      "atsLosses": 97,
+      "n": 220,
+      "suWins": 148,
+      "suLosses": 72,
+      "suWinPct": 0.6727272727272727,
+      "atsWins": 110,
+      "atsLosses": 103,
       "atsPushes": 7,
-      "atsWinPct": 0.5198019801980198
+      "atsWinPct": 0.5164319248826291
     },
     {
       "key": "underdog",
@@ -247,14 +247,14 @@
     {
       "key": "home",
       "label": "Picked home team",
-      "n": 117,
-      "suWins": 79,
-      "suLosses": 38,
-      "suWinPct": 0.6752136752136753,
-      "atsWins": 57,
-      "atsLosses": 56,
+      "n": 125,
+      "suWins": 83,
+      "suLosses": 42,
+      "suWinPct": 0.664,
+      "atsWins": 61,
+      "atsLosses": 60,
       "atsPushes": 4,
-      "atsWinPct": 0.504424778761062
+      "atsWinPct": 0.5041322314049587
     },
     {
       "key": "neutral",
@@ -271,14 +271,14 @@
     {
       "key": "away",
       "label": "Picked away team",
-      "n": 84,
-      "suWins": 56,
-      "suLosses": 28,
+      "n": 87,
+      "suWins": 58,
+      "suLosses": 29,
       "suWinPct": 0.6666666666666666,
-      "atsWins": 43,
-      "atsLosses": 39,
+      "atsWins": 44,
+      "atsLosses": 41,
       "atsPushes": 2,
-      "atsWinPct": 0.524390243902439
+      "atsWinPct": 0.5176470588235295
     }
   ],
   "weekLog": [
@@ -2061,8 +2061,8 @@
     {
       "columnId": "2026-week-w15",
       "label": "Week 15",
-      "runningSU": "142-68",
-      "runningATS": "105-99",
+      "runningSU": "148-73",
+      "runningATS": "110-106",
       "games": [
         {
           "gameId": 3022196393,
@@ -2087,6 +2087,102 @@
           "confidence": 61.468479765113834,
           "result": "Buffalo Bills 34-28 Chicago Bears",
           "correct": true
+        },
+        {
+          "gameId": 2179750126,
+          "matchup": "Cincinnati Bengals @ Carolina Panthers",
+          "pick": "Cincinnati Bengals",
+          "confidence": 64.11945718774415,
+          "result": "Carolina Panthers 45-20 Cincinnati Bengals",
+          "correct": false
+        },
+        {
+          "gameId": 1124434428,
+          "matchup": "Miami Dolphins @ Green Bay Packers",
+          "pick": "Green Bay Packers",
+          "confidence": 87.65740671127533,
+          "result": "Green Bay Packers 28-7 Miami Dolphins",
+          "correct": true
+        },
+        {
+          "gameId": 1513920009,
+          "matchup": "Jacksonville Jaguars @ Houston Texans",
+          "pick": "Houston Texans",
+          "confidence": 58.663397698257505,
+          "result": "Houston Texans 10-16 Jacksonville Jaguars",
+          "correct": false
+        },
+        {
+          "gameId": 2250987270,
+          "matchup": "Cleveland Browns @ New York Giants",
+          "pick": "New York Giants",
+          "confidence": 56.44755355106509,
+          "result": "New York Giants 21-13 Cleveland Browns",
+          "correct": true
+        },
+        {
+          "gameId": 2805826620,
+          "matchup": "Baltimore Ravens @ Pittsburgh Steelers",
+          "pick": "Pittsburgh Steelers",
+          "confidence": 59.1982530613812,
+          "result": "Pittsburgh Steelers 13-13 Baltimore Ravens",
+          "correct": null
+        },
+        {
+          "gameId": 1077510275,
+          "matchup": "New Orleans Saints @ Tampa Bay Buccaneers",
+          "pick": "Tampa Bay Buccaneers",
+          "confidence": 71.88170503172692,
+          "result": "Tampa Bay Buccaneers 20-32 New Orleans Saints",
+          "correct": false
+        },
+        {
+          "gameId": 413803304,
+          "matchup": "Indianapolis Colts @ Tennessee Titans",
+          "pick": "Tennessee Titans",
+          "confidence": 50.71218983045921,
+          "result": "Tennessee Titans 20-14 Indianapolis Colts",
+          "correct": true
+        },
+        {
+          "gameId": 4130111292,
+          "matchup": "Atlanta Falcons @ Washington Commanders",
+          "pick": "Washington Commanders",
+          "confidence": 69.2025650031927,
+          "result": "Washington Commanders 21-22 Atlanta Falcons",
+          "correct": false
+        },
+        {
+          "gameId": 1241953073,
+          "matchup": "New York Jets @ Arizona Cardinals",
+          "pick": "New York Jets",
+          "confidence": 63.26699545214791,
+          "result": "Arizona Cardinals 14-35 New York Jets",
+          "correct": true
+        },
+        {
+          "gameId": 1322010646,
+          "matchup": "Dallas Cowboys @ Los Angeles Rams",
+          "pick": "Los Angeles Rams",
+          "confidence": 65.06814731158119,
+          "result": "Los Angeles Rams 30-23 Dallas Cowboys",
+          "correct": true
+        },
+        {
+          "gameId": 3269565885,
+          "matchup": "Denver Broncos @ Las Vegas Raiders",
+          "pick": "Denver Broncos",
+          "confidence": 74.93446850042913,
+          "result": "Las Vegas Raiders 30-31 Denver Broncos",
+          "correct": true
+        },
+        {
+          "gameId": 2708398771,
+          "matchup": "Detroit Lions @ Minnesota Vikings",
+          "pick": "Minnesota Vikings",
+          "confidence": 59.5402889723057,
+          "result": "Minnesota Vikings 24-27 Detroit Lions",
+          "correct": false
         }
       ]
     }
