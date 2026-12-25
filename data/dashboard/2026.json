@@ -1,10 +1,10 @@
 {
   "league": "cfb",
   "season": 2026,
-  "n": 920,
-  "suWins": 716,
+  "n": 922,
+  "suWins": 718,
   "suLosses": 204,
-  "atsWins": 464,
+  "atsWins": 466,
   "atsLosses": 442,
   "atsPushes": 14,
   "confidenceBuckets": [
@@ -12,12 +12,12 @@
       "bucket": "50-55",
       "min": 50,
       "max": 55,
-      "n": 48,
-      "suWins": 23,
+      "n": 49,
+      "suWins": 24,
       "suLosses": 25,
-      "suWinPct": 0.4791666666666667,
-      "avgPredictedProb": 52.82391834961819,
-      "actualWinRate": 0.4791666666666667
+      "suWinPct": 0.4897959183673469,
+      "avgPredictedProb": 52.85615436502179,
+      "actualWinRate": 0.4897959183673469
     },
     {
       "bucket": "55-60",
@@ -56,12 +56,12 @@
       "bucket": "70-75",
       "min": 70,
       "max": 75,
-      "n": 84,
-      "suWins": 65,
+      "n": 85,
+      "suWins": 66,
       "suLosses": 19,
-      "suWinPct": 0.7738095238095238,
-      "avgPredictedProb": 72.06237775816332,
-      "actualWinRate": 0.7738095238095238
+      "suWinPct": 0.7764705882352941,
+      "avgPredictedProb": 72.04550615503331,
+      "actualWinRate": 0.7764705882352941
     },
     {
       "bucket": "75-80",
@@ -104,7 +104,7 @@
       "suWins": 111,
       "suLosses": 8,
       "suWinPct": 0.9327731092436975,
-      "avgPredictedProb": 92.78535546357094,
+      "avgPredictedProb": 92.78535546357097,
       "actualWinRate": 0.9327731092436975
     },
     {
@@ -207,14 +207,14 @@
     {
       "key": "Mountain West",
       "label": "Mountain West",
-      "n": 63,
-      "suWins": 52,
+      "n": 65,
+      "suWins": 54,
       "suLosses": 11,
-      "suWinPct": 0.8253968253968254,
-      "atsWins": 34,
+      "suWinPct": 0.8307692307692308,
+      "atsWins": 36,
       "atsLosses": 29,
       "atsPushes": 0,
-      "atsWinPct": 0.5396825396825397
+      "atsWinPct": 0.5538461538461539
     },
     {
       "key": "Conference USA",
@@ -269,14 +269,14 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 918,
-      "suWins": 715,
+      "n": 920,
+      "suWins": 717,
       "suLosses": 203,
-      "suWinPct": 0.7788671023965141,
-      "atsWins": 463,
+      "suWinPct": 0.7793478260869565,
+      "atsWins": 465,
       "atsLosses": 441,
       "atsPushes": 14,
-      "atsWinPct": 0.5121681415929203
+      "atsWinPct": 0.5132450331125827
     },
     {
       "key": "underdog",
@@ -295,14 +295,14 @@
     {
       "key": "neutral",
       "label": "Neutral site",
-      "n": 29,
-      "suWins": 21,
+      "n": 31,
+      "suWins": 23,
       "suLosses": 8,
-      "suWinPct": 0.7241379310344828,
-      "atsWins": 11,
+      "suWinPct": 0.7419354838709677,
+      "atsWins": 13,
       "atsLosses": 18,
       "atsPushes": 0,
-      "atsWinPct": 0.3793103448275862
+      "atsWinPct": 0.41935483870967744
     },
     {
       "key": "home",
@@ -425,14 +425,6 @@
           "correct": true
         },
         {
-          "gameId": 401864424,
-          "matchup": "Merrimack @ Delaware",
-          "pick": "Delaware",
-          "confidence": 93.82391455111161,
-          "result": "Delaware 42-7 Merrimack",
-          "correct": true
-        },
-        {
           "gameId": 401856767,
           "matchup": "Bethune-Cookman @ UCF",
           "pick": "UCF",
@@ -446,6 +438,14 @@
           "pick": "Wake Forest",
           "confidence": 96.49672226922445,
           "result": "Wake Forest 38-16 Akron",
+          "correct": true
+        },
+        {
+          "gameId": 401864424,
+          "matchup": "Merrimack @ Delaware",
+          "pick": "Delaware",
+          "confidence": 93.82391455111161,
+          "result": "Delaware 42-7 Merrimack",
           "correct": true
         },
         {
@@ -473,19 +473,19 @@
           "correct": true
         },
         {
-          "gameId": 401858424,
-          "matchup": "UAB @ Illinois",
-          "pick": "Illinois",
-          "confidence": 94.71942325968115,
-          "result": "Illinois 42-23 UAB",
-          "correct": true
-        },
-        {
           "gameId": 401856768,
           "matchup": "Idaho @ Utah",
           "pick": "Utah",
           "confidence": 95.0437409236968,
           "result": "Utah 66-14 Idaho",
+          "correct": true
+        },
+        {
+          "gameId": 401858424,
+          "matchup": "UAB @ Illinois",
+          "pick": "Illinois",
+          "confidence": 94.71942325968115,
+          "result": "Illinois 42-23 UAB",
           "correct": true
         },
         {
@@ -497,14 +497,6 @@
           "correct": false
         },
         {
-          "gameId": 401866623,
-          "matchup": "North Carolina A&T @ Georgia State",
-          "pick": "Georgia State",
-          "confidence": 92.76026163089122,
-          "result": "Georgia State 59-10 North Carolina A&T",
-          "correct": true
-        },
-        {
           "gameId": 401858435,
           "matchup": "Indiana State @ Purdue",
           "pick": "Purdue",
@@ -513,11 +505,11 @@
           "correct": true
         },
         {
-          "gameId": 401856664,
-          "matchup": "UTEP @ Oklahoma",
-          "pick": "Oklahoma",
-          "confidence": 99.18081545685553,
-          "result": "Oklahoma 51-0 UTEP",
+          "gameId": 401866623,
+          "matchup": "North Carolina A&T @ Georgia State",
+          "pick": "Georgia State",
+          "confidence": 92.76026163089122,
+          "result": "Georgia State 59-10 North Carolina A&T",
           "correct": true
         },
         {
@@ -529,19 +521,19 @@
           "correct": true
         },
         {
+          "gameId": 401856664,
+          "matchup": "UTEP @ Oklahoma",
+          "pick": "Oklahoma",
+          "confidence": 99.18081545685553,
+          "result": "Oklahoma 51-0 UTEP",
+          "correct": true
+        },
+        {
           "gameId": 401856769,
           "matchup": "Long Island University @ Kansas",
           "pick": "Kansas",
           "confidence": 95.37692416726807,
           "result": "Kansas 51-6 Long Island University",
-          "correct": true
-        },
-        {
-          "gameId": 401858206,
-          "matchup": "Miami @ Stanford",
-          "pick": "Miami",
-          "confidence": 94.288793858432,
-          "result": "Stanford 6-45 Miami",
           "correct": true
         },
         {
@@ -553,12 +545,28 @@
           "correct": true
         },
         {
-          "gameId": 401858208,
-          "matchup": "New Hampshire @ Syracuse",
-          "pick": "Syracuse",
-          "confidence": 94.46311901544242,
-          "result": "Syracuse 66-3 New Hampshire",
+          "gameId": 401858206,
+          "matchup": "Miami @ Stanford",
+          "pick": "Miami",
+          "confidence": 94.288793858432,
+          "result": "Stanford 6-45 Miami",
           "correct": true
+        },
+        {
+          "gameId": 401869960,
+          "matchup": "Liberty @ James Madison",
+          "pick": "James Madison",
+          "confidence": 66.10533453017096,
+          "result": "James Madison 20-13 Liberty",
+          "correct": true
+        },
+        {
+          "gameId": 401866410,
+          "matchup": "Tarleton State @ Bowling Green",
+          "pick": "Bowling Green",
+          "confidence": 57.468071750231395,
+          "result": "Bowling Green 13-20 Tarleton State",
+          "correct": false
         },
         {
           "gameId": 401856780,
@@ -574,38 +582,6 @@
           "pick": "UConn",
           "confidence": 87.81302206190557,
           "result": "UConn 56-7 Lafayette",
-          "correct": true
-        },
-        {
-          "gameId": 401866410,
-          "matchup": "Tarleton State @ Bowling Green",
-          "pick": "Bowling Green",
-          "confidence": 57.468071750231395,
-          "result": "Bowling Green 13-20 Tarleton State",
-          "correct": false
-        },
-        {
-          "gameId": 401858425,
-          "matchup": "North Texas @ Indiana",
-          "pick": "Indiana",
-          "confidence": 97.81262664118816,
-          "result": "Indiana 52-16 North Texas",
-          "correct": true
-        },
-        {
-          "gameId": 401858430,
-          "matchup": "Ohio @ Nebraska",
-          "pick": "Nebraska",
-          "confidence": 93.49574633648392,
-          "result": "Nebraska 49-21 Ohio",
-          "correct": true
-        },
-        {
-          "gameId": 401869960,
-          "matchup": "Liberty @ James Madison",
-          "pick": "James Madison",
-          "confidence": 66.10533453017096,
-          "result": "James Madison 20-13 Liberty",
           "correct": true
         },
         {
@@ -625,6 +601,14 @@
           "correct": true
         },
         {
+          "gameId": 401858208,
+          "matchup": "New Hampshire @ Syracuse",
+          "pick": "Syracuse",
+          "confidence": 94.46311901544242,
+          "result": "Syracuse 66-3 New Hampshire",
+          "correct": true
+        },
+        {
           "gameId": 401862701,
           "matchup": "Bryant @ Army",
           "pick": "Army",
@@ -633,11 +617,19 @@
           "correct": true
         },
         {
-          "gameId": 401858207,
-          "matchup": "Miami (OH) @ Pittsburgh",
-          "pick": "Pittsburgh",
-          "confidence": 85.31727941397484,
-          "result": "Pittsburgh 59-14 Miami (OH)",
+          "gameId": 401858430,
+          "matchup": "Ohio @ Nebraska",
+          "pick": "Nebraska",
+          "confidence": 93.49574633648392,
+          "result": "Nebraska 49-21 Ohio",
+          "correct": true
+        },
+        {
+          "gameId": 401858425,
+          "matchup": "North Texas @ Indiana",
+          "pick": "Indiana",
+          "confidence": 97.81262664118816,
+          "result": "Indiana 52-16 North Texas",
           "correct": true
         },
         {
@@ -646,6 +638,14 @@
           "pick": "Ohio State",
           "confidence": 99.7248457728998,
           "result": "Ohio State 56-3 Ball State",
+          "correct": true
+        },
+        {
+          "gameId": 401858207,
+          "matchup": "Miami (OH) @ Pittsburgh",
+          "pick": "Pittsburgh",
+          "confidence": 85.31727941397484,
+          "result": "Pittsburgh 59-14 Miami (OH)",
           "correct": true
         },
         {
@@ -697,51 +697,11 @@
           "correct": true
         },
         {
-          "gameId": 401862696,
-          "matchup": "Towson @ Navy",
-          "pick": "Navy",
-          "confidence": 93.55980779375959,
-          "result": "Navy 42-15 Towson",
-          "correct": true
-        },
-        {
-          "gameId": 401858434,
-          "matchup": "Marshall @ Penn State",
-          "pick": "Penn State",
-          "confidence": 93.5757877612618,
-          "result": "Penn State 45-0 Marshall",
-          "correct": true
-        },
-        {
-          "gameId": 401856667,
-          "matchup": "Texas State @ Texas",
-          "pick": "Texas",
-          "confidence": 95.07264666686413,
-          "result": "Texas 59-7 Texas State",
-          "correct": true
-        },
-        {
-          "gameId": 401856636,
-          "matchup": "Baylor @ Auburn",
-          "pick": "Auburn",
-          "confidence": 67.98502850417245,
-          "result": "Auburn 17-16 Baylor",
-          "correct": true
-        },
-        {
           "gameId": 401856777,
           "matchup": "Boston College @ Cincinnati",
           "pick": "Cincinnati",
           "confidence": 72.61585530589497,
           "result": "Cincinnati 34-15 Boston College",
-          "correct": true
-        },
-        {
-          "gameId": 401856666,
-          "matchup": "Furman @ Tennessee",
-          "pick": "Tennessee",
-          "confidence": 95.75218653323915,
-          "result": "Tennessee 56-9 Furman",
           "correct": true
         },
         {
@@ -753,12 +713,44 @@
           "correct": true
         },
         {
+          "gameId": 401856636,
+          "matchup": "Baylor @ Auburn",
+          "pick": "Auburn",
+          "confidence": 67.98502850417245,
+          "result": "Auburn 17-16 Baylor",
+          "correct": true
+        },
+        {
+          "gameId": 401856666,
+          "matchup": "Furman @ Tennessee",
+          "pick": "Tennessee",
+          "confidence": 95.75218653323915,
+          "result": "Tennessee 56-9 Furman",
+          "correct": true
+        },
+        {
           "gameId": 401862694,
           "matchup": "The Citadel @ Charlotte",
           "pick": "Charlotte",
           "confidence": 88.6328613228365,
           "result": "Charlotte 41-43 The Citadel",
           "correct": false
+        },
+        {
+          "gameId": 401856667,
+          "matchup": "Texas State @ Texas",
+          "pick": "Texas",
+          "confidence": 95.07264666686413,
+          "result": "Texas 59-7 Texas State",
+          "correct": true
+        },
+        {
+          "gameId": 401862700,
+          "matchup": "UT Rio Grande Valley @ UTSA",
+          "pick": "UTSA",
+          "confidence": 92.93774578855454,
+          "result": "UTSA 45-16 UT Rio Grande Valley",
+          "correct": true
         },
         {
           "gameId": 401866627,
@@ -769,11 +761,19 @@
           "correct": true
         },
         {
-          "gameId": 401862700,
-          "matchup": "UT Rio Grande Valley @ UTSA",
-          "pick": "UTSA",
-          "confidence": 92.93774578855454,
-          "result": "UTSA 45-16 UT Rio Grande Valley",
+          "gameId": 401858434,
+          "matchup": "Marshall @ Penn State",
+          "pick": "Penn State",
+          "confidence": 93.5757877612618,
+          "result": "Penn State 45-0 Marshall",
+          "correct": true
+        },
+        {
+          "gameId": 401862696,
+          "matchup": "Towson @ Navy",
+          "pick": "Navy",
+          "confidence": 93.55980779375959,
+          "result": "Navy 42-15 Towson",
           "correct": true
         },
         {
@@ -825,14 +825,6 @@
           "correct": true
         },
         {
-          "gameId": 401860878,
-          "matchup": "Wyoming @ Colorado State",
-          "pick": "Colorado State",
-          "confidence": 58.39517055391803,
-          "result": "Colorado State 35-13 Wyoming",
-          "correct": true
-        },
-        {
           "gameId": 401867973,
           "matchup": "Norfolk State @ Old Dominion",
           "pick": "Old Dominion",
@@ -841,35 +833,19 @@
           "correct": true
         },
         {
-          "gameId": 401856770,
-          "matchup": "Abilene Christian @ Texas Tech",
-          "pick": "Texas Tech",
-          "confidence": 95.64234593263818,
-          "result": "Texas Tech 33-10 Abilene Christian",
+          "gameId": 401860878,
+          "matchup": "Wyoming @ Colorado State",
+          "pick": "Colorado State",
+          "confidence": 58.39517055391803,
+          "result": "Colorado State 35-13 Wyoming",
           "correct": true
         },
         {
-          "gameId": 401867866,
-          "matchup": "Murray State @ Middle Tennessee",
-          "pick": "Middle Tennessee",
-          "confidence": 90.87585477918934,
-          "result": "Middle Tennessee 38-14 Murray State",
-          "correct": true
-        },
-        {
-          "gameId": 401862695,
-          "matchup": "Arkansas State @ Memphis",
-          "pick": "Memphis",
-          "confidence": 79.77266977784883,
-          "result": "Memphis 42-24 Arkansas State",
-          "correct": true
-        },
-        {
-          "gameId": 401868316,
-          "matchup": "SE Louisiana @ South Alabama",
-          "pick": "South Alabama",
-          "confidence": 81.72403970085166,
-          "result": "South Alabama 39-14 SE Louisiana",
+          "gameId": 401856668,
+          "matchup": "Missouri State @ Texas A&M",
+          "pick": "Texas A&M",
+          "confidence": 98.21220263860035,
+          "result": "Texas A&M 50-0 Missouri State",
           "correct": true
         },
         {
@@ -878,6 +854,22 @@
           "pick": "Jacksonville State",
           "confidence": 90.05354249646976,
           "result": "Jacksonville State 49-7 Eastern Kentucky",
+          "correct": true
+        },
+        {
+          "gameId": 401870763,
+          "matchup": "Sam Houston @ Troy",
+          "pick": "Troy",
+          "confidence": 86.0284307402546,
+          "result": "Troy 24-21 Sam Houston",
+          "correct": true
+        },
+        {
+          "gameId": 401862699,
+          "matchup": "Florida International @ South Florida",
+          "pick": "South Florida",
+          "confidence": 85.09476974513159,
+          "result": "South Florida 19-9 Florida International",
           "correct": true
         },
         {
@@ -897,35 +889,27 @@
           "correct": true
         },
         {
-          "gameId": 401862697,
-          "matchup": "Houston Christian @ Rice",
-          "pick": "Rice",
-          "confidence": 90.05354249646976,
-          "result": "Rice 31-3 Houston Christian",
+          "gameId": 401868316,
+          "matchup": "SE Louisiana @ South Alabama",
+          "pick": "South Alabama",
+          "confidence": 81.72403970085166,
+          "result": "South Alabama 39-14 SE Louisiana",
           "correct": true
         },
         {
-          "gameId": 401868170,
-          "matchup": "Charleston Southern @ Georgia Southern",
-          "pick": "Georgia Southern",
-          "confidence": 92.93774578855454,
-          "result": "Georgia Southern 31-0 Charleston Southern",
+          "gameId": 401867866,
+          "matchup": "Murray State @ Middle Tennessee",
+          "pick": "Middle Tennessee",
+          "confidence": 90.87585477918934,
+          "result": "Middle Tennessee 38-14 Murray State",
           "correct": true
         },
         {
-          "gameId": 401862699,
-          "matchup": "Florida International @ South Florida",
-          "pick": "South Florida",
-          "confidence": 85.09476974513159,
-          "result": "South Florida 19-9 Florida International",
-          "correct": true
-        },
-        {
-          "gameId": 401856668,
-          "matchup": "Missouri State @ Texas A&M",
-          "pick": "Texas A&M",
-          "confidence": 98.21220263860035,
-          "result": "Texas A&M 50-0 Missouri State",
+          "gameId": 401862695,
+          "matchup": "Arkansas State @ Memphis",
+          "pick": "Memphis",
+          "confidence": 79.77266977784883,
+          "result": "Memphis 42-24 Arkansas State",
           "correct": true
         },
         {
@@ -937,27 +921,27 @@
           "correct": false
         },
         {
-          "gameId": 401870763,
-          "matchup": "Sam Houston @ Troy",
-          "pick": "Troy",
-          "confidence": 86.0284307402546,
-          "result": "Troy 24-21 Sam Houston",
+          "gameId": 401856770,
+          "matchup": "Abilene Christian @ Texas Tech",
+          "pick": "Texas Tech",
+          "confidence": 95.64234593263818,
+          "result": "Texas Tech 33-10 Abilene Christian",
           "correct": true
         },
         {
-          "gameId": 401858428,
-          "matchup": "Western Michigan @ Michigan",
-          "pick": "Michigan",
-          "confidence": 92.35896306312206,
-          "result": "Michigan 13-12 Western Michigan",
+          "gameId": 401868170,
+          "matchup": "Charleston Southern @ Georgia Southern",
+          "pick": "Georgia Southern",
+          "confidence": 92.93774578855454,
+          "result": "Georgia Southern 31-0 Charleston Southern",
           "correct": true
         },
         {
-          "gameId": 401869129,
-          "matchup": "Northwestern State @ Louisiana Tech",
-          "pick": "Louisiana Tech",
-          "confidence": 96.69059194913623,
-          "result": "Louisiana Tech 80-6 Northwestern State",
+          "gameId": 401862697,
+          "matchup": "Houston Christian @ Rice",
+          "pick": "Rice",
+          "confidence": 90.05354249646976,
+          "result": "Rice 31-3 Houston Christian",
           "correct": true
         },
         {
@@ -969,11 +953,11 @@
           "correct": true
         },
         {
-          "gameId": 401858211,
-          "matchup": "VMI @ Virginia Tech",
-          "pick": "Virginia Tech",
-          "confidence": 95.89552562533288,
-          "result": "Virginia Tech 73-3 VMI",
+          "gameId": 401869129,
+          "matchup": "Northwestern State @ Louisiana Tech",
+          "pick": "Louisiana Tech",
+          "confidence": 96.69059194913623,
+          "result": "Louisiana Tech 80-6 Northwestern State",
           "correct": true
         },
         {
@@ -985,11 +969,43 @@
           "correct": true
         },
         {
+          "gameId": 401858428,
+          "matchup": "Western Michigan @ Michigan",
+          "pick": "Michigan",
+          "confidence": 92.35896306312206,
+          "result": "Michigan 13-12 Western Michigan",
+          "correct": true
+        },
+        {
+          "gameId": 401858211,
+          "matchup": "VMI @ Virginia Tech",
+          "pick": "Virginia Tech",
+          "confidence": 95.89552562533288,
+          "result": "Virginia Tech 73-3 VMI",
+          "correct": true
+        },
+        {
           "gameId": 401856637,
           "matchup": "Florida Atlantic @ Florida",
           "pick": "Florida",
           "confidence": 93.44881271984349,
           "result": "Florida 66-21 Florida Atlantic",
+          "correct": true
+        },
+        {
+          "gameId": 401858427,
+          "matchup": "Hampton @ Maryland",
+          "pick": "Maryland",
+          "confidence": 95.60134052878581,
+          "result": "Maryland 62-0 Hampton",
+          "correct": true
+        },
+        {
+          "gameId": 401856775,
+          "matchup": "Utah Tech @ BYU",
+          "pick": "BYU",
+          "confidence": 96.80442796583702,
+          "result": "BYU 63-7 Utah Tech",
           "correct": true
         },
         {
@@ -1009,35 +1025,11 @@
           "correct": true
         },
         {
-          "gameId": 401856775,
-          "matchup": "Utah Tech @ BYU",
-          "pick": "BYU",
-          "confidence": 96.80442796583702,
-          "result": "BYU 63-7 Utah Tech",
-          "correct": true
-        },
-        {
-          "gameId": 401858427,
-          "matchup": "Hampton @ Maryland",
-          "pick": "Maryland",
-          "confidence": 95.60134052878581,
-          "result": "Maryland 62-0 Hampton",
-          "correct": true
-        },
-        {
           "gameId": 401870790,
           "matchup": "Mercyhurst @ New Mexico State",
           "pick": "New Mexico State",
           "confidence": 93.26548815543106,
           "result": "New Mexico State 51-14 Mercyhurst",
-          "correct": true
-        },
-        {
-          "gameId": 401856773,
-          "matchup": "Northern Arizona @ Arizona",
-          "pick": "Arizona",
-          "confidence": 94.9552084588425,
-          "result": "Arizona 35-7 Northern Arizona",
           "correct": true
         },
         {
@@ -1049,19 +1041,11 @@
           "correct": true
         },
         {
-          "gameId": 401864497,
-          "matchup": "UNLV @ Hawai'i",
-          "pick": "UNLV",
-          "confidence": 60.24996478381299,
-          "result": "Hawai'i 6-21 UNLV",
-          "correct": true
-        },
-        {
-          "gameId": 401856774,
-          "matchup": "Morgan State @ Arizona State",
-          "pick": "Arizona State",
-          "confidence": 95.48406220102494,
-          "result": "Arizona State 70-7 Morgan State",
+          "gameId": 401856773,
+          "matchup": "Northern Arizona @ Arizona",
+          "pick": "Arizona",
+          "confidence": 94.9552084588425,
+          "result": "Arizona 35-7 Northern Arizona",
           "correct": true
         },
         {
@@ -1081,11 +1065,19 @@
           "correct": true
         },
         {
-          "gameId": 401858210,
-          "matchup": "UCLA @ California",
-          "pick": "UCLA",
-          "confidence": 59.47688779187319,
-          "result": "California 24-45 UCLA",
+          "gameId": 401864497,
+          "matchup": "UNLV @ Hawai'i",
+          "pick": "UNLV",
+          "confidence": 60.24996478381299,
+          "result": "Hawai'i 6-21 UNLV",
+          "correct": true
+        },
+        {
+          "gameId": 401856774,
+          "matchup": "Morgan State @ Arizona State",
+          "pick": "Arizona State",
+          "confidence": 95.48406220102494,
+          "result": "Arizona State 70-7 Morgan State",
           "correct": true
         },
         {
@@ -1095,6 +1087,14 @@
           "confidence": 50.069805296466896,
           "result": "Nevada 49-14 Western Kentucky",
           "correct": false
+        },
+        {
+          "gameId": 401858210,
+          "matchup": "UCLA @ California",
+          "pick": "UCLA",
+          "confidence": 59.47688779187319,
+          "result": "California 24-45 UCLA",
+          "correct": true
         },
         {
           "gameId": 401858437,
@@ -1145,6 +1145,14 @@
           "correct": true
         },
         {
+          "gameId": 401858220,
+          "matchup": "Norfolk State @ Virginia",
+          "pick": "Virginia",
+          "confidence": 99.04645790142395,
+          "result": "Virginia 59-3 Norfolk State",
+          "correct": true
+        },
+        {
           "gameId": 401858215,
           "matchup": "Villanova @ Louisville",
           "pick": "Louisville",
@@ -1158,14 +1166,6 @@
           "pick": "NC State",
           "confidence": 94.57227569324853,
           "result": "NC State 73-0 Richmond",
-          "correct": true
-        },
-        {
-          "gameId": 401858220,
-          "matchup": "Norfolk State @ Virginia",
-          "pick": "Virginia",
-          "confidence": 99.04645790142395,
-          "result": "Virginia 59-3 Norfolk State",
           "correct": true
         },
         {
@@ -1185,35 +1185,11 @@
           "correct": true
         },
         {
-          "gameId": 401856782,
-          "matchup": "Oregon @ Oklahoma State",
-          "pick": "Oregon",
-          "confidence": 91.5614664037669,
-          "result": "Oklahoma State 39-31 Oregon",
-          "correct": false
-        },
-        {
-          "gameId": 401866416,
-          "matchup": "Wofford @ Kent State",
-          "pick": "Kent State",
-          "confidence": 77.07134425569741,
-          "result": "Kent State 36-15 Wofford",
-          "correct": true
-        },
-        {
-          "gameId": 401862702,
-          "matchup": "South Florida @ Army",
-          "pick": "Army",
-          "confidence": 61.44660063273315,
-          "result": "Army 24-28 South Florida",
-          "correct": false
-        },
-        {
-          "gameId": 401858224,
-          "matchup": "Wake Forest @ Purdue",
-          "pick": "Wake Forest",
-          "confidence": 59.78460997065383,
-          "result": "Purdue 36-38 Wake Forest",
+          "gameId": 401858439,
+          "matchup": "Howard @ Indiana",
+          "pick": "Indiana",
+          "confidence": 95.94309300150621,
+          "result": "Indiana 55-0 Howard",
           "correct": true
         },
         {
@@ -1233,11 +1209,51 @@
           "correct": true
         },
         {
-          "gameId": 401856781,
-          "matchup": "Washington State @ Kansas State",
-          "pick": "Kansas State",
-          "confidence": 89.83576615206849,
-          "result": "Kansas State 34-7 Washington State",
+          "gameId": 401856782,
+          "matchup": "Oregon @ Oklahoma State",
+          "pick": "Oregon",
+          "confidence": 91.5614664037669,
+          "result": "Oklahoma State 39-31 Oregon",
+          "correct": false
+        },
+        {
+          "gameId": 401858218,
+          "matchup": "East Tennessee State @ North Carolina",
+          "pick": "North Carolina",
+          "confidence": 95.03581193543943,
+          "result": "North Carolina 35-3 East Tennessee State",
+          "correct": true
+        },
+        {
+          "gameId": 401856679,
+          "matchup": "Oklahoma @ Michigan",
+          "pick": "Oklahoma",
+          "confidence": 66.98891492061088,
+          "result": "Michigan 17-10 Oklahoma",
+          "correct": false
+        },
+        {
+          "gameId": 401866416,
+          "matchup": "Wofford @ Kent State",
+          "pick": "Kent State",
+          "confidence": 77.07134425569741,
+          "result": "Kent State 36-15 Wofford",
+          "correct": true
+        },
+        {
+          "gameId": 401864571,
+          "matchup": "App State @ East Carolina",
+          "pick": "East Carolina",
+          "confidence": 62.62934272830586,
+          "result": "East Carolina 24-27 App State",
+          "correct": false
+        },
+        {
+          "gameId": 401856683,
+          "matchup": "Arizona State @ Texas A&M",
+          "pick": "Texas A&M",
+          "confidence": 84.38620148071064,
+          "result": "Texas A&M 48-20 Arizona State",
           "correct": true
         },
         {
@@ -1257,44 +1273,28 @@
           "correct": true
         },
         {
-          "gameId": 401858439,
-          "matchup": "Howard @ Indiana",
-          "pick": "Indiana",
-          "confidence": 95.94309300150621,
-          "result": "Indiana 55-0 Howard",
+          "gameId": 401858224,
+          "matchup": "Wake Forest @ Purdue",
+          "pick": "Wake Forest",
+          "confidence": 59.78460997065383,
+          "result": "Purdue 36-38 Wake Forest",
           "correct": true
         },
         {
-          "gameId": 401858218,
-          "matchup": "East Tennessee State @ North Carolina",
-          "pick": "North Carolina",
-          "confidence": 95.03581193543943,
-          "result": "North Carolina 35-3 East Tennessee State",
-          "correct": true
-        },
-        {
-          "gameId": 401856683,
-          "matchup": "Arizona State @ Texas A&M",
-          "pick": "Texas A&M",
-          "confidence": 84.38620148071064,
-          "result": "Texas A&M 48-20 Arizona State",
-          "correct": true
-        },
-        {
-          "gameId": 401856679,
-          "matchup": "Oklahoma @ Michigan",
-          "pick": "Oklahoma",
-          "confidence": 66.98891492061088,
-          "result": "Michigan 17-10 Oklahoma",
+          "gameId": 401862702,
+          "matchup": "South Florida @ Army",
+          "pick": "Army",
+          "confidence": 61.44660063273315,
+          "result": "Army 24-28 South Florida",
           "correct": false
         },
         {
-          "gameId": 401864571,
-          "matchup": "App State @ East Carolina",
-          "pick": "East Carolina",
-          "confidence": 62.62934272830586,
-          "result": "East Carolina 24-27 App State",
-          "correct": false
+          "gameId": 401856781,
+          "matchup": "Washington State @ Kansas State",
+          "pick": "Kansas State",
+          "confidence": 89.83576615206849,
+          "result": "Kansas State 34-7 Washington State",
+          "correct": true
         },
         {
           "gameId": 401856673,
@@ -1302,14 +1302,6 @@
           "pick": "Georgia",
           "confidence": 99.18987353190235,
           "result": "Georgia 70-20 Western Kentucky",
-          "correct": true
-        },
-        {
-          "gameId": 401866417,
-          "matchup": "Holy Cross @ Miami (OH)",
-          "pick": "Miami (OH)",
-          "confidence": 93.55980779375959,
-          "result": "Miami (OH) 45-7 Holy Cross",
           "correct": true
         },
         {
@@ -1329,11 +1321,99 @@
           "correct": true
         },
         {
+          "gameId": 401866417,
+          "matchup": "Holy Cross @ Miami (OH)",
+          "pick": "Miami (OH)",
+          "confidence": 93.55980779375959,
+          "result": "Miami (OH) 45-7 Holy Cross",
+          "correct": true
+        },
+        {
           "gameId": 401866413,
           "matchup": "Stony Brook @ Ball State",
           "pick": "Ball State",
           "confidence": 81.01355150903477,
           "result": "Ball State 41-17 Stony Brook",
+          "correct": true
+        },
+        {
+          "gameId": 401862708,
+          "matchup": "UL Monroe @ UAB",
+          "pick": "UAB",
+          "confidence": 76.55257083521303,
+          "result": "UAB 26-20 UL Monroe",
+          "correct": true
+        },
+        {
+          "gameId": 401856810,
+          "matchup": "Arizona @ BYU",
+          "pick": "BYU",
+          "confidence": 72.39256270333102,
+          "result": "BYU 28-17 Arizona",
+          "correct": true
+        },
+        {
+          "gameId": 401866419,
+          "matchup": "Central Connecticut @ Toledo",
+          "pick": "Toledo",
+          "confidence": 94.78564405239834,
+          "result": "Toledo 63-10 Central Connecticut",
+          "correct": true
+        },
+        {
+          "gameId": 401858446,
+          "matchup": "Utah State @ Washington",
+          "pick": "Washington",
+          "confidence": 96.80212920871328,
+          "result": "Washington 16-14 Utah State",
+          "correct": true
+        },
+        {
+          "gameId": 401858217,
+          "matchup": "Duke @ Illinois",
+          "pick": "Illinois",
+          "confidence": 67.33262995879429,
+          "result": "Illinois 27-31 Duke",
+          "correct": false
+        },
+        {
+          "gameId": 401866420,
+          "matchup": "Sacred Heart @ Massachusetts",
+          "pick": "Massachusetts",
+          "confidence": 90.66532253881488,
+          "result": "Massachusetts 37-10 Sacred Heart",
+          "correct": true
+        },
+        {
+          "gameId": 401858444,
+          "matchup": "Maryland @ UConn",
+          "pick": "Maryland",
+          "confidence": 77.5625182111265,
+          "result": "UConn 14-38 Maryland",
+          "correct": true
+        },
+        {
+          "gameId": 401866412,
+          "matchup": "Robert Morris @ Akron",
+          "pick": "Akron",
+          "confidence": 92.16774248569718,
+          "result": "Akron 45-10 Robert Morris",
+          "correct": true
+        },
+        {
+          "gameId": 401856785,
+          "matchup": "Weber State @ Colorado",
+          "pick": "Colorado",
+          "confidence": 95.0437409236968,
+          "result": "Colorado 52-21 Weber State",
+          "correct": true
+        },
+        {
+          "gameId": 401856674,
+          "matchup": "Alabama @ Kentucky",
+          "pick": "Alabama",
+          "confidence": 72.06225506891005,
+          "result": "Kentucky 17-45 Alabama",
           "correct": true
         },
         {
@@ -1353,59 +1433,11 @@
           "correct": false
         },
         {
-          "gameId": 401856785,
-          "matchup": "Weber State @ Colorado",
-          "pick": "Colorado",
-          "confidence": 95.0437409236968,
-          "result": "Colorado 52-21 Weber State",
-          "correct": true
-        },
-        {
-          "gameId": 401858444,
-          "matchup": "Maryland @ UConn",
-          "pick": "Maryland",
-          "confidence": 77.5625182111265,
-          "result": "UConn 14-38 Maryland",
-          "correct": true
-        },
-        {
-          "gameId": 401866420,
-          "matchup": "Sacred Heart @ Massachusetts",
-          "pick": "Massachusetts",
-          "confidence": 90.66532253881488,
-          "result": "Massachusetts 37-10 Sacred Heart",
-          "correct": true
-        },
-        {
-          "gameId": 401858446,
-          "matchup": "Utah State @ Washington",
-          "pick": "Washington",
-          "confidence": 96.80212920871328,
-          "result": "Washington 16-14 Utah State",
-          "correct": true
-        },
-        {
-          "gameId": 401856810,
-          "matchup": "Arizona @ BYU",
-          "pick": "BYU",
-          "confidence": 72.39256270333102,
-          "result": "BYU 28-17 Arizona",
-          "correct": true
-        },
-        {
-          "gameId": 401859184,
-          "matchup": "Rice @ Notre Dame",
-          "pick": "Notre Dame",
-          "confidence": 99.47223734752154,
-          "result": "Notre Dame 52-0 Rice",
-          "correct": true
-        },
-        {
-          "gameId": 401856677,
-          "matchup": "Mississippi State @ Minnesota",
-          "pick": "Mississippi State",
-          "confidence": 54.20787627048587,
-          "result": "Minnesota 13-38 Mississippi State",
+          "gameId": 401858440,
+          "matchup": "Eastern Michigan @ Michigan State",
+          "pick": "Michigan State",
+          "confidence": 88.84562259621077,
+          "result": "Michigan State 35-7 Eastern Michigan",
           "correct": true
         },
         {
@@ -1417,51 +1449,19 @@
           "correct": false
         },
         {
-          "gameId": 401866419,
-          "matchup": "Central Connecticut @ Toledo",
-          "pick": "Toledo",
-          "confidence": 94.78564405239834,
-          "result": "Toledo 63-10 Central Connecticut",
+          "gameId": 401856677,
+          "matchup": "Mississippi State @ Minnesota",
+          "pick": "Mississippi State",
+          "confidence": 54.20787627048587,
+          "result": "Minnesota 13-38 Mississippi State",
           "correct": true
         },
         {
-          "gameId": 401862708,
-          "matchup": "UL Monroe @ UAB",
-          "pick": "UAB",
-          "confidence": 76.55257083521303,
-          "result": "UAB 26-20 UL Monroe",
-          "correct": true
-        },
-        {
-          "gameId": 401856674,
-          "matchup": "Alabama @ Kentucky",
-          "pick": "Alabama",
-          "confidence": 72.06225506891005,
-          "result": "Kentucky 17-45 Alabama",
-          "correct": true
-        },
-        {
-          "gameId": 401858217,
-          "matchup": "Duke @ Illinois",
-          "pick": "Illinois",
-          "confidence": 67.33262995879429,
-          "result": "Illinois 27-31 Duke",
-          "correct": false
-        },
-        {
-          "gameId": 401866412,
-          "matchup": "Robert Morris @ Akron",
-          "pick": "Akron",
-          "confidence": 92.16774248569718,
-          "result": "Akron 45-10 Robert Morris",
-          "correct": true
-        },
-        {
-          "gameId": 401858440,
-          "matchup": "Eastern Michigan @ Michigan State",
-          "pick": "Michigan State",
-          "confidence": 88.84562259621077,
-          "result": "Michigan State 35-7 Eastern Michigan",
+          "gameId": 401859184,
+          "matchup": "Rice @ Notre Dame",
+          "pick": "Notre Dame",
+          "confidence": 99.47223734752154,
+          "result": "Notre Dame 52-0 Rice",
           "correct": true
         },
         {
@@ -1473,11 +1473,11 @@
           "correct": false
         },
         {
-          "gameId": 401858223,
-          "matchup": "UC Davis @ SMU",
-          "pick": "SMU",
-          "confidence": 93.64336231622833,
-          "result": "SMU 56-10 UC Davis",
+          "gameId": 401865252,
+          "matchup": "Mercyhurst @ New Mexico",
+          "pick": "New Mexico",
+          "confidence": 99.03640561659472,
+          "result": "New Mexico 70-7 Mercyhurst",
           "correct": true
         },
         {
@@ -1489,19 +1489,19 @@
           "correct": true
         },
         {
-          "gameId": 401865252,
-          "matchup": "Mercyhurst @ New Mexico",
-          "pick": "New Mexico",
-          "confidence": 99.03640561659472,
-          "result": "New Mexico 70-7 Mercyhurst",
-          "correct": true
-        },
-        {
           "gameId": 401868326,
           "matchup": "Alabama State @ Troy",
           "pick": "Troy",
           "confidence": 90.9488745446071,
           "result": "Troy 34-17 Alabama State",
+          "correct": true
+        },
+        {
+          "gameId": 401858223,
+          "matchup": "UC Davis @ SMU",
+          "pick": "SMU",
+          "confidence": 93.64336231622833,
+          "result": "SMU 56-10 UC Davis",
           "correct": true
         },
         {
@@ -1521,6 +1521,14 @@
           "correct": true
         },
         {
+          "gameId": 401860881,
+          "matchup": "Memphis @ Boise State",
+          "pick": "Boise State",
+          "confidence": 72.87728065235343,
+          "result": "Boise State 38-20 Memphis",
+          "correct": true
+        },
+        {
           "gameId": 401866418,
           "matchup": "Jacksonville State @ Ohio",
           "pick": "Ohio",
@@ -1537,14 +1545,6 @@
           "correct": true
         },
         {
-          "gameId": 401860881,
-          "matchup": "Memphis @ Boise State",
-          "pick": "Boise State",
-          "confidence": 72.87728065235343,
-          "result": "Boise State 38-20 Memphis",
-          "correct": true
-        },
-        {
           "gameId": 401866421,
           "matchup": "Monmouth @ Western Michigan",
           "pick": "Western Michigan",
@@ -1553,35 +1553,27 @@
           "correct": true
         },
         {
-          "gameId": 401864575,
-          "matchup": "South Alabama @ Tulane",
-          "pick": "Tulane",
-          "confidence": 70.08174742411872,
-          "result": "Tulane 28-24 South Alabama",
+          "gameId": 401860882,
+          "matchup": "Southern Utah @ Colorado State",
+          "pick": "Colorado State",
+          "confidence": 88.23264879191301,
+          "result": "Colorado State 58-24 Southern Utah",
           "correct": true
         },
         {
-          "gameId": 401862707,
-          "matchup": "Tulsa @ Sam Houston",
-          "pick": "Tulsa",
-          "confidence": 81.75618816379429,
-          "result": "Sam Houston 17-23 Tulsa",
+          "gameId": 401856680,
+          "matchup": "Towson @ South Carolina",
+          "pick": "South Carolina",
+          "confidence": 99.14955196664722,
+          "result": "South Carolina 45-9 Towson",
           "correct": true
         },
         {
-          "gameId": 401856787,
-          "matchup": "Southern @ Houston",
-          "pick": "Houston",
-          "confidence": 95.82850772691627,
-          "result": "Houston 77-6 Southern",
-          "correct": true
-        },
-        {
-          "gameId": 401856681,
-          "matchup": "Tennessee @ Georgia Tech",
-          "pick": "Tennessee",
-          "confidence": 81.76215973265977,
-          "result": "Georgia Tech 24-45 Tennessee",
+          "gameId": 401871045,
+          "matchup": "Middle Tennessee @ Marshall",
+          "pick": "Marshall",
+          "confidence": 74.8032728891938,
+          "result": "Marshall 28-26 Middle Tennessee",
           "correct": true
         },
         {
@@ -1593,11 +1585,35 @@
           "correct": true
         },
         {
-          "gameId": 401871045,
-          "matchup": "Middle Tennessee @ Marshall",
-          "pick": "Marshall",
-          "confidence": 74.8032728891938,
-          "result": "Marshall 28-26 Middle Tennessee",
+          "gameId": 401864575,
+          "matchup": "South Alabama @ Tulane",
+          "pick": "Tulane",
+          "confidence": 70.08174742411872,
+          "result": "Tulane 28-24 South Alabama",
+          "correct": true
+        },
+        {
+          "gameId": 401856681,
+          "matchup": "Tennessee @ Georgia Tech",
+          "pick": "Tennessee",
+          "confidence": 81.76215973265977,
+          "result": "Georgia Tech 24-45 Tennessee",
+          "correct": true
+        },
+        {
+          "gameId": 401856787,
+          "matchup": "Southern @ Houston",
+          "pick": "Houston",
+          "confidence": 95.82850772691627,
+          "result": "Houston 77-6 Southern",
+          "correct": true
+        },
+        {
+          "gameId": 401862707,
+          "matchup": "Tulsa @ Sam Houston",
+          "pick": "Tulsa",
+          "confidence": 81.75618816379429,
+          "result": "Sam Houston 17-23 Tulsa",
           "correct": true
         },
         {
@@ -1641,22 +1657,6 @@
           "correct": true
         },
         {
-          "gameId": 401860882,
-          "matchup": "Southern Utah @ Colorado State",
-          "pick": "Colorado State",
-          "confidence": 88.23264879191301,
-          "result": "Colorado State 58-24 Southern Utah",
-          "correct": true
-        },
-        {
-          "gameId": 401856680,
-          "matchup": "Towson @ South Carolina",
-          "pick": "South Carolina",
-          "confidence": 99.14955196664722,
-          "result": "South Carolina 45-9 Towson",
-          "correct": true
-        },
-        {
           "gameId": 401858443,
           "matchup": "San Diego State @ UCLA",
           "pick": "UCLA",
@@ -1673,27 +1673,19 @@
           "correct": true
         },
         {
+          "gameId": 401862703,
+          "matchup": "Navy @ Florida Atlantic",
+          "pick": "Navy",
+          "confidence": 63.650940405790465,
+          "result": "Florida Atlantic 38-30 Navy",
+          "correct": false
+        },
+        {
           "gameId": 401856788,
           "matchup": "Iowa State @ Iowa",
           "pick": "Iowa",
           "confidence": 84.8628566954708,
           "result": "Iowa 16-13 Iowa State",
-          "correct": true
-        },
-        {
-          "gameId": 401867796,
-          "matchup": "Louisiana Tech @ LSU",
-          "pick": "LSU",
-          "confidence": 96.05808812852172,
-          "result": "LSU 45-14 Louisiana Tech",
-          "correct": true
-        },
-        {
-          "gameId": 401856682,
-          "matchup": "Ohio State @ Texas",
-          "pick": "Texas",
-          "confidence": 57.46427719389885,
-          "result": "Texas 24-23 Ohio State",
           "correct": true
         },
         {
@@ -1705,12 +1697,20 @@
           "correct": true
         },
         {
-          "gameId": 401862703,
-          "matchup": "Navy @ Florida Atlantic",
-          "pick": "Navy",
-          "confidence": 63.650940405790465,
-          "result": "Florida Atlantic 38-30 Navy",
-          "correct": false
+          "gameId": 401856682,
+          "matchup": "Ohio State @ Texas",
+          "pick": "Texas",
+          "confidence": 57.46427719389885,
+          "result": "Texas 24-23 Ohio State",
+          "correct": true
+        },
+        {
+          "gameId": 401867796,
+          "matchup": "Louisiana Tech @ LSU",
+          "pick": "LSU",
+          "confidence": 96.05808812852172,
+          "result": "LSU 45-14 Louisiana Tech",
+          "correct": true
         },
         {
           "gameId": 401856783,
@@ -1873,35 +1873,11 @@
           "correct": true
         },
         {
-          "gameId": 401858451,
-          "matchup": "Akron @ Minnesota",
-          "pick": "Minnesota",
-          "confidence": 93.38007193178849,
-          "result": "Minnesota 41-7 Akron",
-          "correct": true
-        },
-        {
-          "gameId": 401858229,
-          "matchup": "North Carolina @ Clemson",
-          "pick": "Clemson",
-          "confidence": 55.93471451052102,
-          "result": "Clemson 28-20 North Carolina",
-          "correct": true
-        },
-        {
-          "gameId": 401856792,
-          "matchup": "Tulane @ Kansas State",
-          "pick": "Kansas State",
-          "confidence": 92.29972825493863,
-          "result": "Kansas State 31-20 Tulane",
-          "correct": true
-        },
-        {
-          "gameId": 401858228,
-          "matchup": "Mercer @ Georgia Tech",
-          "pick": "Georgia Tech",
-          "confidence": 95.0437409236968,
-          "result": "Georgia Tech 44-11 Mercer",
+          "gameId": 401856812,
+          "matchup": "Arizona State @ Kansas",
+          "pick": "Arizona State",
+          "confidence": 61.07076045691628,
+          "result": "Kansas 17-24 Arizona State",
           "correct": true
         },
         {
@@ -1913,19 +1889,27 @@
           "correct": true
         },
         {
+          "gameId": 401856792,
+          "matchup": "Tulane @ Kansas State",
+          "pick": "Kansas State",
+          "confidence": 92.29972825493863,
+          "result": "Kansas State 31-20 Tulane",
+          "correct": true
+        },
+        {
+          "gameId": 401858451,
+          "matchup": "Akron @ Minnesota",
+          "pick": "Minnesota",
+          "confidence": 93.38007193178849,
+          "result": "Minnesota 41-7 Akron",
+          "correct": true
+        },
+        {
           "gameId": 401856686,
           "matchup": "Georgia @ Arkansas",
           "pick": "Georgia",
           "confidence": 94.59971263546443,
           "result": "Arkansas 17-45 Georgia",
-          "correct": true
-        },
-        {
-          "gameId": 401856812,
-          "matchup": "Arizona State @ Kansas",
-          "pick": "Arizona State",
-          "confidence": 61.07076045691628,
-          "result": "Kansas 17-24 Arizona State",
           "correct": true
         },
         {
@@ -1937,6 +1921,22 @@
           "correct": true
         },
         {
+          "gameId": 401858454,
+          "matchup": "Kent State @ Ohio State",
+          "pick": "Ohio State",
+          "confidence": 99.79062319999646,
+          "result": "Ohio State 59-3 Kent State",
+          "correct": true
+        },
+        {
+          "gameId": 401858228,
+          "matchup": "Mercer @ Georgia Tech",
+          "pick": "Georgia Tech",
+          "confidence": 95.0437409236968,
+          "result": "Georgia Tech 44-11 Mercer",
+          "correct": true
+        },
+        {
           "gameId": 401858456,
           "matchup": "Buffalo @ Penn State",
           "pick": "Penn State",
@@ -1945,11 +1945,11 @@
           "correct": true
         },
         {
-          "gameId": 401858454,
-          "matchup": "Kent State @ Ohio State",
-          "pick": "Ohio State",
-          "confidence": 99.79062319999646,
-          "result": "Ohio State 59-3 Kent State",
+          "gameId": 401858229,
+          "matchup": "North Carolina @ Clemson",
+          "pick": "Clemson",
+          "confidence": 55.93471451052102,
+          "result": "Clemson 28-20 North Carolina",
           "correct": true
         },
         {
@@ -2001,67 +2001,11 @@
           "correct": true
         },
         {
-          "gameId": 401858230,
-          "matchup": "SMU @ Louisville",
-          "pick": "Louisville",
-          "confidence": 62.08935944452858,
-          "result": "Louisville 41-31 SMU",
-          "correct": true
-        },
-        {
-          "gameId": 401856801,
-          "matchup": "Utah State @ Utah",
-          "pick": "Utah",
-          "confidence": 96.1025502468844,
-          "result": "Utah 33-0 Utah State",
-          "correct": true
-        },
-        {
-          "gameId": 401858457,
-          "matchup": "USC @ Rutgers",
-          "pick": "USC",
-          "confidence": 92.10980075531042,
-          "result": "Rutgers 35-42 USC",
-          "correct": true
-        },
-        {
           "gameId": 401856685,
           "matchup": "Florida State @ Alabama",
           "pick": "Alabama",
           "confidence": 90.49046352335681,
           "result": "Alabama 50-36 Florida State",
-          "correct": true
-        },
-        {
-          "gameId": 401858233,
-          "matchup": "Wagner @ California",
-          "pick": "California",
-          "confidence": 99.42713566030898,
-          "result": "California 49-7 Wagner",
-          "correct": true
-        },
-        {
-          "gameId": 401856694,
-          "matchup": "Kentucky @ Texas A&M",
-          "pick": "Texas A&M",
-          "confidence": 86.40588632541017,
-          "result": "Texas A&M 21-31 Kentucky",
-          "correct": false
-        },
-        {
-          "gameId": 401860890,
-          "matchup": "Duquesne @ Washington State",
-          "pick": "Washington State",
-          "confidence": 95.92116407751432,
-          "result": "Washington State 48-7 Duquesne",
-          "correct": true
-        },
-        {
-          "gameId": 401858450,
-          "matchup": "UTEP @ Michigan",
-          "pick": "Michigan",
-          "confidence": 98.20216340845327,
-          "result": "Michigan 52-17 UTEP",
           "correct": true
         },
         {
@@ -2081,19 +2025,59 @@
           "correct": true
         },
         {
-          "gameId": 401867804,
-          "matchup": "Louisiana Tech @ Baylor",
-          "pick": "Baylor",
-          "confidence": 88.86362810980624,
-          "result": "Baylor 36-19 Louisiana Tech",
+          "gameId": 401858230,
+          "matchup": "SMU @ Louisville",
+          "pick": "Louisville",
+          "confidence": 62.08935944452858,
+          "result": "Louisville 41-31 SMU",
           "correct": true
         },
         {
-          "gameId": 401866422,
-          "matchup": "Ball State @ Liberty",
-          "pick": "Liberty",
-          "confidence": 86.28988854739666,
-          "result": "Liberty 51-15 Ball State",
+          "gameId": 401856801,
+          "matchup": "Utah State @ Utah",
+          "pick": "Utah",
+          "confidence": 96.1025502468844,
+          "result": "Utah 33-0 Utah State",
+          "correct": true
+        },
+        {
+          "gameId": 401860890,
+          "matchup": "Duquesne @ Washington State",
+          "pick": "Washington State",
+          "confidence": 95.92116407751432,
+          "result": "Washington State 48-7 Duquesne",
+          "correct": true
+        },
+        {
+          "gameId": 401856694,
+          "matchup": "Kentucky @ Texas A&M",
+          "pick": "Texas A&M",
+          "confidence": 86.40588632541017,
+          "result": "Texas A&M 21-31 Kentucky",
+          "correct": false
+        },
+        {
+          "gameId": 401858457,
+          "matchup": "USC @ Rutgers",
+          "pick": "USC",
+          "confidence": 92.10980075531042,
+          "result": "Rutgers 35-42 USC",
+          "correct": true
+        },
+        {
+          "gameId": 401858233,
+          "matchup": "Wagner @ California",
+          "pick": "California",
+          "confidence": 99.42713566030898,
+          "result": "California 49-7 Wagner",
+          "correct": true
+        },
+        {
+          "gameId": 401858450,
+          "matchup": "UTEP @ Michigan",
+          "pick": "Michigan",
+          "confidence": 98.20216340845327,
+          "result": "Michigan 52-17 UTEP",
           "correct": true
         },
         {
@@ -2105,11 +2089,19 @@
           "correct": true
         },
         {
-          "gameId": 401858231,
-          "matchup": "Stanford @ Duke",
-          "pick": "Duke",
-          "confidence": 77.18838423342322,
-          "result": "Duke 35-7 Stanford",
+          "gameId": 401866422,
+          "matchup": "Ball State @ Liberty",
+          "pick": "Liberty",
+          "confidence": 86.28988854739666,
+          "result": "Liberty 51-15 Ball State",
+          "correct": true
+        },
+        {
+          "gameId": 401867804,
+          "matchup": "Louisiana Tech @ Baylor",
+          "pick": "Baylor",
+          "confidence": 88.86362810980624,
+          "result": "Baylor 36-19 Louisiana Tech",
           "correct": true
         },
         {
@@ -2118,6 +2110,14 @@
           "pick": "Indiana",
           "confidence": 99.48143741782376,
           "result": "Indiana 38-0 Western Kentucky",
+          "correct": true
+        },
+        {
+          "gameId": 401858231,
+          "matchup": "Stanford @ Duke",
+          "pick": "Duke",
+          "confidence": 77.18838423342322,
+          "result": "Duke 35-7 Stanford",
           "correct": true
         },
         {
@@ -2137,11 +2137,11 @@
           "correct": false
         },
         {
-          "gameId": 401862771,
-          "matchup": "Florida International @ Florida Atlantic",
-          "pick": "Florida Atlantic",
-          "confidence": 68.17848729519672,
-          "result": "Florida Atlantic 16-10 Florida International",
+          "gameId": 401864574,
+          "matchup": "Charlotte @ App State",
+          "pick": "App State",
+          "confidence": 88.12124893019299,
+          "result": "App State 26-21 Charlotte",
           "correct": true
         },
         {
@@ -2153,11 +2153,11 @@
           "correct": false
         },
         {
-          "gameId": 401864574,
-          "matchup": "Charlotte @ App State",
-          "pick": "App State",
-          "confidence": 88.12124893019299,
-          "result": "App State 26-21 Charlotte",
+          "gameId": 401862771,
+          "matchup": "Florida International @ Florida Atlantic",
+          "pick": "Florida Atlantic",
+          "confidence": 68.17848729519672,
+          "result": "Florida Atlantic 16-10 Florida International",
           "correct": true
         },
         {
@@ -2169,11 +2169,11 @@
           "correct": true
         },
         {
-          "gameId": 401866423,
-          "matchup": "Ohio @ South Alabama",
-          "pick": "South Alabama",
-          "confidence": 69.8013054263622,
-          "result": "South Alabama 41-36 Ohio",
+          "gameId": 401861963,
+          "matchup": "UConn @ Southern Miss",
+          "pick": "UConn",
+          "confidence": 60.149434446168314,
+          "result": "Southern Miss 20-48 UConn",
           "correct": true
         },
         {
@@ -2185,6 +2185,14 @@
           "correct": true
         },
         {
+          "gameId": 401866423,
+          "matchup": "Ohio @ South Alabama",
+          "pick": "South Alabama",
+          "confidence": 69.8013054263622,
+          "result": "South Alabama 41-36 Ohio",
+          "correct": true
+        },
+        {
           "gameId": 401864443,
           "matchup": "Nevada @ Middle Tennessee",
           "pick": "Nevada",
@@ -2193,11 +2201,11 @@
           "correct": false
         },
         {
-          "gameId": 401856800,
-          "matchup": "Georgia State @ UCF",
-          "pick": "UCF",
-          "confidence": 87.45783641552889,
-          "result": "UCF 44-30 Georgia State",
+          "gameId": 401862772,
+          "matchup": "UT Martin @ Memphis",
+          "pick": "Memphis",
+          "confidence": 97.19760946347654,
+          "result": "Memphis 45-21 UT Martin",
           "correct": true
         },
         {
@@ -2217,35 +2225,11 @@
           "correct": true
         },
         {
-          "gameId": 401861963,
-          "matchup": "UConn @ Southern Miss",
-          "pick": "UConn",
-          "confidence": 60.149434446168314,
-          "result": "Southern Miss 20-48 UConn",
-          "correct": true
-        },
-        {
           "gameId": 401862777,
           "matchup": "Delaware State @ South Florida",
           "pick": "South Florida",
           "confidence": 94.92189823695556,
           "result": "South Florida 59-17 Delaware State",
-          "correct": true
-        },
-        {
-          "gameId": 401862772,
-          "matchup": "UT Martin @ Memphis",
-          "pick": "Memphis",
-          "confidence": 97.19760946347654,
-          "result": "Memphis 45-21 UT Martin",
-          "correct": true
-        },
-        {
-          "gameId": 401862773,
-          "matchup": "Western Michigan @ Rice",
-          "pick": "Western Michigan",
-          "confidence": 73.88913458362035,
-          "result": "Rice 21-28 Western Michigan",
           "correct": true
         },
         {
@@ -2257,19 +2241,27 @@
           "correct": true
         },
         {
+          "gameId": 401862773,
+          "matchup": "Western Michigan @ Rice",
+          "pick": "Western Michigan",
+          "confidence": 73.88913458362035,
+          "result": "Rice 21-28 Western Michigan",
+          "correct": true
+        },
+        {
+          "gameId": 401856800,
+          "matchup": "Georgia State @ UCF",
+          "pick": "UCF",
+          "confidence": 87.45783641552889,
+          "result": "UCF 44-30 Georgia State",
+          "correct": true
+        },
+        {
           "gameId": 401856803,
           "matchup": "Murray State @ Oklahoma State",
           "pick": "Oklahoma State",
           "confidence": 96.8970637593054,
           "result": "Oklahoma State 59-0 Murray State",
-          "correct": true
-        },
-        {
-          "gameId": 401858452,
-          "matchup": "North Dakota @ Nebraska",
-          "pick": "Nebraska",
-          "confidence": 93.39540279777833,
-          "result": "Nebraska 34-7 North Dakota",
           "correct": true
         },
         {
@@ -2281,19 +2273,19 @@
           "correct": true
         },
         {
-          "gameId": 401856690,
-          "matchup": "New Mexico @ Oklahoma",
-          "pick": "Oklahoma",
-          "confidence": 84.68759445995767,
-          "result": "Oklahoma 14-6 New Mexico",
+          "gameId": 401858452,
+          "matchup": "North Dakota @ Nebraska",
+          "pick": "Nebraska",
+          "confidence": 93.39540279777833,
+          "result": "Nebraska 34-7 North Dakota",
           "correct": true
         },
         {
-          "gameId": 401856796,
-          "matchup": "Colorado @ Northwestern",
-          "pick": "Northwestern",
-          "confidence": 64.05725449170414,
-          "result": "Northwestern 41-7 Colorado",
+          "gameId": 401856795,
+          "matchup": "BYU @ Colorado State",
+          "pick": "BYU",
+          "confidence": 88.13309472991081,
+          "result": "Colorado State 23-41 BYU",
           "correct": true
         },
         {
@@ -2313,6 +2305,22 @@
           "correct": false
         },
         {
+          "gameId": 401856690,
+          "matchup": "New Mexico @ Oklahoma",
+          "pick": "Oklahoma",
+          "confidence": 84.68759445995767,
+          "result": "Oklahoma 14-6 New Mexico",
+          "correct": true
+        },
+        {
+          "gameId": 401856796,
+          "matchup": "Colorado @ Northwestern",
+          "pick": "Northwestern",
+          "confidence": 64.05725449170414,
+          "result": "Northwestern 41-7 Colorado",
+          "correct": true
+        },
+        {
           "gameId": 401858453,
           "matchup": "Michigan State @ Notre Dame",
           "pick": "Notre Dame",
@@ -2329,14 +2337,6 @@
           "correct": false
         },
         {
-          "gameId": 401856795,
-          "matchup": "BYU @ Colorado State",
-          "pick": "BYU",
-          "confidence": 88.13309472991081,
-          "result": "Colorado State 23-41 BYU",
-          "correct": true
-        },
-        {
           "gameId": 401856692,
           "matchup": "Kennesaw State @ Tennessee",
           "pick": "Tennessee",
@@ -2345,11 +2345,11 @@
           "correct": true
         },
         {
-          "gameId": 401856799,
-          "matchup": "Arkansas State @ TCU",
-          "pick": "TCU",
-          "confidence": 89.33845090797895,
-          "result": "TCU 31-7 Arkansas State",
+          "gameId": 401856693,
+          "matchup": "UTSA @ Texas",
+          "pick": "Texas",
+          "confidence": 96.56295715126132,
+          "result": "Texas 30-6 UTSA",
           "correct": true
         },
         {
@@ -2361,11 +2361,11 @@
           "correct": true
         },
         {
-          "gameId": 401856693,
-          "matchup": "UTSA @ Texas",
-          "pick": "Texas",
-          "confidence": 96.56295715126132,
-          "result": "Texas 30-6 UTSA",
+          "gameId": 401856799,
+          "matchup": "Arkansas State @ TCU",
+          "pick": "TCU",
+          "confidence": 89.33845090797895,
+          "result": "TCU 31-7 Arkansas State",
           "correct": true
         },
         {
@@ -2409,19 +2409,19 @@
           "correct": true
         },
         {
-          "gameId": 401860888,
-          "matchup": "Fresno State @ San José State",
-          "pick": "Fresno State",
-          "confidence": 62.62418470083333,
-          "result": "San José State 10-26 Fresno State",
-          "correct": true
-        },
-        {
           "gameId": 401860886,
           "matchup": "Montana @ Oregon State",
           "pick": "Oregon State",
           "confidence": 85.9262629379542,
           "result": "Oregon State 52-17 Montana",
+          "correct": true
+        },
+        {
+          "gameId": 401860888,
+          "matchup": "Fresno State @ San José State",
+          "pick": "Fresno State",
+          "confidence": 62.62418470083333,
+          "result": "San José State 10-26 Fresno State",
           "correct": true
         },
         {
@@ -2489,12 +2489,12 @@
           "correct": true
         },
         {
-          "gameId": 401858243,
-          "matchup": "Wake Forest @ Louisville",
-          "pick": "Louisville",
-          "confidence": 77.88337369380903,
-          "result": "Louisville 27-30 Wake Forest",
-          "correct": false
+          "gameId": 401858236,
+          "matchup": "Bucknell @ Pittsburgh",
+          "pick": "Pittsburgh",
+          "confidence": 95.89552562533288,
+          "result": "Pittsburgh 59-0 Bucknell",
+          "correct": true
         },
         {
           "gameId": 401856704,
@@ -2505,43 +2505,27 @@
           "correct": true
         },
         {
+          "gameId": 401856813,
+          "matchup": "Colorado @ Baylor",
+          "pick": "Baylor",
+          "confidence": 75.0057811279775,
+          "result": "Baylor 23-13 Colorado",
+          "correct": true
+        },
+        {
+          "gameId": 401858242,
+          "matchup": "Virginia Tech @ Boston College",
+          "pick": "Virginia Tech",
+          "confidence": 84.12181593254454,
+          "result": "Boston College 14-21 Virginia Tech",
+          "correct": true
+        },
+        {
           "gameId": 401858465,
           "matchup": "Illinois @ Ohio State",
           "pick": "Ohio State",
           "confidence": 95.35351530128864,
           "result": "Ohio State 42-19 Illinois",
-          "correct": true
-        },
-        {
-          "gameId": 401860896,
-          "matchup": "Colorado State @ UTSA",
-          "pick": "UTSA",
-          "confidence": 84.31619914678006,
-          "result": "UTSA 59-45 Colorado State",
-          "correct": true
-        },
-        {
-          "gameId": 401860893,
-          "matchup": "San Diego State @ Toledo",
-          "pick": "Toledo",
-          "confidence": 61.34232287322965,
-          "result": "Toledo 41-16 San Diego State",
-          "correct": true
-        },
-        {
-          "gameId": 401858236,
-          "matchup": "Bucknell @ Pittsburgh",
-          "pick": "Pittsburgh",
-          "confidence": 95.89552562533288,
-          "result": "Pittsburgh 59-0 Bucknell",
-          "correct": true
-        },
-        {
-          "gameId": 401856805,
-          "matchup": "Sam Houston @ Texas Tech",
-          "pick": "Texas Tech",
-          "confidence": 98.37917485362333,
-          "result": "Texas Tech 49-14 Sam Houston",
           "correct": true
         },
         {
@@ -2561,19 +2545,35 @@
           "correct": true
         },
         {
-          "gameId": 401856813,
-          "matchup": "Colorado @ Baylor",
-          "pick": "Baylor",
-          "confidence": 75.0057811279775,
-          "result": "Baylor 23-13 Colorado",
+          "gameId": 401860896,
+          "matchup": "Colorado State @ UTSA",
+          "pick": "UTSA",
+          "confidence": 84.31619914678006,
+          "result": "UTSA 59-45 Colorado State",
           "correct": true
         },
         {
-          "gameId": 401858242,
-          "matchup": "Virginia Tech @ Boston College",
-          "pick": "Virginia Tech",
-          "confidence": 84.12181593254454,
-          "result": "Boston College 14-21 Virginia Tech",
+          "gameId": 401858243,
+          "matchup": "Wake Forest @ Louisville",
+          "pick": "Louisville",
+          "confidence": 77.88337369380903,
+          "result": "Louisville 27-30 Wake Forest",
+          "correct": false
+        },
+        {
+          "gameId": 401860893,
+          "matchup": "San Diego State @ Toledo",
+          "pick": "Toledo",
+          "confidence": 61.34232287322965,
+          "result": "Toledo 41-16 San Diego State",
+          "correct": true
+        },
+        {
+          "gameId": 401856805,
+          "matchup": "Sam Houston @ Texas Tech",
+          "pick": "Texas Tech",
+          "confidence": 98.37917485362333,
+          "result": "Texas Tech 49-14 Sam Houston",
           "correct": true
         },
         {
@@ -2633,43 +2633,11 @@
           "correct": false
         },
         {
-          "gameId": 401866426,
-          "matchup": "Robert Morris @ Buffalo",
-          "pick": "Buffalo",
-          "confidence": 94.3946517353472,
-          "result": "Buffalo 31-28 Robert Morris",
-          "correct": true
-        },
-        {
-          "gameId": 401866428,
-          "matchup": "Stonehill @ Ohio",
-          "pick": "Ohio",
-          "confidence": 95.52064332056297,
-          "result": "Ohio 35-7 Stonehill",
-          "correct": true
-        },
-        {
-          "gameId": 401861970,
-          "matchup": "UConn @ Miami (OH)",
-          "pick": "Miami (OH)",
-          "confidence": 55.583871653996,
-          "result": "Miami (OH) 24-21 UConn",
-          "correct": true
-        },
-        {
-          "gameId": 401858244,
-          "matchup": "William & Mary @ Duke",
-          "pick": "Duke",
-          "confidence": 95.48406220102494,
-          "result": "Duke 62-7 William & Mary",
-          "correct": true
-        },
-        {
-          "gameId": 401868188,
-          "matchup": "Gardner-Webb @ Marshall",
-          "pick": "Marshall",
-          "confidence": 91.57263489388285,
-          "result": "Marshall 36-35 Gardner-Webb",
+          "gameId": 401856699,
+          "matchup": "Ole Miss @ Florida",
+          "pick": "Florida",
+          "confidence": 61.604232717463766,
+          "result": "Florida 52-28 Ole Miss",
           "correct": true
         },
         {
@@ -2679,14 +2647,6 @@
           "confidence": 81.79346096391424,
           "result": "Georgia 41-13 Oklahoma",
           "correct": true
-        },
-        {
-          "gameId": 401856815,
-          "matchup": "TCU @ UCF",
-          "pick": "TCU",
-          "confidence": 55.81519111819022,
-          "result": "UCF 21-13 TCU",
-          "correct": false
         },
         {
           "gameId": 401864579,
@@ -2705,19 +2665,11 @@
           "correct": true
         },
         {
-          "gameId": 401856699,
-          "matchup": "Ole Miss @ Florida",
-          "pick": "Florida",
-          "confidence": 61.604232717463766,
-          "result": "Florida 52-28 Ole Miss",
-          "correct": true
-        },
-        {
-          "gameId": 401860897,
-          "matchup": "Boise State @ Western Michigan",
-          "pick": "Boise State",
-          "confidence": 72.1611524177357,
-          "result": "Western Michigan 7-32 Boise State",
+          "gameId": 401861970,
+          "matchup": "UConn @ Miami (OH)",
+          "pick": "Miami (OH)",
+          "confidence": 55.583871653996,
+          "result": "Miami (OH) 24-21 UConn",
           "correct": true
         },
         {
@@ -2729,11 +2681,51 @@
           "correct": false
         },
         {
-          "gameId": 401856806,
-          "matchup": "Houston @ Georgia Southern",
-          "pick": "Houston",
-          "confidence": 86.42406319135328,
-          "result": "Georgia Southern 28-42 Houston",
+          "gameId": 401856815,
+          "matchup": "TCU @ UCF",
+          "pick": "TCU",
+          "confidence": 55.81519111819022,
+          "result": "UCF 21-13 TCU",
+          "correct": false
+        },
+        {
+          "gameId": 401868188,
+          "matchup": "Gardner-Webb @ Marshall",
+          "pick": "Marshall",
+          "confidence": 91.57263489388285,
+          "result": "Marshall 36-35 Gardner-Webb",
+          "correct": true
+        },
+        {
+          "gameId": 401860897,
+          "matchup": "Boise State @ Western Michigan",
+          "pick": "Boise State",
+          "confidence": 72.1611524177357,
+          "result": "Western Michigan 7-32 Boise State",
+          "correct": true
+        },
+        {
+          "gameId": 401866428,
+          "matchup": "Stonehill @ Ohio",
+          "pick": "Ohio",
+          "confidence": 95.52064332056297,
+          "result": "Ohio 35-7 Stonehill",
+          "correct": true
+        },
+        {
+          "gameId": 401858244,
+          "matchup": "William & Mary @ Duke",
+          "pick": "Duke",
+          "confidence": 95.48406220102494,
+          "result": "Duke 62-7 William & Mary",
+          "correct": true
+        },
+        {
+          "gameId": 401866426,
+          "matchup": "Robert Morris @ Buffalo",
+          "pick": "Buffalo",
+          "confidence": 94.3946517353472,
+          "result": "Buffalo 31-28 Robert Morris",
           "correct": true
         },
         {
@@ -2742,6 +2734,14 @@
           "pick": "East Carolina",
           "confidence": 94.92189823695556,
           "result": "East Carolina 42-9 North Carolina Central",
+          "correct": true
+        },
+        {
+          "gameId": 401856806,
+          "matchup": "Houston @ Georgia Southern",
+          "pick": "Houston",
+          "confidence": 86.42406319135328,
+          "result": "Georgia Southern 28-42 Houston",
           "correct": true
         },
         {
@@ -2777,6 +2777,14 @@
           "correct": true
         },
         {
+          "gameId": 401869961,
+          "matchup": "James Madison @ Old Dominion",
+          "pick": "James Madison",
+          "confidence": 70.99558793262442,
+          "result": "Old Dominion 20-46 James Madison",
+          "correct": true
+        },
+        {
           "gameId": 401858239,
           "matchup": "Delaware @ Virginia",
           "pick": "Virginia",
@@ -2793,27 +2801,11 @@
           "correct": true
         },
         {
-          "gameId": 401869961,
-          "matchup": "James Madison @ Old Dominion",
-          "pick": "James Madison",
-          "confidence": 70.99558793262442,
-          "result": "Old Dominion 20-46 James Madison",
-          "correct": true
-        },
-        {
           "gameId": 401860892,
           "matchup": "Incarnate Word @ Texas State",
           "pick": "Texas State",
           "confidence": 93.22683030049241,
           "result": "Texas State 63-10 Incarnate Word",
-          "correct": true
-        },
-        {
-          "gameId": 401858238,
-          "matchup": "Central Michigan @ Miami",
-          "pick": "Miami",
-          "confidence": 99.26476944047509,
-          "result": "Miami 52-3 Central Michigan",
           "correct": true
         },
         {
@@ -2825,11 +2817,11 @@
           "correct": true
         },
         {
-          "gameId": 401862784,
-          "matchup": "Southern Miss @ Tulane",
-          "pick": "Tulane",
-          "confidence": 87.05501764717512,
-          "result": "Tulane 24-21 Southern Miss",
+          "gameId": 401858238,
+          "matchup": "Central Michigan @ Miami",
+          "pick": "Miami",
+          "confidence": 99.26476944047509,
+          "result": "Miami 52-3 Central Michigan",
           "correct": true
         },
         {
@@ -2849,11 +2841,11 @@
           "correct": true
         },
         {
-          "gameId": 401869931,
-          "matchup": "Kennesaw State @ Arkansas State",
-          "pick": "Arkansas State",
-          "confidence": 67.45480939457173,
-          "result": "Arkansas State 17-14 Kennesaw State",
+          "gameId": 401862784,
+          "matchup": "Southern Miss @ Tulane",
+          "pick": "Tulane",
+          "confidence": 87.05501764717512,
+          "result": "Tulane 24-21 Southern Miss",
           "correct": true
         },
         {
@@ -2881,6 +2873,14 @@
           "correct": true
         },
         {
+          "gameId": 401869931,
+          "matchup": "Kennesaw State @ Arkansas State",
+          "pick": "Arkansas State",
+          "confidence": 67.45480939457173,
+          "result": "Arkansas State 17-14 Kennesaw State",
+          "correct": true
+        },
+        {
           "gameId": 401862783,
           "matchup": "Houston Christian @ North Texas",
           "pick": "North Texas",
@@ -2897,27 +2897,11 @@
           "correct": true
         },
         {
-          "gameId": 401856702,
-          "matchup": "Texas A&M @ LSU",
-          "pick": "LSU",
-          "confidence": 75.3592239737083,
-          "result": "LSU 35-6 Texas A&M",
-          "correct": true
-        },
-        {
           "gameId": 401856804,
           "matchup": "Arizona @ Washington State",
           "pick": "Arizona",
           "confidence": 79.97238524587016,
           "result": "Washington State 24-34 Arizona",
-          "correct": true
-        },
-        {
-          "gameId": 401860894,
-          "matchup": "Troy @ Utah State",
-          "pick": "Utah State",
-          "confidence": 60.13220805145784,
-          "result": "Utah State 21-10 Troy",
           "correct": true
         },
         {
@@ -2929,19 +2913,27 @@
           "correct": true
         },
         {
+          "gameId": 401860894,
+          "matchup": "Troy @ Utah State",
+          "pick": "Utah State",
+          "confidence": 60.13220805145784,
+          "result": "Utah State 21-10 Troy",
+          "correct": true
+        },
+        {
+          "gameId": 401856702,
+          "matchup": "Texas A&M @ LSU",
+          "pick": "LSU",
+          "confidence": 75.3592239737083,
+          "result": "LSU 35-6 Texas A&M",
+          "correct": true
+        },
+        {
           "gameId": 401856703,
           "matchup": "Missouri @ Mississippi State",
           "pick": "Mississippi State",
           "confidence": 58.21659562336799,
           "result": "Mississippi State 31-24 Missouri",
-          "correct": true
-        },
-        {
-          "gameId": 401862782,
-          "matchup": "Florida Atlantic @ UL Monroe",
-          "pick": "Florida Atlantic",
-          "confidence": 79.94270461327258,
-          "result": "UL Monroe 17-45 Florida Atlantic",
           "correct": true
         },
         {
@@ -2953,11 +2945,19 @@
           "correct": true
         },
         {
-          "gameId": 401858241,
-          "matchup": "Missouri State @ SMU",
-          "pick": "SMU",
-          "confidence": 97.26328888784623,
-          "result": "SMU 34-24 Missouri State",
+          "gameId": 401862782,
+          "matchup": "Florida Atlantic @ UL Monroe",
+          "pick": "Florida Atlantic",
+          "confidence": 79.94270461327258,
+          "result": "UL Monroe 17-45 Florida Atlantic",
+          "correct": true
+        },
+        {
+          "gameId": 401866429,
+          "matchup": "Massachusetts @ Sacramento State",
+          "pick": "Massachusetts",
+          "confidence": 68.42131320023528,
+          "result": "Sacramento State 6-35 Massachusetts",
           "correct": true
         },
         {
@@ -2969,11 +2969,11 @@
           "correct": true
         },
         {
-          "gameId": 401866429,
-          "matchup": "Massachusetts @ Sacramento State",
-          "pick": "Massachusetts",
-          "confidence": 68.42131320023528,
-          "result": "Sacramento State 6-35 Massachusetts",
+          "gameId": 401858241,
+          "matchup": "Missouri State @ SMU",
+          "pick": "SMU",
+          "confidence": 97.26328888784623,
+          "result": "SMU 34-24 Missouri State",
           "correct": true
         },
         {
@@ -3033,20 +3033,20 @@
           "correct": true
         },
         {
-          "gameId": 401871050,
-          "matchup": "Liberty @ Delaware",
-          "pick": "Liberty",
-          "confidence": 70.43656631956681,
-          "result": "Delaware 14-30 Liberty",
-          "correct": true
-        },
-        {
           "gameId": 401858245,
           "matchup": "Pittsburgh @ Virginia Tech",
           "pick": "Virginia Tech",
           "confidence": 55.16589147607658,
           "result": "Virginia Tech 33-35 Pittsburgh",
           "correct": false
+        },
+        {
+          "gameId": 401871050,
+          "matchup": "Liberty @ Delaware",
+          "pick": "Liberty",
+          "confidence": 70.43656631956681,
+          "result": "Delaware 14-30 Liberty",
+          "correct": true
         },
         {
           "gameId": 401858476,
@@ -3065,35 +3065,11 @@
           "correct": true
         },
         {
-          "gameId": 401858250,
-          "matchup": "Notre Dame @ North Carolina",
-          "pick": "Notre Dame",
-          "confidence": 91.81117329341271,
-          "result": "North Carolina 26-37 Notre Dame",
-          "correct": true
-        },
-        {
-          "gameId": 401856707,
-          "matchup": "Alabama @ Mississippi State",
-          "pick": "Alabama",
-          "confidence": 67.08017654454765,
-          "result": "Mississippi State 23-56 Alabama",
-          "correct": true
-        },
-        {
-          "gameId": 401858252,
-          "matchup": "Syracuse @ UConn",
-          "pick": "Syracuse",
-          "confidence": 62.86112256239753,
-          "result": "UConn 41-42 Syracuse",
-          "correct": true
-        },
-        {
-          "gameId": 401858246,
-          "matchup": "Boston College @ SMU",
-          "pick": "SMU",
-          "confidence": 92.91036482638512,
-          "result": "SMU 25-16 Boston College",
+          "gameId": 401858251,
+          "matchup": "Stanford @ Wake Forest",
+          "pick": "Wake Forest",
+          "confidence": 86.21804078507017,
+          "result": "Wake Forest 57-3 Stanford",
           "correct": true
         },
         {
@@ -3105,11 +3081,27 @@
           "correct": true
         },
         {
-          "gameId": 401856807,
-          "matchup": "Middle Tennessee @ Kansas",
-          "pick": "Kansas",
-          "confidence": 90.40662342218143,
-          "result": "Kansas 55-0 Middle Tennessee",
+          "gameId": 401858246,
+          "matchup": "Boston College @ SMU",
+          "pick": "SMU",
+          "confidence": 92.91036482638512,
+          "result": "SMU 25-16 Boston College",
+          "correct": true
+        },
+        {
+          "gameId": 401858252,
+          "matchup": "Syracuse @ UConn",
+          "pick": "Syracuse",
+          "confidence": 62.86112256239753,
+          "result": "UConn 41-42 Syracuse",
+          "correct": true
+        },
+        {
+          "gameId": 401858250,
+          "matchup": "Notre Dame @ North Carolina",
+          "pick": "Notre Dame",
+          "confidence": 91.81117329341271,
+          "result": "North Carolina 26-37 Notre Dame",
           "correct": true
         },
         {
@@ -3121,11 +3113,11 @@
           "correct": true
         },
         {
-          "gameId": 401858251,
-          "matchup": "Stanford @ Wake Forest",
-          "pick": "Wake Forest",
-          "confidence": 86.21804078507017,
-          "result": "Wake Forest 57-3 Stanford",
+          "gameId": 401856707,
+          "matchup": "Alabama @ Mississippi State",
+          "pick": "Alabama",
+          "confidence": 67.08017654454765,
+          "result": "Mississippi State 23-56 Alabama",
           "correct": true
         },
         {
@@ -3142,6 +3134,14 @@
           "pick": "Iowa State",
           "confidence": 60.46754982328139,
           "result": "Iowa State 45-42 West Virginia",
+          "correct": true
+        },
+        {
+          "gameId": 401856807,
+          "matchup": "Middle Tennessee @ Kansas",
+          "pick": "Kansas",
+          "confidence": 90.40662342218143,
+          "result": "Kansas 55-0 Middle Tennessee",
           "correct": true
         },
         {
@@ -3177,22 +3177,6 @@
           "correct": true
         },
         {
-          "gameId": 401864515,
-          "matchup": "Wyoming @ North Dakota State",
-          "pick": "North Dakota State",
-          "confidence": 89.60655444281554,
-          "result": "North Dakota State 28-0 Wyoming",
-          "correct": true
-        },
-        {
-          "gameId": 401856710,
-          "matchup": "Auburn @ Tennessee",
-          "pick": "Tennessee",
-          "confidence": 70.039364258246,
-          "result": "Tennessee 24-14 Auburn",
-          "correct": true
-        },
-        {
           "gameId": 401862793,
           "matchup": "Samford @ UAB",
           "pick": "UAB",
@@ -3209,28 +3193,28 @@
           "correct": false
         },
         {
-          "gameId": 401869956,
-          "matchup": "Old Dominion @ Georgia State",
-          "pick": "Georgia State",
-          "confidence": 59.69738468909145,
-          "result": "Georgia State 42-10 Old Dominion",
-          "correct": true
-        },
-        {
-          "gameId": 401858247,
-          "matchup": "California @ UNLV",
-          "pick": "UNLV",
-          "confidence": 59.13229327173979,
-          "result": "UNLV 39-31 California",
-          "correct": true
-        },
-        {
-          "gameId": 401858248,
-          "matchup": "Louisville @ NC State",
-          "pick": "Louisville",
-          "confidence": 66.72810035949988,
-          "result": "NC State 31-28 Louisville",
+          "gameId": 401856708,
+          "matchup": "Florida @ Missouri",
+          "pick": "Florida",
+          "confidence": 63.327799024382095,
+          "result": "Missouri 45-17 Florida",
           "correct": false
+        },
+        {
+          "gameId": 401856710,
+          "matchup": "Auburn @ Tennessee",
+          "pick": "Tennessee",
+          "confidence": 70.039364258246,
+          "result": "Tennessee 24-14 Auburn",
+          "correct": true
+        },
+        {
+          "gameId": 401864515,
+          "matchup": "Wyoming @ North Dakota State",
+          "pick": "North Dakota State",
+          "confidence": 89.60655444281554,
+          "result": "North Dakota State 28-0 Wyoming",
+          "correct": true
         },
         {
           "gameId": 401858253,
@@ -3257,12 +3241,12 @@
           "correct": true
         },
         {
-          "gameId": 401856708,
-          "matchup": "Florida @ Missouri",
-          "pick": "Florida",
-          "confidence": 63.327799024382095,
-          "result": "Missouri 45-17 Florida",
-          "correct": false
+          "gameId": 401866434,
+          "matchup": "Ohio @ Kent State",
+          "pick": "Ohio",
+          "confidence": 62.313287828424926,
+          "result": "Kent State 10-13 Ohio",
+          "correct": true
         },
         {
           "gameId": 401866433,
@@ -3273,11 +3257,27 @@
           "correct": false
         },
         {
-          "gameId": 401866434,
-          "matchup": "Ohio @ Kent State",
-          "pick": "Ohio",
-          "confidence": 62.313287828424926,
-          "result": "Kent State 10-13 Ohio",
+          "gameId": 401858247,
+          "matchup": "California @ UNLV",
+          "pick": "UNLV",
+          "confidence": 59.13229327173979,
+          "result": "UNLV 39-31 California",
+          "correct": true
+        },
+        {
+          "gameId": 401858248,
+          "matchup": "Louisville @ NC State",
+          "pick": "Louisville",
+          "confidence": 66.72810035949988,
+          "result": "NC State 31-28 Louisville",
+          "correct": false
+        },
+        {
+          "gameId": 401869956,
+          "matchup": "Old Dominion @ Georgia State",
+          "pick": "Georgia State",
+          "confidence": 59.69738468909145,
+          "result": "Georgia State 42-10 Old Dominion",
           "correct": true
         },
         {
@@ -3289,14 +3289,6 @@
           "correct": true
         },
         {
-          "gameId": 401864514,
-          "matchup": "UTEP @ New Mexico",
-          "pick": "New Mexico",
-          "confidence": 94.59936782885667,
-          "result": "New Mexico 61-7 UTEP",
-          "correct": true
-        },
-        {
           "gameId": 401858475,
           "matchup": "Maryland @ Nebraska",
           "pick": "Nebraska",
@@ -3305,12 +3297,12 @@
           "correct": true
         },
         {
-          "gameId": 401856709,
-          "matchup": "Kentucky @ South Carolina",
-          "pick": "South Carolina",
-          "confidence": 58.54391957705375,
-          "result": "South Carolina 34-35 Kentucky",
-          "correct": false
+          "gameId": 401864514,
+          "matchup": "UTEP @ New Mexico",
+          "pick": "New Mexico",
+          "confidence": 94.59936782885667,
+          "result": "New Mexico 61-7 UTEP",
+          "correct": true
         },
         {
           "gameId": 401858472,
@@ -3321,12 +3313,12 @@
           "correct": false
         },
         {
-          "gameId": 401862790,
-          "matchup": "Texas Southern @ Florida Atlantic",
-          "pick": "Florida Atlantic",
-          "confidence": 98.23439993409947,
-          "result": "Florida Atlantic 66-10 Texas Southern",
-          "correct": true
+          "gameId": 401856709,
+          "matchup": "Kentucky @ South Carolina",
+          "pick": "South Carolina",
+          "confidence": 58.54391957705375,
+          "result": "South Carolina 34-35 Kentucky",
+          "correct": false
         },
         {
           "gameId": 401860899,
@@ -3337,19 +3329,11 @@
           "correct": true
         },
         {
-          "gameId": 401862788,
-          "matchup": "UTSA @ Rice",
-          "pick": "UTSA",
-          "confidence": 79.84299219989053,
-          "result": "Rice 14-16 UTSA",
-          "correct": true
-        },
-        {
-          "gameId": 401856818,
-          "matchup": "BYU @ TCU",
-          "pick": "BYU",
-          "confidence": 66.74721255663647,
-          "result": "TCU 10-17 BYU",
+          "gameId": 401862790,
+          "matchup": "Texas Southern @ Florida Atlantic",
+          "pick": "Florida Atlantic",
+          "confidence": 98.23439993409947,
+          "result": "Florida Atlantic 66-10 Texas Southern",
           "correct": true
         },
         {
@@ -3361,11 +3345,11 @@
           "correct": true
         },
         {
-          "gameId": 401871089,
-          "matchup": "UL Monroe @ South Alabama",
-          "pick": "South Alabama",
-          "confidence": 83.2108966409316,
-          "result": "South Alabama 52-35 UL Monroe",
+          "gameId": 401856818,
+          "matchup": "BYU @ TCU",
+          "pick": "BYU",
+          "confidence": 66.74721255663647,
+          "result": "TCU 10-17 BYU",
           "correct": true
         },
         {
@@ -3377,12 +3361,36 @@
           "correct": true
         },
         {
-          "gameId": 401862792,
-          "matchup": "Temple @ South Florida",
-          "pick": "South Florida",
-          "confidence": 68.77595012710279,
-          "result": "South Florida 13-17 Temple",
-          "correct": false
+          "gameId": 401871089,
+          "matchup": "UL Monroe @ South Alabama",
+          "pick": "South Alabama",
+          "confidence": 83.2108966409316,
+          "result": "South Alabama 52-35 UL Monroe",
+          "correct": true
+        },
+        {
+          "gameId": 401862788,
+          "matchup": "UTSA @ Rice",
+          "pick": "UTSA",
+          "confidence": 79.84299219989053,
+          "result": "Rice 14-16 UTSA",
+          "correct": true
+        },
+        {
+          "gameId": 401858478,
+          "matchup": "Washington @ USC",
+          "pick": "USC",
+          "confidence": 72.06611924356405,
+          "result": "USC 25-21 Washington",
+          "correct": true
+        },
+        {
+          "gameId": 401856821,
+          "matchup": "Texas Tech @ Colorado",
+          "pick": "Texas Tech",
+          "confidence": 83.01789602893841,
+          "result": "Colorado 7-29 Texas Tech",
+          "correct": true
         },
         {
           "gameId": 401869842,
@@ -3391,6 +3399,14 @@
           "confidence": 55.53781104046047,
           "result": "Louisiana Tech 31-29 Army",
           "correct": true
+        },
+        {
+          "gameId": 401862792,
+          "matchup": "Temple @ South Florida",
+          "pick": "South Florida",
+          "confidence": 68.77595012710279,
+          "result": "South Florida 13-17 Temple",
+          "correct": false
         },
         {
           "gameId": 401860898,
@@ -3409,35 +3425,11 @@
           "correct": true
         },
         {
-          "gameId": 401856821,
-          "matchup": "Texas Tech @ Colorado",
-          "pick": "Texas Tech",
-          "confidence": 83.01789602893841,
-          "result": "Colorado 7-29 Texas Tech",
-          "correct": true
-        },
-        {
-          "gameId": 401858478,
-          "matchup": "Washington @ USC",
-          "pick": "USC",
-          "confidence": 72.06611924356405,
-          "result": "USC 25-21 Washington",
-          "correct": true
-        },
-        {
           "gameId": 401856706,
           "matchup": "McNeese @ LSU",
           "pick": "LSU",
           "confidence": 96.90430854848266,
           "result": "LSU 63-14 McNeese",
-          "correct": true
-        },
-        {
-          "gameId": 401869932,
-          "matchup": "Arkansas State @ Louisiana",
-          "pick": "Louisiana",
-          "confidence": 67.05837899960645,
-          "result": "Louisiana 23-20 Arkansas State",
           "correct": true
         },
         {
@@ -3449,6 +3441,14 @@
           "correct": true
         },
         {
+          "gameId": 401869932,
+          "matchup": "Arkansas State @ Louisiana",
+          "pick": "Louisiana",
+          "confidence": 67.05837899960645,
+          "result": "Louisiana 23-20 Arkansas State",
+          "correct": true
+        },
+        {
           "gameId": 401860921,
           "matchup": "Fresno State @ Washington State",
           "pick": "Washington State",
@@ -3457,19 +3457,19 @@
           "correct": false
         },
         {
-          "gameId": 401860900,
-          "matchup": "Texas State @ San Diego State",
-          "pick": "Texas State",
-          "confidence": 76.31552927300184,
-          "result": "San Diego State 31-29 Texas State",
-          "correct": false
-        },
-        {
           "gameId": 401856817,
           "matchup": "Baylor @ Arizona State",
           "pick": "Arizona State",
           "confidence": 58.92783775830187,
           "result": "Arizona State 19-55 Baylor",
+          "correct": false
+        },
+        {
+          "gameId": 401860900,
+          "matchup": "Texas State @ San Diego State",
+          "pick": "Texas State",
+          "confidence": 76.31552927300184,
+          "result": "San Diego State 31-29 Texas State",
           "correct": false
         },
         {
@@ -3537,20 +3537,20 @@
           "correct": true
         },
         {
-          "gameId": 401869933,
-          "matchup": "South Alabama @ Arkansas State",
-          "pick": "Arkansas State",
-          "confidence": 57.82646105804149,
-          "result": "Arkansas State 49-56 South Alabama",
-          "correct": false
-        },
-        {
           "gameId": 401862794,
           "matchup": "South Florida @ UTSA",
           "pick": "UTSA",
           "confidence": 67.59147781737693,
           "result": "UTSA 31-24 South Florida",
           "correct": true
+        },
+        {
+          "gameId": 401869933,
+          "matchup": "South Alabama @ Arkansas State",
+          "pick": "Arkansas State",
+          "confidence": 57.82646105804149,
+          "result": "Arkansas State 49-56 South Alabama",
+          "correct": false
         },
         {
           "gameId": 401858254,
@@ -3593,35 +3593,11 @@
           "correct": true
         },
         {
-          "gameId": 401856824,
-          "matchup": "UCF @ Oklahoma State",
-          "pick": "Oklahoma State",
-          "confidence": 77.61804331676024,
-          "result": "Oklahoma State 42-28 UCF",
-          "correct": true
-        },
-        {
-          "gameId": 401858260,
-          "matchup": "Wake Forest @ NC State",
-          "pick": "Wake Forest",
-          "confidence": 62.196181384737436,
-          "result": "NC State 14-38 Wake Forest",
-          "correct": true
-        },
-        {
-          "gameId": 401856823,
-          "matchup": "Arizona @ West Virginia",
-          "pick": "Arizona",
-          "confidence": 61.47539975249625,
-          "result": "West Virginia 31-52 Arizona",
-          "correct": true
-        },
-        {
-          "gameId": 401858481,
-          "matchup": "Indiana @ Nebraska",
-          "pick": "Indiana",
-          "confidence": 71.51633284760493,
-          "result": "Nebraska 17-20 Indiana",
+          "gameId": 401856716,
+          "matchup": "Texas A&M @ Missouri",
+          "pick": "Missouri",
+          "confidence": 65.15793563153393,
+          "result": "Missouri 27-6 Texas A&M",
           "correct": true
         },
         {
@@ -3633,6 +3609,14 @@
           "correct": true
         },
         {
+          "gameId": 401856823,
+          "matchup": "Arizona @ West Virginia",
+          "pick": "Arizona",
+          "confidence": 61.47539975249625,
+          "result": "West Virginia 31-52 Arizona",
+          "correct": true
+        },
+        {
           "gameId": 401862795,
           "matchup": "Tulane @ Army",
           "pick": "Army",
@@ -3641,11 +3625,19 @@
           "correct": true
         },
         {
-          "gameId": 401856716,
-          "matchup": "Texas A&M @ Missouri",
-          "pick": "Missouri",
-          "confidence": 65.15793563153393,
-          "result": "Missouri 27-6 Texas A&M",
+          "gameId": 401858481,
+          "matchup": "Indiana @ Nebraska",
+          "pick": "Indiana",
+          "confidence": 71.51633284760493,
+          "result": "Nebraska 17-20 Indiana",
+          "correct": true
+        },
+        {
+          "gameId": 401856824,
+          "matchup": "UCF @ Oklahoma State",
+          "pick": "Oklahoma State",
+          "confidence": 77.61804331676024,
+          "result": "Oklahoma State 42-28 UCF",
           "correct": true
         },
         {
@@ -3655,6 +3647,14 @@
           "confidence": 62.573025046139605,
           "result": "Pittsburgh 17-21 North Carolina",
           "correct": false
+        },
+        {
+          "gameId": 401858260,
+          "matchup": "Wake Forest @ NC State",
+          "pick": "Wake Forest",
+          "confidence": 62.196181384737436,
+          "result": "NC State 14-38 Wake Forest",
+          "correct": true
         },
         {
           "gameId": 401858482,
@@ -3697,12 +3697,44 @@
           "correct": true
         },
         {
-          "gameId": 401866439,
-          "matchup": "Kent State @ Western Michigan",
-          "pick": "Western Michigan",
-          "confidence": 85.59249584495872,
-          "result": "Western Michigan 38-7 Kent State",
+          "gameId": 401866435,
+          "matchup": "Eastern Michigan @ Akron",
+          "pick": "Eastern Michigan",
+          "confidence": 64.94162341348311,
+          "result": "Akron 23-25 Eastern Michigan",
           "correct": true
+        },
+        {
+          "gameId": 401858484,
+          "matchup": "UCLA @ Oregon",
+          "pick": "Oregon",
+          "confidence": 76.69359107660918,
+          "result": "Oregon 15-17 UCLA",
+          "correct": false
+        },
+        {
+          "gameId": 401866438,
+          "matchup": "Central Michigan @ Ohio",
+          "pick": "Ohio",
+          "confidence": 61.568958738078514,
+          "result": "Ohio 31-14 Central Michigan",
+          "correct": true
+        },
+        {
+          "gameId": 401858259,
+          "matchup": "Virginia Tech @ California",
+          "pick": "Virginia Tech",
+          "confidence": 75.99757896252218,
+          "result": "California 25-20 Virginia Tech",
+          "correct": false
+        },
+        {
+          "gameId": 401866437,
+          "matchup": "Buffalo @ Toledo",
+          "pick": "Toledo",
+          "confidence": 90.72110958834321,
+          "result": "Toledo 8-23 Buffalo",
+          "correct": false
         },
         {
           "gameId": 401858257,
@@ -3710,6 +3742,14 @@
           "pick": "Notre Dame",
           "confidence": 99.07448812665149,
           "result": "Notre Dame 58-7 Stanford",
+          "correct": true
+        },
+        {
+          "gameId": 401866439,
+          "matchup": "Kent State @ Western Michigan",
+          "pick": "Western Michigan",
+          "confidence": 85.59249584495872,
+          "result": "Western Michigan 38-7 Kent State",
           "correct": true
         },
         {
@@ -3721,19 +3761,11 @@
           "correct": true
         },
         {
-          "gameId": 401866438,
-          "matchup": "Central Michigan @ Ohio",
-          "pick": "Ohio",
-          "confidence": 61.568958738078514,
-          "result": "Ohio 31-14 Central Michigan",
-          "correct": true
-        },
-        {
-          "gameId": 401858480,
-          "matchup": "Illinois @ Michigan State",
-          "pick": "Illinois",
-          "confidence": 58.12254731010107,
-          "result": "Michigan State 37-38 Illinois",
+          "gameId": 401856718,
+          "matchup": "Ole Miss @ Vanderbilt",
+          "pick": "Ole Miss",
+          "confidence": 74.83568955478206,
+          "result": "Vanderbilt 17-52 Ole Miss",
           "correct": true
         },
         {
@@ -3745,35 +3777,11 @@
           "correct": false
         },
         {
-          "gameId": 401858484,
-          "matchup": "UCLA @ Oregon",
-          "pick": "Oregon",
-          "confidence": 76.69359107660918,
-          "result": "Oregon 15-17 UCLA",
-          "correct": false
-        },
-        {
-          "gameId": 401866435,
-          "matchup": "Eastern Michigan @ Akron",
-          "pick": "Eastern Michigan",
-          "confidence": 64.94162341348311,
-          "result": "Akron 23-25 Eastern Michigan",
-          "correct": true
-        },
-        {
-          "gameId": 401856718,
-          "matchup": "Ole Miss @ Vanderbilt",
-          "pick": "Ole Miss",
-          "confidence": 74.83568955478206,
-          "result": "Vanderbilt 17-52 Ole Miss",
-          "correct": true
-        },
-        {
-          "gameId": 401866437,
-          "matchup": "Buffalo @ Toledo",
-          "pick": "Toledo",
-          "confidence": 90.72110958834321,
-          "result": "Toledo 8-23 Buffalo",
+          "gameId": 401856717,
+          "matchup": "Texas @ Oklahoma",
+          "pick": "Texas",
+          "confidence": 71.49032090795447,
+          "result": "Oklahoma 27-24 Texas",
           "correct": false
         },
         {
@@ -3785,12 +3793,12 @@
           "correct": false
         },
         {
-          "gameId": 401858259,
-          "matchup": "Virginia Tech @ California",
-          "pick": "Virginia Tech",
-          "confidence": 75.99757896252218,
-          "result": "California 25-20 Virginia Tech",
-          "correct": false
+          "gameId": 401858480,
+          "matchup": "Illinois @ Michigan State",
+          "pick": "Illinois",
+          "confidence": 58.12254731010107,
+          "result": "Michigan State 37-38 Illinois",
+          "correct": true
         },
         {
           "gameId": 401862796,
@@ -3799,14 +3807,6 @@
           "confidence": 96.65388353750438,
           "result": "North Texas 50-10 Charlotte",
           "correct": true
-        },
-        {
-          "gameId": 401856717,
-          "matchup": "Texas @ Oklahoma",
-          "pick": "Texas",
-          "confidence": 71.49032090795447,
-          "result": "Oklahoma 27-24 Texas",
-          "correct": false
         },
         {
           "gameId": 401861964,
@@ -3865,6 +3865,14 @@
           "correct": false
         },
         {
+          "gameId": 401864517,
+          "matchup": "Nevada @ UTEP",
+          "pick": "Nevada",
+          "confidence": 77.06528645098405,
+          "result": "UTEP 13-30 Nevada",
+          "correct": true
+        },
+        {
           "gameId": 401856715,
           "matchup": "LSU @ Kentucky",
           "pick": "LSU",
@@ -3873,11 +3881,35 @@
           "correct": false
         },
         {
-          "gameId": 401864517,
-          "matchup": "Nevada @ UTEP",
-          "pick": "Nevada",
-          "confidence": 77.06528645098405,
-          "result": "UTEP 13-30 Nevada",
+          "gameId": 401864516,
+          "matchup": "Air Force @ Northern Illinois",
+          "pick": "Air Force",
+          "confidence": 70.89033876338893,
+          "result": "Northern Illinois 7-28 Air Force",
+          "correct": true
+        },
+        {
+          "gameId": 401858258,
+          "matchup": "Syracuse @ Virginia",
+          "pick": "Virginia",
+          "confidence": 84.78405432855861,
+          "result": "Virginia 28-25 Syracuse",
+          "correct": true
+        },
+        {
+          "gameId": 401869949,
+          "matchup": "James Madison @ Georgia Southern",
+          "pick": "James Madison",
+          "confidence": 69.08323154209704,
+          "result": "Georgia Southern 24-27 James Madison",
+          "correct": true
+        },
+        {
+          "gameId": 401858485,
+          "matchup": "USC @ Penn State",
+          "pick": "USC",
+          "confidence": 53.623222818176,
+          "result": "Penn State 23-31 USC",
           "correct": true
         },
         {
@@ -3895,38 +3927,6 @@
           "confidence": 55.05307238402436,
           "result": "Alabama 17-20 Georgia",
           "correct": false
-        },
-        {
-          "gameId": 401858485,
-          "matchup": "USC @ Penn State",
-          "pick": "USC",
-          "confidence": 53.623222818176,
-          "result": "Penn State 23-31 USC",
-          "correct": true
-        },
-        {
-          "gameId": 401869949,
-          "matchup": "James Madison @ Georgia Southern",
-          "pick": "James Madison",
-          "confidence": 69.08323154209704,
-          "result": "Georgia Southern 24-27 James Madison",
-          "correct": true
-        },
-        {
-          "gameId": 401864516,
-          "matchup": "Air Force @ Northern Illinois",
-          "pick": "Air Force",
-          "confidence": 70.89033876338893,
-          "result": "Northern Illinois 7-28 Air Force",
-          "correct": true
-        },
-        {
-          "gameId": 401858258,
-          "matchup": "Syracuse @ Virginia",
-          "pick": "Virginia",
-          "confidence": 84.78405432855861,
-          "result": "Virginia 28-25 Syracuse",
-          "correct": true
         },
         {
           "gameId": 401856827,
@@ -4057,19 +4057,11 @@
           "correct": true
         },
         {
-          "gameId": 401858491,
-          "matchup": "Northwestern @ Michigan State",
-          "pick": "Northwestern",
-          "confidence": 71.47744977530141,
-          "result": "Michigan State 21-24 Northwestern",
-          "correct": true
-        },
-        {
-          "gameId": 401862802,
-          "matchup": "Florida Atlantic @ Army",
-          "pick": "Army",
-          "confidence": 56.18268279372186,
-          "result": "Army 56-24 Florida Atlantic",
+          "gameId": 401858268,
+          "matchup": "Virginia @ SMU",
+          "pick": "SMU",
+          "confidence": 76.43834230635453,
+          "result": "SMU 23-13 Virginia",
           "correct": true
         },
         {
@@ -4081,11 +4073,19 @@
           "correct": true
         },
         {
-          "gameId": 401869957,
-          "matchup": "Georgia State @ James Madison",
-          "pick": "James Madison",
-          "confidence": 74.00890221273164,
-          "result": "James Madison 49-22 Georgia State",
+          "gameId": 401862802,
+          "matchup": "Florida Atlantic @ Army",
+          "pick": "Army",
+          "confidence": 56.18268279372186,
+          "result": "Army 56-24 Florida Atlantic",
+          "correct": true
+        },
+        {
+          "gameId": 401858491,
+          "matchup": "Northwestern @ Michigan State",
+          "pick": "Northwestern",
+          "confidence": 71.47744977530141,
+          "result": "Michigan State 21-24 Northwestern",
           "correct": true
         },
         {
@@ -4105,6 +4105,22 @@
           "correct": true
         },
         {
+          "gameId": 401856724,
+          "matchup": "Florida @ Texas",
+          "pick": "Texas",
+          "confidence": 84.06921332138786,
+          "result": "Texas 24-27 Florida",
+          "correct": false
+        },
+        {
+          "gameId": 401869957,
+          "matchup": "Georgia State @ James Madison",
+          "pick": "James Madison",
+          "confidence": 74.00890221273164,
+          "result": "James Madison 49-22 Georgia State",
+          "correct": true
+        },
+        {
           "gameId": 401858261,
           "matchup": "Charleston Southern @ Clemson",
           "pick": "Clemson",
@@ -4113,11 +4129,11 @@
           "correct": true
         },
         {
-          "gameId": 401858268,
-          "matchup": "Virginia @ SMU",
-          "pick": "SMU",
-          "confidence": 76.43834230635453,
-          "result": "SMU 23-13 Virginia",
+          "gameId": 401858488,
+          "matchup": "Ohio State @ Indiana",
+          "pick": "Ohio State",
+          "confidence": 58.039150535260056,
+          "result": "Indiana 15-19 Ohio State",
           "correct": true
         },
         {
@@ -4129,36 +4145,12 @@
           "correct": false
         },
         {
-          "gameId": 401858488,
-          "matchup": "Ohio State @ Indiana",
-          "pick": "Ohio State",
-          "confidence": 58.039150535260056,
-          "result": "Indiana 15-19 Ohio State",
-          "correct": true
-        },
-        {
-          "gameId": 401856724,
-          "matchup": "Florida @ Texas",
-          "pick": "Texas",
-          "confidence": 84.06921332138786,
-          "result": "Texas 24-27 Florida",
-          "correct": false
-        },
-        {
           "gameId": 401858489,
           "matchup": "Rutgers @ Maryland",
           "pick": "Maryland",
           "confidence": 67.48908603335934,
           "result": "Maryland 30-37 Rutgers",
           "correct": false
-        },
-        {
-          "gameId": 401866442,
-          "matchup": "Massachusetts @ Buffalo",
-          "pick": "Buffalo",
-          "confidence": 67.96410228350449,
-          "result": "Buffalo 25-18 Massachusetts",
-          "correct": true
         },
         {
           "gameId": 401856725,
@@ -4177,35 +4169,19 @@
           "correct": false
         },
         {
+          "gameId": 401866442,
+          "matchup": "Massachusetts @ Buffalo",
+          "pick": "Buffalo",
+          "confidence": 67.96410228350449,
+          "result": "Buffalo 25-18 Massachusetts",
+          "correct": true
+        },
+        {
           "gameId": 401866443,
           "matchup": "Western Michigan @ Central Michigan",
           "pick": "Western Michigan",
           "confidence": 71.14759657170463,
           "result": "Central Michigan 14-21 Western Michigan",
-          "correct": true
-        },
-        {
-          "gameId": 401858266,
-          "matchup": "North Carolina @ Duke",
-          "pick": "Duke",
-          "confidence": 61.2598460442438,
-          "result": "Duke 20-24 North Carolina",
-          "correct": false
-        },
-        {
-          "gameId": 401856719,
-          "matchup": "Auburn @ Georgia",
-          "pick": "Georgia",
-          "confidence": 91.63071992864033,
-          "result": "Georgia 24-27 Auburn",
-          "correct": false
-        },
-        {
-          "gameId": 401864522,
-          "matchup": "Northern Illinois @ Wyoming",
-          "pick": "Wyoming",
-          "confidence": 72.90365934035367,
-          "result": "Wyoming 41-23 Northern Illinois",
           "correct": true
         },
         {
@@ -4217,19 +4193,19 @@
           "correct": true
         },
         {
-          "gameId": 401864524,
-          "matchup": "UNLV @ Air Force",
-          "pick": "Air Force",
-          "confidence": 58.04068463501362,
-          "result": "Air Force 41-31 UNLV",
+          "gameId": 401866444,
+          "matchup": "Toledo @ Eastern Michigan",
+          "pick": "Toledo",
+          "confidence": 71.62160502519295,
+          "result": "Eastern Michigan 14-34 Toledo",
           "correct": true
         },
         {
-          "gameId": 401856723,
-          "matchup": "Alabama @ Tennessee",
-          "pick": "Alabama",
-          "confidence": 68.41160321718544,
-          "result": "Tennessee 26-10 Alabama",
+          "gameId": 401858266,
+          "matchup": "North Carolina @ Duke",
+          "pick": "Duke",
+          "confidence": 61.2598460442438,
+          "result": "Duke 20-24 North Carolina",
           "correct": false
         },
         {
@@ -4241,20 +4217,20 @@
           "correct": true
         },
         {
-          "gameId": 401866478,
-          "matchup": "Akron @ Miami (OH)",
-          "pick": "Miami (OH)",
-          "confidence": 78.10243054699114,
-          "result": "Miami (OH) 34-14 Akron",
-          "correct": true
-        },
-        {
           "gameId": 401858264,
           "matchup": "Georgia Tech @ Virginia Tech",
           "pick": "Virginia Tech",
           "confidence": 75.13518713248799,
           "result": "Virginia Tech 34-24 Georgia Tech",
           "correct": true
+        },
+        {
+          "gameId": 401856723,
+          "matchup": "Alabama @ Tennessee",
+          "pick": "Alabama",
+          "confidence": 68.41160321718544,
+          "result": "Tennessee 26-10 Alabama",
+          "correct": false
         },
         {
           "gameId": 401856721,
@@ -4265,11 +4241,35 @@
           "correct": true
         },
         {
-          "gameId": 401866444,
-          "matchup": "Toledo @ Eastern Michigan",
-          "pick": "Toledo",
-          "confidence": 71.62160502519295,
-          "result": "Eastern Michigan 14-34 Toledo",
+          "gameId": 401864524,
+          "matchup": "UNLV @ Air Force",
+          "pick": "Air Force",
+          "confidence": 58.04068463501362,
+          "result": "Air Force 41-31 UNLV",
+          "correct": true
+        },
+        {
+          "gameId": 401864522,
+          "matchup": "Northern Illinois @ Wyoming",
+          "pick": "Wyoming",
+          "confidence": 72.90365934035367,
+          "result": "Wyoming 41-23 Northern Illinois",
+          "correct": true
+        },
+        {
+          "gameId": 401856719,
+          "matchup": "Auburn @ Georgia",
+          "pick": "Georgia",
+          "confidence": 91.63071992864033,
+          "result": "Georgia 24-27 Auburn",
+          "correct": false
+        },
+        {
+          "gameId": 401866478,
+          "matchup": "Akron @ Miami (OH)",
+          "pick": "Miami (OH)",
+          "confidence": 78.10243054699114,
+          "result": "Miami (OH) 34-14 Akron",
           "correct": true
         },
         {
@@ -4297,20 +4297,20 @@
           "correct": true
         },
         {
+          "gameId": 401858263,
+          "matchup": "Florida State @ Miami",
+          "pick": "Miami",
+          "confidence": 92.48851394879041,
+          "result": "Miami 43-35 Florida State",
+          "correct": true
+        },
+        {
           "gameId": 401856726,
           "matchup": "Arkansas @ Vanderbilt",
           "pick": "Vanderbilt",
           "confidence": 66.73601535303614,
           "result": "Vanderbilt 21-31 Arkansas",
           "correct": false
-        },
-        {
-          "gameId": 401864520,
-          "matchup": "Nevada @ North Dakota State",
-          "pick": "North Dakota State",
-          "confidence": 85.79298707114486,
-          "result": "North Dakota State 31-17 Nevada",
-          "correct": true
         },
         {
           "gameId": 401856832,
@@ -4321,22 +4321,6 @@
           "correct": false
         },
         {
-          "gameId": 401869934,
-          "matchup": "Arkansas State @ Southern Miss",
-          "pick": "Arkansas State",
-          "confidence": 64.49740057962019,
-          "result": "Southern Miss 13-23 Arkansas State",
-          "correct": true
-        },
-        {
-          "gameId": 401858263,
-          "matchup": "Florida State @ Miami",
-          "pick": "Miami",
-          "confidence": 92.48851394879041,
-          "result": "Miami 43-35 Florida State",
-          "correct": true
-        },
-        {
           "gameId": 401862806,
           "matchup": "Kent State @ South Florida",
           "pick": "South Florida",
@@ -4345,11 +4329,19 @@
           "correct": true
         },
         {
-          "gameId": 401858265,
-          "matchup": "Louisville @ Syracuse",
-          "pick": "Louisville",
-          "confidence": 84.60300007778976,
-          "result": "Syracuse 26-34 Louisville",
+          "gameId": 401869934,
+          "matchup": "Arkansas State @ Southern Miss",
+          "pick": "Arkansas State",
+          "confidence": 64.49740057962019,
+          "result": "Southern Miss 13-23 Arkansas State",
+          "correct": true
+        },
+        {
+          "gameId": 401864520,
+          "matchup": "Nevada @ North Dakota State",
+          "pick": "North Dakota State",
+          "confidence": 85.79298707114486,
+          "result": "North Dakota State 31-17 Nevada",
           "correct": true
         },
         {
@@ -4369,6 +4361,22 @@
           "correct": true
         },
         {
+          "gameId": 401856809,
+          "matchup": "Notre Dame @ BYU",
+          "pick": "Notre Dame",
+          "confidence": 75.70955554417996,
+          "result": "BYU 28-24 Notre Dame",
+          "correct": false
+        },
+        {
+          "gameId": 401858265,
+          "matchup": "Louisville @ Syracuse",
+          "pick": "Louisville",
+          "confidence": 84.60300007778976,
+          "result": "Syracuse 26-34 Louisville",
+          "correct": true
+        },
+        {
           "gameId": 401858262,
           "matchup": "Elon @ Stanford",
           "pick": "Stanford",
@@ -4385,12 +4393,12 @@
           "correct": false
         },
         {
-          "gameId": 401856809,
-          "matchup": "Notre Dame @ BYU",
-          "pick": "Notre Dame",
-          "confidence": 75.70955554417996,
-          "result": "BYU 28-24 Notre Dame",
-          "correct": false
+          "gameId": 401871091,
+          "matchup": "Louisiana Tech @ UL Monroe",
+          "pick": "Louisiana Tech",
+          "confidence": 83.20594382410756,
+          "result": "UL Monroe 0-24 Louisiana Tech",
+          "correct": true
         },
         {
           "gameId": 401862804,
@@ -4398,14 +4406,6 @@
           "pick": "UTSA",
           "confidence": 67.40518800937895,
           "result": "UTSA 38-34 Navy",
-          "correct": true
-        },
-        {
-          "gameId": 401871091,
-          "matchup": "Louisiana Tech @ UL Monroe",
-          "pick": "Louisiana Tech",
-          "confidence": 83.20594382410756,
-          "result": "UL Monroe 0-24 Louisiana Tech",
           "correct": true
         },
         {
@@ -4505,20 +4505,20 @@
           "correct": true
         },
         {
-          "gameId": 401871056,
-          "matchup": "Liberty @ Kennesaw State",
-          "pick": "Liberty",
-          "confidence": 74.08541700486127,
-          "result": "Kennesaw State 6-34 Liberty",
-          "correct": true
-        },
-        {
           "gameId": 401869845,
           "matchup": "James Madison @ App State",
           "pick": "James Madison",
           "confidence": 81.22823462118347,
           "result": "App State 34-31 James Madison",
           "correct": false
+        },
+        {
+          "gameId": 401871056,
+          "matchup": "Liberty @ Kennesaw State",
+          "pick": "Liberty",
+          "confidence": 74.08541700486127,
+          "result": "Kennesaw State 6-34 Liberty",
+          "correct": true
         },
         {
           "gameId": 401862807,
@@ -4529,20 +4529,20 @@
           "correct": true
         },
         {
-          "gameId": 401861965,
-          "matchup": "Massachusetts @ UConn",
-          "pick": "UConn",
-          "confidence": 82.42929018570155,
-          "result": "UConn 35-16 Massachusetts",
-          "correct": true
-        },
-        {
           "gameId": 401858271,
           "matchup": "Duke @ Virginia",
           "pick": "Virginia",
           "confidence": 58.50047523952699,
           "result": "Virginia 16-19 Duke",
           "correct": false
+        },
+        {
+          "gameId": 401861965,
+          "matchup": "Massachusetts @ UConn",
+          "pick": "UConn",
+          "confidence": 82.42929018570155,
+          "result": "UConn 35-16 Massachusetts",
+          "correct": true
         },
         {
           "gameId": 401862808,
@@ -4569,27 +4569,11 @@
           "correct": false
         },
         {
-          "gameId": 401866450,
-          "matchup": "Western Michigan @ Toledo",
-          "pick": "Toledo",
-          "confidence": 59.310022606123155,
-          "result": "Toledo 45-38 Western Michigan",
-          "correct": true
-        },
-        {
           "gameId": 401858496,
           "matchup": "Indiana @ Michigan",
           "pick": "Indiana",
           "confidence": 71.39465710123815,
           "result": "Michigan 6-13 Indiana",
-          "correct": true
-        },
-        {
-          "gameId": 401858274,
-          "matchup": "Pittsburgh @ Miami",
-          "pick": "Miami",
-          "confidence": 92.38954137052443,
-          "result": "Miami 52-23 Pittsburgh",
           "correct": true
         },
         {
@@ -4601,12 +4585,12 @@
           "correct": true
         },
         {
-          "gameId": 401856841,
-          "matchup": "West Virginia @ TCU",
-          "pick": "TCU",
-          "confidence": 76.1735067242342,
-          "result": "TCU 20-24 West Virginia",
-          "correct": false
+          "gameId": 401866450,
+          "matchup": "Western Michigan @ Toledo",
+          "pick": "Toledo",
+          "confidence": 59.310022606123155,
+          "result": "Toledo 45-38 Western Michigan",
+          "correct": true
         },
         {
           "gameId": 401856840,
@@ -4617,11 +4601,19 @@
           "correct": false
         },
         {
-          "gameId": 401856728,
-          "matchup": "LSU @ Auburn",
-          "pick": "LSU",
-          "confidence": 68.56241603126617,
-          "result": "Auburn 17-38 LSU",
+          "gameId": 401856841,
+          "matchup": "West Virginia @ TCU",
+          "pick": "TCU",
+          "confidence": 76.1735067242342,
+          "result": "TCU 20-24 West Virginia",
+          "correct": false
+        },
+        {
+          "gameId": 401858274,
+          "matchup": "Pittsburgh @ Miami",
+          "pick": "Miami",
+          "confidence": 92.38954137052443,
+          "result": "Miami 52-23 Pittsburgh",
           "correct": true
         },
         {
@@ -4633,19 +4625,19 @@
           "correct": true
         },
         {
+          "gameId": 401856728,
+          "matchup": "LSU @ Auburn",
+          "pick": "LSU",
+          "confidence": 68.56241603126617,
+          "result": "Auburn 17-38 LSU",
+          "correct": true
+        },
+        {
           "gameId": 401862809,
           "matchup": "Rice @ Florida Atlantic",
           "pick": "Florida Atlantic",
           "confidence": 78.16983203115035,
           "result": "Florida Atlantic 51-49 Rice",
-          "correct": true
-        },
-        {
-          "gameId": 401856834,
-          "matchup": "Baylor @ Kansas",
-          "pick": "Kansas",
-          "confidence": 52.113411558254356,
-          "result": "Kansas 25-24 Baylor",
           "correct": true
         },
         {
@@ -4665,28 +4657,20 @@
           "correct": true
         },
         {
+          "gameId": 401856834,
+          "matchup": "Baylor @ Kansas",
+          "pick": "Kansas",
+          "confidence": 52.113411558254356,
+          "result": "Kansas 25-24 Baylor",
+          "correct": true
+        },
+        {
           "gameId": 401858495,
           "matchup": "Oregon @ Illinois",
           "pick": "Oregon",
           "confidence": 77.428584021294,
           "result": "Illinois 21-10 Oregon",
           "correct": false
-        },
-        {
-          "gameId": 401856835,
-          "matchup": "BYU @ UCF",
-          "pick": "BYU",
-          "confidence": 71.26714431504388,
-          "result": "UCF 39-31 BYU",
-          "correct": false
-        },
-        {
-          "gameId": 401856731,
-          "matchup": "Tennessee @ South Carolina",
-          "pick": "South Carolina",
-          "confidence": 54.22081298465732,
-          "result": "South Carolina 27-24 Tennessee",
-          "correct": true
         },
         {
           "gameId": 401862810,
@@ -4697,11 +4681,11 @@
           "correct": true
         },
         {
-          "gameId": 401856727,
-          "matchup": "Texas A&M @ Alabama",
-          "pick": "Alabama",
-          "confidence": 84.66801421521608,
-          "result": "Alabama 31-20 Texas A&M",
+          "gameId": 401866447,
+          "matchup": "Sacramento State @ Ball State",
+          "pick": "Ball State",
+          "confidence": 85.10772684884886,
+          "result": "Ball State 34-17 Sacramento State",
           "correct": true
         },
         {
@@ -4713,19 +4697,19 @@
           "correct": true
         },
         {
-          "gameId": 401858273,
-          "matchup": "Boston College @ Georgia Tech",
-          "pick": "Georgia Tech",
-          "confidence": 67.58172439938701,
-          "result": "Georgia Tech 27-49 Boston College",
-          "correct": false
+          "gameId": 401856731,
+          "matchup": "Tennessee @ South Carolina",
+          "pick": "South Carolina",
+          "confidence": 54.22081298465732,
+          "result": "South Carolina 27-24 Tennessee",
+          "correct": true
         },
         {
-          "gameId": 401856730,
-          "matchup": "Oklahoma @ Mississippi State",
-          "pick": "Oklahoma",
-          "confidence": 51.99142605009235,
-          "result": "Mississippi State 15-23 Oklahoma",
+          "gameId": 401864526,
+          "matchup": "Hawai'i @ Northern Illinois",
+          "pick": "Hawai'i",
+          "confidence": 59.234300298403554,
+          "result": "Northern Illinois 21-56 Hawai'i",
           "correct": true
         },
         {
@@ -4737,6 +4721,30 @@
           "correct": true
         },
         {
+          "gameId": 401856730,
+          "matchup": "Oklahoma @ Mississippi State",
+          "pick": "Oklahoma",
+          "confidence": 51.99142605009235,
+          "result": "Mississippi State 15-23 Oklahoma",
+          "correct": true
+        },
+        {
+          "gameId": 401856727,
+          "matchup": "Texas A&M @ Alabama",
+          "pick": "Alabama",
+          "confidence": 84.66801421521608,
+          "result": "Alabama 31-20 Texas A&M",
+          "correct": true
+        },
+        {
+          "gameId": 401856835,
+          "matchup": "BYU @ UCF",
+          "pick": "BYU",
+          "confidence": 71.26714431504388,
+          "result": "UCF 39-31 BYU",
+          "correct": false
+        },
+        {
           "gameId": 401858497,
           "matchup": "Iowa @ Minnesota",
           "pick": "Iowa",
@@ -4745,20 +4753,12 @@
           "correct": false
         },
         {
-          "gameId": 401866447,
-          "matchup": "Sacramento State @ Ball State",
-          "pick": "Ball State",
-          "confidence": 85.10772684884886,
-          "result": "Ball State 34-17 Sacramento State",
-          "correct": true
-        },
-        {
-          "gameId": 401864526,
-          "matchup": "Hawai'i @ Northern Illinois",
-          "pick": "Hawai'i",
-          "confidence": 59.234300298403554,
-          "result": "Northern Illinois 21-56 Hawai'i",
-          "correct": true
+          "gameId": 401858273,
+          "matchup": "Boston College @ Georgia Tech",
+          "pick": "Georgia Tech",
+          "confidence": 67.58172439938701,
+          "result": "Georgia Tech 27-49 Boston College",
+          "correct": false
         },
         {
           "gameId": 401856839,
@@ -4793,20 +4793,20 @@
           "correct": true
         },
         {
-          "gameId": 401864528,
-          "matchup": "San José State @ Nevada",
-          "pick": "Nevada",
-          "confidence": 68.08258213154478,
-          "result": "Nevada 28-13 San José State",
-          "correct": true
-        },
-        {
           "gameId": 401869967,
           "matchup": "Louisiana @ Southern Miss",
           "pick": "Louisiana",
           "confidence": 79.85074035512353,
           "result": "Southern Miss 35-31 Louisiana",
           "correct": false
+        },
+        {
+          "gameId": 401864528,
+          "matchup": "San José State @ Nevada",
+          "pick": "Nevada",
+          "confidence": 68.08258213154478,
+          "result": "Nevada 28-13 San José State",
+          "correct": true
         },
         {
           "gameId": 401860907,
@@ -4825,19 +4825,19 @@
           "correct": false
         },
         {
-          "gameId": 401869935,
-          "matchup": "Georgia State @ Arkansas State",
-          "pick": "Georgia State",
-          "confidence": 55.916001086110924,
-          "result": "Arkansas State 38-32 Georgia State",
-          "correct": false
-        },
-        {
           "gameId": 401858276,
           "matchup": "Virginia Tech @ Clemson",
           "pick": "Clemson",
           "confidence": 59.951838289143645,
           "result": "Clemson 16-20 Virginia Tech",
+          "correct": false
+        },
+        {
+          "gameId": 401869935,
+          "matchup": "Georgia State @ Arkansas State",
+          "pick": "Georgia State",
+          "confidence": 55.916001086110924,
+          "result": "Arkansas State 38-32 Georgia State",
           "correct": false
         },
         {
@@ -4849,12 +4849,12 @@
           "correct": true
         },
         {
-          "gameId": 401856838,
-          "matchup": "Iowa State @ Arizona",
-          "pick": "Arizona",
-          "confidence": 81.28411340636609,
-          "result": "Arizona 39-3 Iowa State",
-          "correct": true
+          "gameId": 401858275,
+          "matchup": "Syracuse @ North Carolina",
+          "pick": "North Carolina",
+          "confidence": 73.5457923778582,
+          "result": "North Carolina 30-31 Syracuse",
+          "correct": false
         },
         {
           "gameId": 401860906,
@@ -4865,11 +4865,11 @@
           "correct": true
         },
         {
-          "gameId": 401856732,
-          "matchup": "Ole Miss @ Texas",
-          "pick": "Texas",
-          "confidence": 58.81527474558178,
-          "result": "Texas 34-27 Ole Miss",
+          "gameId": 401856838,
+          "matchup": "Iowa State @ Arizona",
+          "pick": "Arizona",
+          "confidence": 81.28411340636609,
+          "result": "Arizona 39-3 Iowa State",
           "correct": true
         },
         {
@@ -4881,19 +4881,19 @@
           "correct": true
         },
         {
+          "gameId": 401856732,
+          "matchup": "Ole Miss @ Texas",
+          "pick": "Texas",
+          "confidence": 58.81527474558178,
+          "result": "Texas 34-27 Ole Miss",
+          "correct": true
+        },
+        {
           "gameId": 401858500,
           "matchup": "USC @ Wisconsin",
           "pick": "USC",
           "confidence": 54.5844319253665,
           "result": "Wisconsin 24-7 USC",
-          "correct": false
-        },
-        {
-          "gameId": 401858275,
-          "matchup": "Syracuse @ North Carolina",
-          "pick": "North Carolina",
-          "confidence": 73.5457923778582,
-          "result": "North Carolina 30-31 Syracuse",
           "correct": false
         },
         {
@@ -5001,22 +5001,6 @@
           "correct": false
         },
         {
-          "gameId": 401858277,
-          "matchup": "California @ NC State",
-          "pick": "NC State",
-          "confidence": 77.46665064953537,
-          "result": "NC State 31-10 California",
-          "correct": true
-        },
-        {
-          "gameId": 401859185,
-          "matchup": "Notre Dame @ Navy",
-          "pick": "Notre Dame",
-          "confidence": 97.12524981783623,
-          "result": "Navy 13-35 Notre Dame",
-          "correct": true
-        },
-        {
           "gameId": 401858278,
           "matchup": "SMU @ Syracuse",
           "pick": "SMU",
@@ -5041,14 +5025,6 @@
           "correct": true
         },
         {
-          "gameId": 401866452,
-          "matchup": "Bowling Green @ Western Michigan",
-          "pick": "Western Michigan",
-          "confidence": 85.20711875632911,
-          "result": "Western Michigan 23-10 Bowling Green",
-          "correct": true
-        },
-        {
           "gameId": 401862816,
           "matchup": "UAB @ South Florida",
           "pick": "South Florida",
@@ -5057,19 +5033,43 @@
           "correct": true
         },
         {
-          "gameId": 401858503,
-          "matchup": "Illinois @ Maryland",
-          "pick": "Illinois",
-          "confidence": 58.820532989717556,
-          "result": "Maryland 17-20 Illinois",
-          "correct": true
-        },
-        {
           "gameId": 401856842,
           "matchup": "Arizona @ Texas Tech",
           "pick": "Texas Tech",
           "confidence": 62.33331455554799,
           "result": "Texas Tech 34-26 Arizona",
+          "correct": true
+        },
+        {
+          "gameId": 401858277,
+          "matchup": "California @ NC State",
+          "pick": "NC State",
+          "confidence": 77.46665064953537,
+          "result": "NC State 31-10 California",
+          "correct": true
+        },
+        {
+          "gameId": 401859185,
+          "matchup": "Notre Dame @ Navy",
+          "pick": "Notre Dame",
+          "confidence": 97.12524981783623,
+          "result": "Navy 13-35 Notre Dame",
+          "correct": true
+        },
+        {
+          "gameId": 401866452,
+          "matchup": "Bowling Green @ Western Michigan",
+          "pick": "Western Michigan",
+          "confidence": 85.20711875632911,
+          "result": "Western Michigan 23-10 Bowling Green",
+          "correct": true
+        },
+        {
+          "gameId": 401858503,
+          "matchup": "Illinois @ Maryland",
+          "pick": "Illinois",
+          "confidence": 58.820532989717556,
+          "result": "Maryland 17-20 Illinois",
           "correct": true
         },
         {
@@ -5121,14 +5121,6 @@
           "correct": true
         },
         {
-          "gameId": 401861966,
-          "matchup": "UConn @ Air Force",
-          "pick": "Air Force",
-          "confidence": 59.03824343317129,
-          "result": "Air Force 35-26 UConn",
-          "correct": true
-        },
-        {
           "gameId": 401871097,
           "matchup": "Louisiana Tech @ South Alabama",
           "pick": "Louisiana Tech",
@@ -5137,11 +5129,35 @@
           "correct": true
         },
         {
+          "gameId": 401861966,
+          "matchup": "UConn @ Air Force",
+          "pick": "Air Force",
+          "confidence": 59.03824343317129,
+          "result": "Air Force 35-26 UConn",
+          "correct": true
+        },
+        {
           "gameId": 401858283,
           "matchup": "Stanford @ Louisville",
           "pick": "Louisville",
           "confidence": 93.82323581067169,
           "result": "Louisville 52-24 Stanford",
+          "correct": true
+        },
+        {
+          "gameId": 401871059,
+          "matchup": "Florida International @ Liberty",
+          "pick": "Liberty",
+          "confidence": 84.9012185731468,
+          "result": "Liberty 49-10 Florida International",
+          "correct": true
+        },
+        {
+          "gameId": 401858505,
+          "matchup": "Northwestern @ Oregon",
+          "pick": "Oregon",
+          "confidence": 63.90005924211739,
+          "result": "Oregon 34-26 Northwestern",
           "correct": true
         },
         {
@@ -5161,43 +5177,11 @@
           "correct": true
         },
         {
-          "gameId": 401858501,
-          "matchup": "Minnesota @ Indiana",
-          "pick": "Indiana",
-          "confidence": 92.16930263698092,
-          "result": "Indiana 23-16 Minnesota",
-          "correct": true
-        },
-        {
-          "gameId": 401871059,
-          "matchup": "Florida International @ Liberty",
-          "pick": "Liberty",
-          "confidence": 84.9012185731468,
-          "result": "Liberty 49-10 Florida International",
-          "correct": true
-        },
-        {
           "gameId": 401856845,
           "matchup": "Kansas @ TCU",
           "pick": "TCU",
           "confidence": 67.18543224102307,
           "result": "TCU 22-16 Kansas",
-          "correct": true
-        },
-        {
-          "gameId": 401858505,
-          "matchup": "Northwestern @ Oregon",
-          "pick": "Oregon",
-          "confidence": 63.90005924211739,
-          "result": "Oregon 34-26 Northwestern",
-          "correct": true
-        },
-        {
-          "gameId": 401864531,
-          "matchup": "UTEP @ North Dakota State",
-          "pick": "North Dakota State",
-          "confidence": 94.58381430401815,
-          "result": "North Dakota State 31-7 UTEP",
           "correct": true
         },
         {
@@ -5214,6 +5198,22 @@
           "pick": "Georgia",
           "confidence": 81.66364746134893,
           "result": "Georgia 27-8 Florida",
+          "correct": true
+        },
+        {
+          "gameId": 401864531,
+          "matchup": "UTEP @ North Dakota State",
+          "pick": "North Dakota State",
+          "confidence": 94.58381430401815,
+          "result": "North Dakota State 31-7 UTEP",
+          "correct": true
+        },
+        {
+          "gameId": 401858501,
+          "matchup": "Minnesota @ Indiana",
+          "pick": "Indiana",
+          "confidence": 92.16930263698092,
+          "result": "Indiana 23-16 Minnesota",
           "correct": true
         },
         {
@@ -5241,11 +5241,11 @@
           "correct": true
         },
         {
-          "gameId": 401858506,
-          "matchup": "Purdue @ Penn State",
-          "pick": "Penn State",
-          "confidence": 78.61395911396929,
-          "result": "Penn State 31-17 Purdue",
+          "gameId": 401858508,
+          "matchup": "Nevada @ UCLA",
+          "pick": "UCLA",
+          "confidence": 93.7931693199236,
+          "result": "UCLA 27-0 Nevada",
           "correct": true
         },
         {
@@ -5257,11 +5257,11 @@
           "correct": false
         },
         {
-          "gameId": 401858508,
-          "matchup": "Nevada @ UCLA",
-          "pick": "UCLA",
-          "confidence": 93.7931693199236,
-          "result": "UCLA 27-0 Nevada",
+          "gameId": 401858506,
+          "matchup": "Purdue @ Penn State",
+          "pick": "Penn State",
+          "confidence": 78.61395911396929,
+          "result": "Penn State 31-17 Purdue",
           "correct": true
         },
         {
@@ -5273,19 +5273,19 @@
           "correct": true
         },
         {
-          "gameId": 401858280,
-          "matchup": "Clemson @ Florida State",
-          "pick": "Florida State",
-          "confidence": 64.45572805005051,
-          "result": "Florida State 24-36 Clemson",
-          "correct": false
-        },
-        {
           "gameId": 401856847,
           "matchup": "Oklahoma State @ Iowa State",
           "pick": "Oklahoma State",
           "confidence": 76.65075943229299,
           "result": "Iowa State 51-49 Oklahoma State",
+          "correct": false
+        },
+        {
+          "gameId": 401858280,
+          "matchup": "Clemson @ Florida State",
+          "pick": "Florida State",
+          "confidence": 64.45572805005051,
+          "result": "Florida State 24-36 Clemson",
           "correct": false
         },
         {
@@ -5305,20 +5305,20 @@
           "correct": true
         },
         {
-          "gameId": 401858509,
-          "matchup": "Ohio State @ USC",
-          "pick": "Ohio State",
-          "confidence": 68.1201206067265,
-          "result": "USC 30-18 Ohio State",
-          "correct": false
-        },
-        {
           "gameId": 401856737,
           "matchup": "Mississippi State @ Texas",
           "pick": "Texas",
           "confidence": 91.40839317358348,
           "result": "Texas 31-3 Mississippi State",
           "correct": true
+        },
+        {
+          "gameId": 401858509,
+          "matchup": "Ohio State @ USC",
+          "pick": "Ohio State",
+          "confidence": 68.1201206067265,
+          "result": "USC 30-18 Ohio State",
+          "correct": false
         },
         {
           "gameId": 401858282,
@@ -5337,20 +5337,20 @@
           "correct": true
         },
         {
-          "gameId": 401858504,
-          "matchup": "Washington @ Nebraska",
-          "pick": "Nebraska",
-          "confidence": 71.62947455971498,
-          "result": "Nebraska 10-17 Washington",
-          "correct": false
-        },
-        {
           "gameId": 401862814,
           "matchup": "Army @ Memphis",
           "pick": "Memphis",
           "confidence": 69.99887974962155,
           "result": "Memphis 49-22 Army",
           "correct": true
+        },
+        {
+          "gameId": 401858504,
+          "matchup": "Washington @ Nebraska",
+          "pick": "Nebraska",
+          "confidence": 71.62947455971498,
+          "result": "Nebraska 10-17 Washington",
+          "correct": false
         },
         {
           "gameId": 401860908,
@@ -5481,43 +5481,11 @@
           "correct": true
         },
         {
-          "gameId": 401858512,
-          "matchup": "UCLA @ Minnesota",
-          "pick": "UCLA",
-          "confidence": 62.113864302900936,
-          "result": "Minnesota 20-34 UCLA",
-          "correct": true
-        },
-        {
-          "gameId": 401858285,
-          "matchup": "Clemson @ Syracuse",
-          "pick": "Clemson",
-          "confidence": 54.01506976126784,
-          "result": "Syracuse 13-18 Clemson",
-          "correct": true
-        },
-        {
-          "gameId": 401858292,
-          "matchup": "North Carolina @ UConn",
-          "pick": "North Carolina",
-          "confidence": 65.4283120952376,
-          "result": "UConn 21-38 North Carolina",
-          "correct": true
-        },
-        {
-          "gameId": 401858289,
-          "matchup": "Florida State @ Boston College",
-          "pick": "Florida State",
-          "confidence": 65.85092738169568,
-          "result": "Boston College 24-31 Florida State",
-          "correct": true
-        },
-        {
-          "gameId": 401862822,
-          "matchup": "Tulsa @ Tulane",
-          "pick": "Tulsa",
-          "confidence": 59.63677157403235,
-          "result": "Tulane 10-60 Tulsa",
+          "gameId": 401856853,
+          "matchup": "Iowa State @ Baylor",
+          "pick": "Baylor",
+          "confidence": 77.72735550088771,
+          "result": "Baylor 42-31 Iowa State",
           "correct": true
         },
         {
@@ -5529,19 +5497,51 @@
           "correct": true
         },
         {
-          "gameId": 401856853,
-          "matchup": "Iowa State @ Baylor",
-          "pick": "Baylor",
-          "confidence": 77.72735550088771,
-          "result": "Baylor 42-31 Iowa State",
-          "correct": true
-        },
-        {
           "gameId": 401856743,
           "matchup": "Texas @ Missouri",
           "pick": "Texas",
           "confidence": 56.62325364481471,
           "result": "Missouri 20-34 Texas",
+          "correct": true
+        },
+        {
+          "gameId": 401858289,
+          "matchup": "Florida State @ Boston College",
+          "pick": "Florida State",
+          "confidence": 65.85092738169568,
+          "result": "Boston College 24-31 Florida State",
+          "correct": true
+        },
+        {
+          "gameId": 401858292,
+          "matchup": "North Carolina @ UConn",
+          "pick": "North Carolina",
+          "confidence": 65.4283120952376,
+          "result": "UConn 21-38 North Carolina",
+          "correct": true
+        },
+        {
+          "gameId": 401858512,
+          "matchup": "UCLA @ Minnesota",
+          "pick": "UCLA",
+          "confidence": 62.113864302900936,
+          "result": "Minnesota 20-34 UCLA",
+          "correct": true
+        },
+        {
+          "gameId": 401862822,
+          "matchup": "Tulsa @ Tulane",
+          "pick": "Tulsa",
+          "confidence": 59.63677157403235,
+          "result": "Tulane 10-60 Tulsa",
+          "correct": true
+        },
+        {
+          "gameId": 401858285,
+          "matchup": "Clemson @ Syracuse",
+          "pick": "Clemson",
+          "confidence": 54.01506976126784,
+          "result": "Syracuse 13-18 Clemson",
           "correct": true
         },
         {
@@ -5601,19 +5601,19 @@
           "correct": true
         },
         {
-          "gameId": 401869936,
-          "matchup": "UL Monroe @ Arkansas State",
-          "pick": "Arkansas State",
-          "confidence": 85.96832750822249,
-          "result": "Arkansas State 17-19 UL Monroe",
-          "correct": false
-        },
-        {
           "gameId": 401871073,
           "matchup": "Delaware @ Kennesaw State",
           "pick": "Delaware",
           "confidence": 52.27654932115164,
           "result": "Kennesaw State 42-40 Delaware",
+          "correct": false
+        },
+        {
+          "gameId": 401869936,
+          "matchup": "UL Monroe @ Arkansas State",
+          "pick": "Arkansas State",
+          "confidence": 85.96832750822249,
+          "result": "Arkansas State 17-19 UL Monroe",
           "correct": false
         },
         {
@@ -5625,14 +5625,6 @@
           "correct": false
         },
         {
-          "gameId": 401869951,
-          "matchup": "Marshall @ Georgia Southern",
-          "pick": "Georgia Southern",
-          "confidence": 72.6475226464616,
-          "result": "Georgia Southern 49-13 Marshall",
-          "correct": true
-        },
-        {
           "gameId": 401858290,
           "matchup": "Merrimack @ Wake Forest",
           "pick": "Wake Forest",
@@ -5641,35 +5633,19 @@
           "correct": true
         },
         {
-          "gameId": 401858516,
-          "matchup": "Penn State @ Washington",
-          "pick": "Washington",
-          "confidence": 57.38632562046884,
-          "result": "Washington 25-28 Penn State",
-          "correct": false
-        },
-        {
-          "gameId": 401862819,
-          "matchup": "Charlotte @ UAB",
-          "pick": "UAB",
-          "confidence": 73.88574496531857,
-          "result": "UAB 23-12 Charlotte",
+          "gameId": 401869951,
+          "matchup": "Marshall @ Georgia Southern",
+          "pick": "Georgia Southern",
+          "confidence": 72.6475226464616,
+          "result": "Georgia Southern 49-13 Marshall",
           "correct": true
         },
         {
-          "gameId": 401858514,
-          "matchup": "Oregon @ Ohio State",
-          "pick": "Ohio State",
-          "confidence": 72.53410375619664,
-          "result": "Ohio State 28-41 Oregon",
-          "correct": false
-        },
-        {
-          "gameId": 401856851,
-          "matchup": "Cincinnati @ Houston",
-          "pick": "Houston",
-          "confidence": 78.43369335661882,
-          "result": "Houston 31-24 Cincinnati",
+          "gameId": 401862820,
+          "matchup": "Temple @ Navy",
+          "pick": "Navy",
+          "confidence": 74.63936729737472,
+          "result": "Navy 42-35 Temple",
           "correct": true
         },
         {
@@ -5681,12 +5657,36 @@
           "correct": false
         },
         {
-          "gameId": 401862820,
-          "matchup": "Temple @ Navy",
-          "pick": "Navy",
-          "confidence": 74.63936729737472,
-          "result": "Navy 42-35 Temple",
+          "gameId": 401862819,
+          "matchup": "Charlotte @ UAB",
+          "pick": "UAB",
+          "confidence": 73.88574496531857,
+          "result": "UAB 23-12 Charlotte",
           "correct": true
+        },
+        {
+          "gameId": 401856851,
+          "matchup": "Cincinnati @ Houston",
+          "pick": "Houston",
+          "confidence": 78.43369335661882,
+          "result": "Houston 31-24 Cincinnati",
+          "correct": true
+        },
+        {
+          "gameId": 401858516,
+          "matchup": "Penn State @ Washington",
+          "pick": "Washington",
+          "confidence": 57.38632562046884,
+          "result": "Washington 25-28 Penn State",
+          "correct": false
+        },
+        {
+          "gameId": 401858514,
+          "matchup": "Oregon @ Ohio State",
+          "pick": "Ohio State",
+          "confidence": 72.53410375619664,
+          "result": "Ohio State 28-41 Oregon",
+          "correct": false
         },
         {
           "gameId": 401856850,
@@ -5713,19 +5713,19 @@
           "correct": true
         },
         {
-          "gameId": 401864534,
-          "matchup": "Northern Illinois @ San José State",
-          "pick": "San José State",
-          "confidence": 80.94932675199648,
-          "result": "San José State 30-19 Northern Illinois",
-          "correct": true
-        },
-        {
           "gameId": 401862821,
           "matchup": "Rice @ North Texas",
           "pick": "North Texas",
           "confidence": 86.21565215754391,
           "result": "North Texas 52-23 Rice",
+          "correct": true
+        },
+        {
+          "gameId": 401864534,
+          "matchup": "Northern Illinois @ San José State",
+          "pick": "San José State",
+          "confidence": 80.94932675199648,
+          "result": "San José State 30-19 Northern Illinois",
           "correct": true
         },
         {
@@ -5777,6 +5777,22 @@
           "correct": true
         },
         {
+          "gameId": 401858291,
+          "matchup": "Miami @ Notre Dame",
+          "pick": "Notre Dame",
+          "confidence": 70.21072175472466,
+          "result": "Notre Dame 31-24 Miami",
+          "correct": true
+        },
+        {
+          "gameId": 401858511,
+          "matchup": "Michigan State @ Michigan",
+          "pick": "Michigan",
+          "confidence": 83.76347255526942,
+          "result": "Michigan 6-15 Michigan State",
+          "correct": false
+        },
+        {
           "gameId": 401856852,
           "matchup": "Colorado @ Arizona State",
           "pick": "Arizona State",
@@ -5793,6 +5809,14 @@
           "correct": true
         },
         {
+          "gameId": 401856741,
+          "matchup": "Georgia @ Ole Miss",
+          "pick": "Georgia",
+          "confidence": 61.28152388323941,
+          "result": "Ole Miss 7-42 Georgia",
+          "correct": true
+        },
+        {
           "gameId": 401862823,
           "matchup": "Air Force @ Army",
           "pick": "Army",
@@ -5801,35 +5825,11 @@
           "correct": false
         },
         {
-          "gameId": 401858511,
-          "matchup": "Michigan State @ Michigan",
-          "pick": "Michigan",
-          "confidence": 83.76347255526942,
-          "result": "Michigan 6-15 Michigan State",
-          "correct": false
-        },
-        {
           "gameId": 401858513,
           "matchup": "Iowa @ Northwestern",
           "pick": "Iowa",
           "confidence": 56.68939569022618,
           "result": "Northwestern 10-24 Iowa",
-          "correct": true
-        },
-        {
-          "gameId": 401858291,
-          "matchup": "Miami @ Notre Dame",
-          "pick": "Notre Dame",
-          "confidence": 70.21072175472466,
-          "result": "Notre Dame 31-24 Miami",
-          "correct": true
-        },
-        {
-          "gameId": 401856741,
-          "matchup": "Georgia @ Ole Miss",
-          "pick": "Georgia",
-          "confidence": 61.28152388323941,
-          "result": "Ole Miss 7-42 Georgia",
           "correct": true
         },
         {
@@ -5849,14 +5849,6 @@
           "correct": true
         },
         {
-          "gameId": 401860913,
-          "matchup": "Fresno State @ Utah State",
-          "pick": "Utah State",
-          "confidence": 51.95797434837608,
-          "result": "Utah State 17-10 Fresno State",
-          "correct": true
-        },
-        {
           "gameId": 401864532,
           "matchup": "Hawai'i @ UTEP",
           "pick": "Hawai'i",
@@ -5870,6 +5862,14 @@
           "pick": "Texas Tech",
           "confidence": 88.59713894904728,
           "result": "Texas Tech 53-48 West Virginia",
+          "correct": true
+        },
+        {
+          "gameId": 401860913,
+          "matchup": "Fresno State @ Utah State",
+          "pick": "Utah State",
+          "confidence": 51.95797434837608,
+          "result": "Utah State 17-10 Fresno State",
           "correct": true
         },
         {
@@ -5929,19 +5929,19 @@
           "correct": true
         },
         {
-          "gameId": 401866462,
-          "matchup": "Sacramento State @ Central Michigan",
-          "pick": "Central Michigan",
-          "confidence": 89.30097005668962,
-          "result": "Central Michigan 28-7 Sacramento State",
-          "correct": true
-        },
-        {
           "gameId": 401866463,
           "matchup": "Massachusetts @ Toledo",
           "pick": "Toledo",
           "confidence": 85.23897281232608,
           "result": "Toledo 24-0 Massachusetts",
+          "correct": true
+        },
+        {
+          "gameId": 401866462,
+          "matchup": "Sacramento State @ Central Michigan",
+          "pick": "Central Michigan",
+          "confidence": 89.30097005668962,
+          "result": "Central Michigan 28-7 Sacramento State",
           "correct": true
         },
         {
@@ -5985,35 +5985,19 @@
           "correct": false
         },
         {
+          "gameId": 401856859,
+          "matchup": "Cincinnati @ Iowa State",
+          "pick": "Iowa State",
+          "confidence": 58.84658333154547,
+          "result": "Iowa State 41-13 Cincinnati",
+          "correct": true
+        },
+        {
           "gameId": 401858296,
           "matchup": "Duke @ Miami",
           "pick": "Miami",
           "confidence": 85.17323893571177,
           "result": "Miami 36-25 Duke",
-          "correct": true
-        },
-        {
-          "gameId": 401858301,
-          "matchup": "Wake Forest @ SMU",
-          "pick": "SMU",
-          "confidence": 53.249254155918656,
-          "result": "SMU 7-49 Wake Forest",
-          "correct": false
-        },
-        {
-          "gameId": 401858300,
-          "matchup": "Syracuse @ NC State",
-          "pick": "Syracuse",
-          "confidence": 54.33813196946073,
-          "result": "NC State 31-34 Syracuse",
-          "correct": true
-        },
-        {
-          "gameId": 401858522,
-          "matchup": "Northwestern @ Ohio State",
-          "pick": "Ohio State",
-          "confidence": 85.38677999918094,
-          "result": "Ohio State 28-19 Northwestern",
           "correct": true
         },
         {
@@ -6033,20 +6017,28 @@
           "correct": false
         },
         {
-          "gameId": 401856859,
-          "matchup": "Cincinnati @ Iowa State",
-          "pick": "Iowa State",
-          "confidence": 58.84658333154547,
-          "result": "Iowa State 41-13 Cincinnati",
+          "gameId": 401858522,
+          "matchup": "Northwestern @ Ohio State",
+          "pick": "Ohio State",
+          "confidence": 85.38677999918094,
+          "result": "Ohio State 28-19 Northwestern",
           "correct": true
         },
         {
-          "gameId": 401858525,
-          "matchup": "Nebraska @ Rutgers",
-          "pick": "Nebraska",
-          "confidence": 85.70935077399737,
-          "result": "Rutgers 0-31 Nebraska",
+          "gameId": 401858300,
+          "matchup": "Syracuse @ NC State",
+          "pick": "Syracuse",
+          "confidence": 54.33813196946073,
+          "result": "NC State 31-34 Syracuse",
           "correct": true
+        },
+        {
+          "gameId": 401858301,
+          "matchup": "Wake Forest @ SMU",
+          "pick": "SMU",
+          "confidence": 53.249254155918656,
+          "result": "SMU 7-49 Wake Forest",
+          "correct": false
         },
         {
           "gameId": 401858297,
@@ -6057,6 +6049,14 @@
           "correct": false
         },
         {
+          "gameId": 401858525,
+          "matchup": "Nebraska @ Rutgers",
+          "pick": "Nebraska",
+          "confidence": 85.70935077399737,
+          "result": "Rutgers 0-31 Nebraska",
+          "correct": true
+        },
+        {
           "gameId": 401856889,
           "matchup": "Alabama @ Vanderbilt",
           "pick": "Alabama",
@@ -6065,12 +6065,12 @@
           "correct": true
         },
         {
-          "gameId": 401869937,
-          "matchup": "Arkansas State @ Coastal Carolina",
-          "pick": "Arkansas State",
-          "confidence": 51.86831823230915,
-          "result": "Coastal Carolina 28-21 Arkansas State",
-          "correct": false
+          "gameId": 401862825,
+          "matchup": "East Carolina @ Charlotte",
+          "pick": "East Carolina",
+          "confidence": 80.62420782236045,
+          "result": "Charlotte 16-17 East Carolina",
+          "correct": true
         },
         {
           "gameId": 401862829,
@@ -6081,12 +6081,12 @@
           "correct": false
         },
         {
-          "gameId": 401862825,
-          "matchup": "East Carolina @ Charlotte",
-          "pick": "East Carolina",
-          "confidence": 80.62420782236045,
-          "result": "Charlotte 16-17 East Carolina",
-          "correct": true
+          "gameId": 401869937,
+          "matchup": "Arkansas State @ Coastal Carolina",
+          "pick": "Arkansas State",
+          "confidence": 51.86831823230915,
+          "result": "Coastal Carolina 28-21 Arkansas State",
+          "correct": false
         },
         {
           "gameId": 401856862,
@@ -6129,35 +6129,11 @@
           "correct": true
         },
         {
-          "gameId": 401870752,
-          "matchup": "Jacksonville State @ Western Kentucky",
-          "pick": "Jacksonville State",
-          "confidence": 71.51969727940542,
-          "result": "Western Kentucky 34-24 Jacksonville State",
-          "correct": false
-        },
-        {
-          "gameId": 401858518,
-          "matchup": "USC @ Indiana",
-          "pick": "Indiana",
-          "confidence": 75.3943462340397,
-          "result": "Indiana 27-13 USC",
-          "correct": true
-        },
-        {
-          "gameId": 401858523,
-          "matchup": "Michigan @ Oregon",
-          "pick": "Oregon",
-          "confidence": 78.9984990599028,
-          "result": "Oregon 31-7 Michigan",
-          "correct": true
-        },
-        {
-          "gameId": 401858295,
-          "matchup": "California @ Virginia",
-          "pick": "Virginia",
-          "confidence": 81.37862127634935,
-          "result": "Virginia 36-7 California",
+          "gameId": 401864536,
+          "matchup": "Nevada @ Northern Illinois",
+          "pick": "Nevada",
+          "confidence": 68.88065740951286,
+          "result": "Northern Illinois 7-28 Nevada",
           "correct": true
         },
         {
@@ -6166,14 +6142,6 @@
           "pick": "Georgia Southern",
           "confidence": 66.52484024224745,
           "result": "Georgia State 17-34 Georgia Southern",
-          "correct": true
-        },
-        {
-          "gameId": 401864536,
-          "matchup": "Nevada @ Northern Illinois",
-          "pick": "Nevada",
-          "confidence": 68.88065740951286,
-          "result": "Northern Illinois 7-28 Nevada",
           "correct": true
         },
         {
@@ -6193,12 +6161,44 @@
           "correct": true
         },
         {
+          "gameId": 401858295,
+          "matchup": "California @ Virginia",
+          "pick": "Virginia",
+          "confidence": 81.37862127634935,
+          "result": "Virginia 36-7 California",
+          "correct": true
+        },
+        {
+          "gameId": 401858523,
+          "matchup": "Michigan @ Oregon",
+          "pick": "Oregon",
+          "confidence": 78.9984990599028,
+          "result": "Oregon 31-7 Michigan",
+          "correct": true
+        },
+        {
+          "gameId": 401870752,
+          "matchup": "Jacksonville State @ Western Kentucky",
+          "pick": "Jacksonville State",
+          "confidence": 71.51969727940542,
+          "result": "Western Kentucky 34-24 Jacksonville State",
+          "correct": false
+        },
+        {
           "gameId": 401856861,
           "matchup": "Kansas @ West Virginia",
           "pick": "West Virginia",
           "confidence": 55.56534133130069,
           "result": "West Virginia 14-37 Kansas",
           "correct": false
+        },
+        {
+          "gameId": 401858518,
+          "matchup": "USC @ Indiana",
+          "pick": "Indiana",
+          "confidence": 75.3943462340397,
+          "result": "Indiana 27-13 USC",
+          "correct": true
         },
         {
           "gameId": 401856883,
@@ -6281,6 +6281,14 @@
           "correct": false
         },
         {
+          "gameId": 401856858,
+          "matchup": "Baylor @ BYU",
+          "pick": "BYU",
+          "confidence": 74.31911992556789,
+          "result": "BYU 28-7 Baylor",
+          "correct": true
+        },
+        {
           "gameId": 401864538,
           "matchup": "San José State @ Air Force",
           "pick": "Air Force",
@@ -6297,27 +6305,19 @@
           "correct": true
         },
         {
-          "gameId": 401858524,
-          "matchup": "Minnesota @ Penn State",
-          "pick": "Penn State",
-          "confidence": 82.68793602933049,
-          "result": "Penn State 42-14 Minnesota",
-          "correct": true
-        },
-        {
-          "gameId": 401856858,
-          "matchup": "Baylor @ BYU",
-          "pick": "BYU",
-          "confidence": 74.31911992556789,
-          "result": "BYU 28-7 Baylor",
-          "correct": true
-        },
-        {
           "gameId": 401858298,
           "matchup": "Louisville @ North Carolina",
           "pick": "Louisville",
           "confidence": 61.58146832765098,
           "result": "North Carolina 14-16 Louisville",
+          "correct": true
+        },
+        {
+          "gameId": 401858524,
+          "matchup": "Minnesota @ Penn State",
+          "pick": "Penn State",
+          "confidence": 82.68793602933049,
+          "result": "Penn State 42-14 Minnesota",
           "correct": true
         },
         {
@@ -6329,19 +6329,19 @@
           "correct": true
         },
         {
+          "gameId": 401858519,
+          "matchup": "Purdue @ Iowa",
+          "pick": "Iowa",
+          "confidence": 91.39178759539168,
+          "result": "Iowa 28-7 Purdue",
+          "correct": true
+        },
+        {
           "gameId": 401856885,
           "matchup": "Texas @ LSU",
           "pick": "LSU",
           "confidence": 66.02347228435241,
           "result": "LSU 21-22 Texas",
-          "correct": false
-        },
-        {
-          "gameId": 401864539,
-          "matchup": "UNLV @ New Mexico",
-          "pick": "New Mexico",
-          "confidence": 90.75236857692344,
-          "result": "New Mexico 17-21 UNLV",
           "correct": false
         },
         {
@@ -6353,12 +6353,12 @@
           "correct": false
         },
         {
-          "gameId": 401858519,
-          "matchup": "Purdue @ Iowa",
-          "pick": "Iowa",
-          "confidence": 91.39178759539168,
-          "result": "Iowa 28-7 Purdue",
-          "correct": true
+          "gameId": 401864539,
+          "matchup": "UNLV @ New Mexico",
+          "pick": "New Mexico",
+          "confidence": 90.75236857692344,
+          "result": "New Mexico 17-21 UNLV",
+          "correct": false
         },
         {
           "gameId": 401856882,
@@ -6377,19 +6377,19 @@
           "correct": false
         },
         {
-          "gameId": 401860915,
-          "matchup": "Utah State @ San Diego State",
-          "pick": "Utah State",
-          "confidence": 55.45162527426887,
-          "result": "San Diego State 30-13 Utah State",
-          "correct": false
-        },
-        {
           "gameId": 401856863,
           "matchup": "Texas Tech @ Oklahoma State",
           "pick": "Oklahoma State",
           "confidence": 62.642169336886845,
           "result": "Oklahoma State 27-52 Texas Tech",
+          "correct": false
+        },
+        {
+          "gameId": 401860915,
+          "matchup": "Utah State @ San Diego State",
+          "pick": "Utah State",
+          "confidence": 55.45162527426887,
+          "result": "San Diego State 30-13 Utah State",
           "correct": false
         },
         {
@@ -6401,19 +6401,19 @@
           "correct": true
         },
         {
-          "gameId": 401860917,
-          "matchup": "Colorado State @ Washington State",
-          "pick": "Washington State",
-          "confidence": 69.32363630909568,
-          "result": "Washington State 73-7 Colorado State",
-          "correct": true
-        },
-        {
           "gameId": 401856864,
           "matchup": "Utah @ Arizona",
           "pick": "Utah",
           "confidence": 56.30057020538104,
           "result": "Arizona 39-40 Utah",
+          "correct": true
+        },
+        {
+          "gameId": 401860917,
+          "matchup": "Colorado State @ Washington State",
+          "pick": "Washington State",
+          "confidence": 69.32363630909568,
+          "result": "Washington State 73-7 Colorado State",
           "correct": true
         },
         {
@@ -6497,6 +6497,14 @@
           "correct": false
         },
         {
+          "gameId": 401866468,
+          "matchup": "Bowling Green @ Toledo",
+          "pick": "Toledo",
+          "confidence": 88.47292037411944,
+          "result": "Toledo 19-0 Bowling Green",
+          "correct": true
+        },
+        {
           "gameId": 401858303,
           "matchup": "Clemson @ Duke",
           "pick": "Duke",
@@ -6505,11 +6513,11 @@
           "correct": false
         },
         {
-          "gameId": 401866468,
-          "matchup": "Bowling Green @ Toledo",
-          "pick": "Toledo",
-          "confidence": 88.47292037411944,
-          "result": "Toledo 19-0 Bowling Green",
+          "gameId": 401864545,
+          "matchup": "UTEP @ Air Force",
+          "pick": "Air Force",
+          "confidence": 93.94404543360409,
+          "result": "Air Force 52-3 UTEP",
           "correct": true
         },
         {
@@ -6521,14 +6529,6 @@
           "correct": true
         },
         {
-          "gameId": 401864545,
-          "matchup": "UTEP @ Air Force",
-          "pick": "Air Force",
-          "confidence": 93.94404543360409,
-          "result": "Air Force 52-3 UTEP",
-          "correct": true
-        },
-        {
           "gameId": 401864542,
           "matchup": "New Mexico @ Wyoming",
           "pick": "New Mexico",
@@ -6537,12 +6537,28 @@
           "correct": true
         },
         {
-          "gameId": 401858309,
-          "matchup": "Syracuse @ Boston College",
-          "pick": "Syracuse",
-          "confidence": 57.99288496940067,
-          "result": "Boston College 27-15 Syracuse",
+          "gameId": 401862831,
+          "matchup": "East Carolina @ Army",
+          "pick": "Army",
+          "confidence": 66.36208675164393,
+          "result": "Army 6-10 East Carolina",
           "correct": false
+        },
+        {
+          "gameId": 401856749,
+          "matchup": "Wofford @ Ole Miss",
+          "pick": "Ole Miss",
+          "confidence": 96.7012243912831,
+          "result": "Ole Miss 59-17 Wofford",
+          "correct": true
+        },
+        {
+          "gameId": 401856867,
+          "matchup": "Colorado @ Cincinnati",
+          "pick": "Cincinnati",
+          "confidence": 60.671115743693505,
+          "result": "Cincinnati 35-28 Colorado",
+          "correct": true
         },
         {
           "gameId": 401862835,
@@ -6553,12 +6569,28 @@
           "correct": false
         },
         {
-          "gameId": 401858310,
-          "matchup": "Wake Forest @ Georgia Tech",
-          "pick": "Wake Forest",
-          "confidence": 92.92473178899576,
-          "result": "Georgia Tech 29-50 Wake Forest",
-          "correct": true
+          "gameId": 401858309,
+          "matchup": "Syracuse @ Boston College",
+          "pick": "Syracuse",
+          "confidence": 57.99288496940067,
+          "result": "Boston College 27-15 Syracuse",
+          "correct": false
+        },
+        {
+          "gameId": 401858530,
+          "matchup": "Northwestern @ Minnesota",
+          "pick": "Northwestern",
+          "confidence": 60.14264809851208,
+          "result": "Minnesota 20-17 Northwestern",
+          "correct": false
+        },
+        {
+          "gameId": 401858531,
+          "matchup": "Ohio State @ Nebraska",
+          "pick": "Ohio State",
+          "confidence": 61.138270850624956,
+          "result": "Nebraska 31-28 Ohio State",
+          "correct": false
         },
         {
           "gameId": 401862834,
@@ -6585,11 +6617,11 @@
           "correct": true
         },
         {
-          "gameId": 401856867,
-          "matchup": "Colorado @ Cincinnati",
-          "pick": "Cincinnati",
-          "confidence": 60.671115743693505,
-          "result": "Cincinnati 35-28 Colorado",
+          "gameId": 401858310,
+          "matchup": "Wake Forest @ Georgia Tech",
+          "pick": "Wake Forest",
+          "confidence": 92.92473178899576,
+          "result": "Georgia Tech 29-50 Wake Forest",
           "correct": true
         },
         {
@@ -6601,59 +6633,11 @@
           "correct": true
         },
         {
-          "gameId": 401856749,
-          "matchup": "Wofford @ Ole Miss",
-          "pick": "Ole Miss",
-          "confidence": 96.7012243912831,
-          "result": "Ole Miss 59-17 Wofford",
-          "correct": true
-        },
-        {
-          "gameId": 401862831,
-          "matchup": "East Carolina @ Army",
-          "pick": "Army",
-          "confidence": 66.36208675164393,
-          "result": "Army 6-10 East Carolina",
-          "correct": false
-        },
-        {
-          "gameId": 401858530,
-          "matchup": "Northwestern @ Minnesota",
-          "pick": "Northwestern",
-          "confidence": 60.14264809851208,
-          "result": "Minnesota 20-17 Northwestern",
-          "correct": false
-        },
-        {
-          "gameId": 401858531,
-          "matchup": "Ohio State @ Nebraska",
-          "pick": "Ohio State",
-          "confidence": 61.138270850624956,
-          "result": "Nebraska 31-28 Ohio State",
-          "correct": false
-        },
-        {
           "gameId": 401858305,
           "matchup": "North Carolina @ Virginia",
           "pick": "Virginia",
           "confidence": 50.17410371568428,
           "result": "Virginia 41-24 North Carolina",
-          "correct": true
-        },
-        {
-          "gameId": 401856868,
-          "matchup": "Houston @ West Virginia",
-          "pick": "Houston",
-          "confidence": 68.80238505600818,
-          "result": "West Virginia 31-34 Houston",
-          "correct": true
-        },
-        {
-          "gameId": 401871080,
-          "matchup": "Western Kentucky @ Liberty",
-          "pick": "Liberty",
-          "confidence": 90.79679261422778,
-          "result": "Liberty 45-14 Western Kentucky",
           "correct": true
         },
         {
@@ -6665,11 +6649,35 @@
           "correct": true
         },
         {
+          "gameId": 401871080,
+          "matchup": "Western Kentucky @ Liberty",
+          "pick": "Liberty",
+          "confidence": 90.79679261422778,
+          "result": "Liberty 45-14 Western Kentucky",
+          "correct": true
+        },
+        {
+          "gameId": 401856868,
+          "matchup": "Houston @ West Virginia",
+          "pick": "Houston",
+          "confidence": 68.80238505600818,
+          "result": "West Virginia 31-34 Houston",
+          "correct": true
+        },
+        {
           "gameId": 401862832,
           "matchup": "Charlotte @ Tulsa",
           "pick": "Tulsa",
           "confidence": 93.89882799278566,
           "result": "Tulsa 42-14 Charlotte",
+          "correct": true
+        },
+        {
+          "gameId": 401871079,
+          "matchup": "Missouri State @ Jacksonville State",
+          "pick": "Jacksonville State",
+          "confidence": 82.96563999468222,
+          "result": "Jacksonville State 25-20 Missouri State",
           "correct": true
         },
         {
@@ -6686,14 +6694,6 @@
           "pick": "Alabama",
           "confidence": 97.60327632189947,
           "result": "Alabama 47-0 Chattanooga",
-          "correct": true
-        },
-        {
-          "gameId": 401871079,
-          "matchup": "Missouri State @ Jacksonville State",
-          "pick": "Jacksonville State",
-          "confidence": 82.96563999468222,
-          "result": "Jacksonville State 25-20 Missouri State",
           "correct": true
         },
         {
@@ -6721,6 +6721,14 @@
           "correct": true
         },
         {
+          "gameId": 401871077,
+          "matchup": "Delaware @ New Mexico State",
+          "pick": "Delaware",
+          "confidence": 56.611993137945404,
+          "result": "New Mexico State 30-42 Delaware",
+          "correct": true
+        },
+        {
           "gameId": 401869946,
           "matchup": "Coastal Carolina @ Louisiana",
           "pick": "Louisiana",
@@ -6737,27 +6745,27 @@
           "correct": true
         },
         {
-          "gameId": 401871077,
-          "matchup": "Delaware @ New Mexico State",
-          "pick": "Delaware",
-          "confidence": 56.611993137945404,
-          "result": "New Mexico State 30-42 Delaware",
+          "gameId": 401861968,
+          "matchup": "Old Dominion @ UConn",
+          "pick": "UConn",
+          "confidence": 85.3180764641352,
+          "result": "UConn 29-21 Old Dominion",
           "correct": true
         },
         {
-          "gameId": 401856755,
-          "matchup": "Arkansas @ Texas",
-          "pick": "Texas",
-          "confidence": 90.60424612060167,
-          "result": "Texas 45-3 Arkansas",
-          "correct": true
+          "gameId": 401856754,
+          "matchup": "LSU @ Tennessee",
+          "pick": "LSU",
+          "confidence": 51.7589141534446,
+          "result": "Tennessee 27-13 LSU",
+          "correct": false
         },
         {
-          "gameId": 401856871,
-          "matchup": "Texas Tech @ Baylor",
-          "pick": "Texas Tech",
-          "confidence": 66.11189853572365,
-          "result": "Baylor 10-20 Texas Tech",
+          "gameId": 401856747,
+          "matchup": "Samford @ Auburn",
+          "pick": "Auburn",
+          "confidence": 98.39134286964043,
+          "result": "Auburn 59-17 Samford",
           "correct": true
         },
         {
@@ -6769,35 +6777,11 @@
           "correct": false
         },
         {
-          "gameId": 401858528,
-          "matchup": "UCLA @ Michigan",
-          "pick": "UCLA",
-          "confidence": 62.09380607293242,
-          "result": "Michigan 18-16 UCLA",
-          "correct": false
-        },
-        {
-          "gameId": 401856754,
-          "matchup": "LSU @ Tennessee",
-          "pick": "LSU",
-          "confidence": 51.7589141534446,
-          "result": "Tennessee 27-13 LSU",
-          "correct": false
-        },
-        {
-          "gameId": 401861968,
-          "matchup": "Old Dominion @ UConn",
-          "pick": "UConn",
-          "confidence": 85.3180764641352,
-          "result": "UConn 29-21 Old Dominion",
-          "correct": true
-        },
-        {
-          "gameId": 401856747,
-          "matchup": "Samford @ Auburn",
-          "pick": "Auburn",
-          "confidence": 98.39134286964043,
-          "result": "Auburn 59-17 Samford",
+          "gameId": 401856755,
+          "matchup": "Arkansas @ Texas",
+          "pick": "Texas",
+          "confidence": 90.60424612060167,
+          "result": "Texas 45-3 Arkansas",
           "correct": true
         },
         {
@@ -6809,12 +6793,28 @@
           "correct": false
         },
         {
+          "gameId": 401858528,
+          "matchup": "UCLA @ Michigan",
+          "pick": "UCLA",
+          "confidence": 62.09380607293242,
+          "result": "Michigan 18-16 UCLA",
+          "correct": false
+        },
+        {
           "gameId": 401858304,
           "matchup": "NC State @ Florida State",
           "pick": "Florida State",
           "confidence": 77.14557358834246,
           "result": "Florida State 10-28 NC State",
           "correct": false
+        },
+        {
+          "gameId": 401856871,
+          "matchup": "Texas Tech @ Baylor",
+          "pick": "Texas Tech",
+          "confidence": 66.11189853572365,
+          "result": "Baylor 10-20 Texas Tech",
+          "correct": true
         },
         {
           "gameId": 401856752,
@@ -6825,19 +6825,19 @@
           "correct": true
         },
         {
-          "gameId": 401864543,
-          "matchup": "Northern Illinois @ North Dakota State",
-          "pick": "North Dakota State",
-          "confidence": 95.6173233406141,
-          "result": "North Dakota State 31-25 Northern Illinois",
-          "correct": true
-        },
-        {
           "gameId": 401869958,
           "matchup": "Georgia State @ Marshall",
           "pick": "Marshall",
           "confidence": 58.83390686729396,
           "result": "Marshall 28-27 Georgia State",
+          "correct": true
+        },
+        {
+          "gameId": 401864543,
+          "matchup": "Northern Illinois @ North Dakota State",
+          "pick": "North Dakota State",
+          "confidence": 95.6173233406141,
+          "result": "North Dakota State 31-25 Northern Illinois",
           "correct": true
         },
         {
@@ -6873,19 +6873,19 @@
           "correct": true
         },
         {
+          "gameId": 401858302,
+          "matchup": "Virginia Tech @ Miami",
+          "pick": "Miami",
+          "confidence": 93.19683425454109,
+          "result": "Miami 28-20 Virginia Tech",
+          "correct": true
+        },
+        {
           "gameId": 401856865,
           "matchup": "Arizona @ Kansas State",
           "pick": "Arizona",
           "confidence": 76.14669062165551,
           "result": "Kansas State 28-35 Arizona",
-          "correct": true
-        },
-        {
-          "gameId": 401869938,
-          "matchup": "Arkansas State @ Louisiana Tech",
-          "pick": "Louisiana Tech",
-          "confidence": 85.67959702666448,
-          "result": "Louisiana Tech 48-3 Arkansas State",
           "correct": true
         },
         {
@@ -6897,11 +6897,43 @@
           "correct": true
         },
         {
-          "gameId": 401858302,
-          "matchup": "Virginia Tech @ Miami",
-          "pick": "Miami",
-          "confidence": 93.19683425454109,
-          "result": "Miami 28-20 Virginia Tech",
+          "gameId": 401869938,
+          "matchup": "Arkansas State @ Louisiana Tech",
+          "pick": "Louisiana Tech",
+          "confidence": 85.67959702666448,
+          "result": "Louisiana Tech 48-3 Arkansas State",
+          "correct": true
+        },
+        {
+          "gameId": 401856753,
+          "matchup": "Georgia @ South Carolina",
+          "pick": "Georgia",
+          "confidence": 87.38428242691728,
+          "result": "South Carolina 6-34 Georgia",
+          "correct": true
+        },
+        {
+          "gameId": 401860918,
+          "matchup": "Colorado State @ Fresno State",
+          "pick": "Fresno State",
+          "confidence": 92.00109077488612,
+          "result": "Fresno State 49-42 Colorado State",
+          "correct": true
+        },
+        {
+          "gameId": 401858308,
+          "matchup": "Stanford @ California",
+          "pick": "Stanford",
+          "confidence": 57.93265640813401,
+          "result": "California 28-44 Stanford",
+          "correct": true
+        },
+        {
+          "gameId": 401858307,
+          "matchup": "SMU @ Notre Dame",
+          "pick": "Notre Dame",
+          "confidence": 92.19901122723138,
+          "result": "Notre Dame 24-3 SMU",
           "correct": true
         },
         {
@@ -6918,38 +6950,6 @@
           "pick": "Missouri",
           "confidence": 63.5138206537357,
           "result": "Missouri 28-14 Kentucky",
-          "correct": true
-        },
-        {
-          "gameId": 401858307,
-          "matchup": "SMU @ Notre Dame",
-          "pick": "Notre Dame",
-          "confidence": 92.19901122723138,
-          "result": "Notre Dame 24-3 SMU",
-          "correct": true
-        },
-        {
-          "gameId": 401860918,
-          "matchup": "Colorado State @ Fresno State",
-          "pick": "Fresno State",
-          "confidence": 92.00109077488612,
-          "result": "Fresno State 49-42 Colorado State",
-          "correct": true
-        },
-        {
-          "gameId": 401856753,
-          "matchup": "Georgia @ South Carolina",
-          "pick": "Georgia",
-          "confidence": 87.38428242691728,
-          "result": "South Carolina 6-34 Georgia",
-          "correct": true
-        },
-        {
-          "gameId": 401858308,
-          "matchup": "Stanford @ California",
-          "pick": "Stanford",
-          "confidence": 57.93265640813401,
-          "result": "California 28-44 Stanford",
           "correct": true
         },
         {
@@ -7009,14 +7009,6 @@
       "runningATS": "454-423",
       "games": [
         {
-          "gameId": 401866470,
-          "matchup": "Kent State @ Eastern Michigan",
-          "pick": "Eastern Michigan",
-          "confidence": 71.42647879974481,
-          "result": "Eastern Michigan 17-12 Kent State",
-          "correct": true
-        },
-        {
           "gameId": 401866471,
           "matchup": "Miami (OH) @ Western Michigan",
           "pick": "Western Michigan",
@@ -7025,28 +7017,20 @@
           "correct": false
         },
         {
+          "gameId": 401866470,
+          "matchup": "Kent State @ Eastern Michigan",
+          "pick": "Eastern Michigan",
+          "confidence": 71.42647879974481,
+          "result": "Eastern Michigan 17-12 Kent State",
+          "correct": true
+        },
+        {
           "gameId": 401856879,
           "matchup": "TCU @ Texas Tech",
           "pick": "Texas Tech",
           "confidence": 84.65463287053107,
           "result": "Texas Tech 48-27 TCU",
           "correct": true
-        },
-        {
-          "gameId": 401866472,
-          "matchup": "Buffalo @ Akron",
-          "pick": "Buffalo",
-          "confidence": 71.62795779767808,
-          "result": "Akron 9-17 Buffalo",
-          "correct": true
-        },
-        {
-          "gameId": 401862840,
-          "matchup": "Tulsa @ UTSA",
-          "pick": "Tulsa",
-          "confidence": 52.03345387061593,
-          "result": "UTSA 28-22 Tulsa",
-          "correct": false
         },
         {
           "gameId": 401866473,
@@ -7062,6 +7046,22 @@
           "pick": "Ole Miss",
           "confidence": 89.38035192154125,
           "result": "Ole Miss 41-17 Mississippi State",
+          "correct": true
+        },
+        {
+          "gameId": 401862840,
+          "matchup": "Tulsa @ UTSA",
+          "pick": "Tulsa",
+          "confidence": 52.03345387061593,
+          "result": "UTSA 28-22 Tulsa",
+          "correct": false
+        },
+        {
+          "gameId": 401866472,
+          "matchup": "Buffalo @ Akron",
+          "pick": "Buffalo",
+          "confidence": 71.62795779767808,
+          "result": "Akron 9-17 Buffalo",
           "correct": true
         },
         {
@@ -7113,19 +7113,19 @@
           "correct": true
         },
         {
-          "gameId": 401856756,
-          "matchup": "Texas @ Texas A&M",
-          "pick": "Texas",
-          "confidence": 76.84089528427532,
-          "result": "Texas A&M 6-16 Texas",
-          "correct": true
-        },
-        {
           "gameId": 401858544,
           "matchup": "Minnesota @ Wisconsin",
           "pick": "Wisconsin",
           "confidence": 75.66371784478659,
           "result": "Wisconsin 28-5 Minnesota",
+          "correct": true
+        },
+        {
+          "gameId": 401856756,
+          "matchup": "Texas @ Texas A&M",
+          "pick": "Texas",
+          "confidence": 76.84089528427532,
+          "result": "Texas A&M 6-16 Texas",
           "correct": true
         },
         {
@@ -7137,6 +7137,14 @@
           "correct": true
         },
         {
+          "gameId": 401862842,
+          "matchup": "Navy @ Charlotte",
+          "pick": "Navy",
+          "confidence": 87.19113302194394,
+          "result": "Charlotte 26-28 Navy",
+          "correct": true
+        },
+        {
           "gameId": 401861969,
           "matchup": "UConn @ Wyoming",
           "pick": "UConn",
@@ -7145,27 +7153,11 @@
           "correct": true
         },
         {
-          "gameId": 401858313,
-          "matchup": "NC State @ North Carolina",
-          "pick": "North Carolina",
-          "confidence": 67.69231578017273,
-          "result": "North Carolina 35-6 NC State",
-          "correct": true
-        },
-        {
-          "gameId": 401858314,
-          "matchup": "Notre Dame @ Syracuse",
-          "pick": "Notre Dame",
-          "confidence": 94.48319865990415,
-          "result": "Syracuse 17-52 Notre Dame",
-          "correct": true
-        },
-        {
-          "gameId": 401862842,
-          "matchup": "Navy @ Charlotte",
-          "pick": "Navy",
-          "confidence": 87.19113302194394,
-          "result": "Charlotte 26-28 Navy",
+          "gameId": 401858540,
+          "matchup": "Michigan @ Ohio State",
+          "pick": "Ohio State",
+          "confidence": 79.0211037447697,
+          "result": "Ohio State 45-0 Michigan",
           "correct": true
         },
         {
@@ -7177,6 +7169,14 @@
           "correct": true
         },
         {
+          "gameId": 401858313,
+          "matchup": "NC State @ North Carolina",
+          "pick": "North Carolina",
+          "confidence": 67.69231578017273,
+          "result": "North Carolina 35-6 NC State",
+          "correct": true
+        },
+        {
           "gameId": 401858311,
           "matchup": "Boston College @ Miami",
           "pick": "Miami",
@@ -7185,11 +7185,11 @@
           "correct": true
         },
         {
-          "gameId": 401858540,
-          "matchup": "Michigan @ Ohio State",
-          "pick": "Ohio State",
-          "confidence": 79.0211037447697,
-          "result": "Ohio State 45-0 Michigan",
+          "gameId": 401858314,
+          "matchup": "Notre Dame @ Syracuse",
+          "pick": "Notre Dame",
+          "confidence": 94.48319865990415,
+          "result": "Syracuse 17-52 Notre Dame",
           "correct": true
         },
         {
@@ -7225,14 +7225,6 @@
           "correct": true
         },
         {
-          "gameId": 401871103,
-          "matchup": "Southern Miss @ Old Dominion",
-          "pick": "Old Dominion",
-          "confidence": 59.17526529890345,
-          "result": "Old Dominion 10-27 Southern Miss",
-          "correct": false
-        },
-        {
           "gameId": 401870804,
           "matchup": "Kennesaw State @ Western Kentucky",
           "pick": "Kennesaw State",
@@ -7249,27 +7241,19 @@
           "correct": false
         },
         {
+          "gameId": 401871103,
+          "matchup": "Southern Miss @ Old Dominion",
+          "pick": "Old Dominion",
+          "confidence": 59.17526529890345,
+          "result": "Old Dominion 10-27 Southern Miss",
+          "correct": false
+        },
+        {
           "gameId": 401871102,
           "matchup": "Marshall @ UL Monroe",
           "pick": "Marshall",
           "confidence": 69.42114137733346,
           "result": "UL Monroe 17-27 Marshall",
-          "correct": true
-        },
-        {
-          "gameId": 401856875,
-          "matchup": "UCF @ Colorado",
-          "pick": "Colorado",
-          "confidence": 57.3582063199305,
-          "result": "Colorado 47-28 UCF",
-          "correct": true
-        },
-        {
-          "gameId": 401862841,
-          "matchup": "Army @ Rice",
-          "pick": "Army",
-          "confidence": 64.230579883686,
-          "result": "Rice 17-35 Army",
           "correct": true
         },
         {
@@ -7281,11 +7265,19 @@
           "correct": true
         },
         {
-          "gameId": 401869959,
-          "matchup": "Louisiana @ Georgia State",
-          "pick": "Louisiana",
-          "confidence": 63.925811126280195,
-          "result": "Georgia State 38-40 Louisiana",
+          "gameId": 401862841,
+          "matchup": "Army @ Rice",
+          "pick": "Army",
+          "confidence": 64.230579883686,
+          "result": "Rice 17-35 Army",
+          "correct": true
+        },
+        {
+          "gameId": 401856875,
+          "matchup": "UCF @ Colorado",
+          "pick": "Colorado",
+          "confidence": 57.3582063199305,
+          "result": "Colorado 47-28 UCF",
           "correct": true
         },
         {
@@ -7297,11 +7289,27 @@
           "correct": true
         },
         {
+          "gameId": 401869947,
+          "matchup": "Coastal Carolina @ James Madison",
+          "pick": "James Madison",
+          "confidence": 89.20060553136237,
+          "result": "James Madison 66-10 Coastal Carolina",
+          "correct": true
+        },
+        {
           "gameId": 401856878,
           "matchup": "Kansas State @ Iowa State",
           "pick": "Iowa State",
           "confidence": 67.10871006785105,
           "result": "Iowa State 38-20 Kansas State",
+          "correct": true
+        },
+        {
+          "gameId": 401869959,
+          "matchup": "Louisiana @ Georgia State",
+          "pick": "Louisiana",
+          "confidence": 63.925811126280195,
+          "result": "Georgia State 38-40 Louisiana",
           "correct": true
         },
         {
@@ -7313,12 +7321,12 @@
           "correct": true
         },
         {
-          "gameId": 401869947,
-          "matchup": "Coastal Carolina @ James Madison",
-          "pick": "James Madison",
-          "confidence": 89.20060553136237,
-          "result": "James Madison 66-10 Coastal Carolina",
-          "correct": true
+          "gameId": 401858317,
+          "matchup": "Virginia @ Virginia Tech",
+          "pick": "Virginia Tech",
+          "confidence": 53.56817436843724,
+          "result": "Virginia Tech 13-37 Virginia",
+          "correct": false
         },
         {
           "gameId": 401869939,
@@ -7337,28 +7345,44 @@
           "correct": false
         },
         {
-          "gameId": 401858317,
-          "matchup": "Virginia @ Virginia Tech",
-          "pick": "Virginia Tech",
-          "confidence": 53.56817436843724,
-          "result": "Virginia Tech 13-37 Virginia",
-          "correct": false
-        },
-        {
-          "gameId": 401862839,
-          "matchup": "Tulane @ South Florida",
-          "pick": "South Florida",
-          "confidence": 71.6113905277226,
-          "result": "South Florida 34-24 Tulane",
+          "gameId": 401864550,
+          "matchup": "UTEP @ Northern Illinois",
+          "pick": "Northern Illinois",
+          "confidence": 67.03411586895183,
+          "result": "Northern Illinois 31-24 UTEP",
           "correct": true
         },
         {
-          "gameId": 401866475,
-          "matchup": "Massachusetts @ Bowling Green",
-          "pick": "Bowling Green",
-          "confidence": 59.63394340603507,
-          "result": "Bowling Green 13-16 Massachusetts",
+          "gameId": 401871062,
+          "matchup": "Jacksonville State @ Delaware",
+          "pick": "Delaware",
+          "confidence": 57.40953599454032,
+          "result": "Delaware 14-28 Jacksonville State",
           "correct": false
+        },
+        {
+          "gameId": 401858312,
+          "matchup": "Duke @ Wake Forest",
+          "pick": "Wake Forest",
+          "confidence": 85.4826447922095,
+          "result": "Wake Forest 31-7 Duke",
+          "correct": true
+        },
+        {
+          "gameId": 401856760,
+          "matchup": "Georgia Tech @ Georgia",
+          "pick": "Georgia",
+          "confidence": 98.8575630999037,
+          "result": "Georgia 63-0 Georgia Tech",
+          "correct": true
+        },
+        {
+          "gameId": 401856876,
+          "matchup": "Cincinnati @ BYU",
+          "pick": "BYU",
+          "confidence": 89.25282243364285,
+          "result": "BYU 42-10 Cincinnati",
+          "correct": true
         },
         {
           "gameId": 401858539,
@@ -7385,43 +7409,19 @@
           "correct": true
         },
         {
-          "gameId": 401856876,
-          "matchup": "Cincinnati @ BYU",
-          "pick": "BYU",
-          "confidence": 89.25282243364285,
-          "result": "BYU 42-10 Cincinnati",
-          "correct": true
-        },
-        {
-          "gameId": 401864550,
-          "matchup": "UTEP @ Northern Illinois",
-          "pick": "Northern Illinois",
-          "confidence": 67.03411586895183,
-          "result": "Northern Illinois 31-24 UTEP",
-          "correct": true
-        },
-        {
-          "gameId": 401871062,
-          "matchup": "Jacksonville State @ Delaware",
-          "pick": "Delaware",
-          "confidence": 57.40953599454032,
-          "result": "Delaware 14-28 Jacksonville State",
+          "gameId": 401866475,
+          "matchup": "Massachusetts @ Bowling Green",
+          "pick": "Bowling Green",
+          "confidence": 59.63394340603507,
+          "result": "Bowling Green 13-16 Massachusetts",
           "correct": false
         },
         {
-          "gameId": 401856760,
-          "matchup": "Georgia Tech @ Georgia",
-          "pick": "Georgia",
-          "confidence": 98.8575630999037,
-          "result": "Georgia 63-0 Georgia Tech",
-          "correct": true
-        },
-        {
-          "gameId": 401858312,
-          "matchup": "Duke @ Wake Forest",
-          "pick": "Wake Forest",
-          "confidence": 85.4826447922095,
-          "result": "Wake Forest 31-7 Duke",
+          "gameId": 401862839,
+          "matchup": "Tulane @ South Florida",
+          "pick": "South Florida",
+          "confidence": 71.6113905277226,
+          "result": "South Florida 34-24 Tulane",
           "correct": true
         },
         {
@@ -7473,19 +7473,19 @@
           "correct": true
         },
         {
-          "gameId": 401858538,
-          "matchup": "Purdue @ Indiana",
-          "pick": "Indiana",
-          "confidence": 94.47625983805598,
-          "result": "Indiana 41-14 Purdue",
-          "correct": true
-        },
-        {
           "gameId": 401856765,
           "matchup": "Tennessee @ Vanderbilt",
           "pick": "Tennessee",
           "confidence": 84.0502745005246,
           "result": "Vanderbilt 12-26 Tennessee",
+          "correct": true
+        },
+        {
+          "gameId": 401858538,
+          "matchup": "Purdue @ Indiana",
+          "pick": "Indiana",
+          "confidence": 94.47625983805598,
+          "result": "Indiana 41-14 Purdue",
           "correct": true
         },
         {
@@ -7633,19 +7633,19 @@
           "correct": true
         },
         {
-          "gameId": 401869534,
-          "matchup": "UCLA @ Indiana",
-          "pick": "Indiana",
-          "confidence": 84.14424535097508,
-          "result": "Indiana 31-21 UCLA",
-          "correct": true
-        },
-        {
           "gameId": 401869532,
           "matchup": "North Texas @ UTSA",
           "pick": "UTSA",
           "confidence": 62.69051822841938,
           "result": "UTSA 39-38 North Texas",
+          "correct": true
+        },
+        {
+          "gameId": 401869534,
+          "matchup": "UCLA @ Indiana",
+          "pick": "Indiana",
+          "confidence": 84.14424535097508,
+          "result": "Indiana 31-21 UCLA",
           "correct": true
         }
       ]
@@ -7669,8 +7669,8 @@
     {
       "columnId": "2026-bowl",
       "label": "Bowl Season",
-      "runningSU": "713-203",
-      "runningATS": "462-440",
+      "runningSU": "715-203",
+      "runningATS": "464-440",
       "games": [
         {
           "gameId": 401874403,
@@ -7783,14 +7783,30 @@
           "confidence": 55.93515971719576,
           "result": "New Mexico 34-20 Liberty",
           "correct": false
+        },
+        {
+          "gameId": 401874415,
+          "matchup": "Wyoming @ Tulane",
+          "pick": "Wyoming",
+          "confidence": 54.40348310439451,
+          "result": "Tulane 26-34 Wyoming",
+          "correct": true
+        },
+        {
+          "gameId": 401874416,
+          "matchup": "San Diego State @ UNLV",
+          "pick": "UNLV",
+          "confidence": 70.62829149211218,
+          "result": "UNLV 47-25 San Diego State",
+          "correct": true
         }
       ]
     },
     {
       "columnId": "2026-cfp-first-round",
       "label": "CFP First Round",
-      "runningSU": "716-204",
-      "runningATS": "464-442",
+      "runningSU": "718-204",
+      "runningATS": "466-442",
       "games": [
         {
           "gameId": 401874295,
