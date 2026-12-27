@@ -1,11 +1,11 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 226,
-  "suWins": 152,
-  "suLosses": 74,
-  "atsWins": 112,
-  "atsLosses": 107,
+  "n": 228,
+  "suWins": 153,
+  "suLosses": 75,
+  "atsWins": 113,
+  "atsLosses": 108,
   "atsPushes": 7,
   "confidenceBuckets": [
     {
@@ -56,12 +56,12 @@
       "bucket": "70-75",
       "min": 70,
       "max": 75,
-      "n": 31,
+      "n": 32,
       "suWins": 23,
-      "suLosses": 8,
-      "suWinPct": 0.7419354838709677,
-      "avgPredictedProb": 72.87911641153971,
-      "actualWinRate": 0.7419354838709677
+      "suLosses": 9,
+      "suWinPct": 0.71875,
+      "avgPredictedProb": 72.90875631536841,
+      "actualWinRate": 0.71875
     },
     {
       "bucket": "75-80",
@@ -78,12 +78,12 @@
       "bucket": "80-85",
       "min": 80,
       "max": 85,
-      "n": 16,
-      "suWins": 13,
+      "n": 17,
+      "suWins": 14,
       "suLosses": 3,
-      "suWinPct": 0.8125,
-      "avgPredictedProb": 82.01519313654401,
-      "actualWinRate": 0.8125
+      "suWinPct": 0.8235294117647058,
+      "avgPredictedProb": 81.9033964307957,
+      "actualWinRate": 0.8235294117647058
     },
     {
       "bucket": "85-90",
@@ -135,26 +135,26 @@
     {
       "key": "NFC North",
       "label": "NFC North",
-      "n": 39,
+      "n": 40,
       "suWins": 33,
-      "suLosses": 6,
-      "suWinPct": 0.8461538461538461,
+      "suLosses": 7,
+      "suWinPct": 0.825,
       "atsWins": 20,
-      "atsLosses": 17,
+      "atsLosses": 18,
       "atsPushes": 2,
-      "atsWinPct": 0.5405405405405406
+      "atsWinPct": 0.5263157894736842
     },
     {
       "key": "AFC North",
       "label": "AFC North",
-      "n": 29,
-      "suWins": 17,
+      "n": 30,
+      "suWins": 18,
       "suLosses": 12,
-      "suWinPct": 0.5862068965517241,
-      "atsWins": 13,
+      "suWinPct": 0.6,
+      "atsWins": 14,
       "atsLosses": 14,
       "atsPushes": 2,
-      "atsWinPct": 0.48148148148148145
+      "atsWinPct": 0.5
     },
     {
       "key": "AFC South",
@@ -221,14 +221,14 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 225,
-      "suWins": 152,
-      "suLosses": 73,
-      "suWinPct": 0.6755555555555556,
-      "atsWins": 112,
-      "atsLosses": 106,
+      "n": 227,
+      "suWins": 153,
+      "suLosses": 74,
+      "suWinPct": 0.6740088105726872,
+      "atsWins": 113,
+      "atsLosses": 107,
       "atsPushes": 7,
-      "atsWinPct": 0.5137614678899083
+      "atsWinPct": 0.5136363636363637
     },
     {
       "key": "underdog",
@@ -247,14 +247,14 @@
     {
       "key": "home",
       "label": "Picked home team",
-      "n": 128,
+      "n": 129,
       "suWins": 85,
-      "suLosses": 43,
-      "suWinPct": 0.6640625,
+      "suLosses": 44,
+      "suWinPct": 0.6589147286821705,
       "atsWins": 62,
-      "atsLosses": 62,
+      "atsLosses": 63,
       "atsPushes": 4,
-      "atsWinPct": 0.5
+      "atsWinPct": 0.496
     },
     {
       "key": "neutral",
@@ -271,14 +271,14 @@
     {
       "key": "away",
       "label": "Picked away team",
-      "n": 89,
-      "suWins": 60,
+      "n": 90,
+      "suWins": 61,
       "suLosses": 29,
-      "suWinPct": 0.6741573033707865,
-      "atsWins": 45,
+      "suWinPct": 0.6777777777777778,
+      "atsWins": 46,
       "atsLosses": 42,
       "atsPushes": 2,
-      "atsWinPct": 0.5172413793103449
+      "atsWinPct": 0.5227272727272727
     }
   ],
   "weekLog": [
@@ -2197,8 +2197,8 @@
     {
       "columnId": "2026-week-w16",
       "label": "Week 16",
-      "runningSU": "152-74",
-      "runningATS": "112-109",
+      "runningSU": "153-75",
+      "runningATS": "113-110",
       "games": [
         {
           "gameId": 3238851496,
@@ -2231,6 +2231,22 @@
           "confidence": 62.17495475436318,
           "result": "Seattle Seahawks 20-13 Los Angeles Rams",
           "correct": true
+        },
+        {
+          "gameId": 1241498580,
+          "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+          "pick": "Cincinnati Bengals",
+          "confidence": 80.11464913882271,
+          "result": "Indianapolis Colts 23-41 Cincinnati Bengals",
+          "correct": true
+        },
+        {
+          "gameId": 2132192406,
+          "matchup": "Washington Commanders @ Minnesota Vikings",
+          "pick": "Minnesota Vikings",
+          "confidence": 73.82759333405771,
+          "result": "Minnesota Vikings 10-17 Washington Commanders",
+          "correct": false
         }
       ]
     }
