@@ -1,12 +1,12 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 237,
-  "suWins": 161,
+  "n": 238,
+  "suWins": 162,
   "suLosses": 76,
   "atsWins": 119,
   "atsLosses": 110,
-  "atsPushes": 8,
+  "atsPushes": 9,
   "confidenceBuckets": [
     {
       "bucket": "50-55",
@@ -56,12 +56,12 @@
       "bucket": "70-75",
       "min": 70,
       "max": 75,
-      "n": 33,
-      "suWins": 24,
+      "n": 34,
+      "suWins": 25,
       "suLosses": 9,
-      "suWinPct": 0.7272727272727273,
-      "avgPredictedProb": 72.94914805845852,
-      "actualWinRate": 0.7272727272727273
+      "suWinPct": 0.7352941176470589,
+      "avgPredictedProb": 72.98343705337254,
+      "actualWinRate": 0.7352941176470589
     },
     {
       "bucket": "75-80",
@@ -135,13 +135,13 @@
     {
       "key": "NFC North",
       "label": "NFC North",
-      "n": 40,
-      "suWins": 33,
+      "n": 41,
+      "suWins": 34,
       "suLosses": 7,
-      "suWinPct": 0.825,
+      "suWinPct": 0.8292682926829268,
       "atsWins": 20,
       "atsLosses": 18,
-      "atsPushes": 2,
+      "atsPushes": 3,
       "atsWinPct": 0.5263157894736842
     },
     {
@@ -221,13 +221,13 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 236,
-      "suWins": 161,
+      "n": 237,
+      "suWins": 162,
       "suLosses": 75,
-      "suWinPct": 0.6822033898305084,
+      "suWinPct": 0.6835443037974683,
       "atsWins": 119,
       "atsLosses": 109,
-      "atsPushes": 8,
+      "atsPushes": 9,
       "atsWinPct": 0.5219298245614035
     },
     {
@@ -247,13 +247,13 @@
     {
       "key": "home",
       "label": "Picked home team",
-      "n": 133,
-      "suWins": 89,
+      "n": 134,
+      "suWins": 90,
       "suLosses": 44,
-      "suWinPct": 0.6691729323308271,
+      "suWinPct": 0.6716417910447762,
       "atsWins": 65,
       "atsLosses": 63,
-      "atsPushes": 5,
+      "atsPushes": 6,
       "atsWinPct": 0.5078125
     },
     {
@@ -2197,7 +2197,7 @@
     {
       "columnId": "2026-week-w16",
       "label": "Week 16",
-      "runningSU": "161-76",
+      "runningSU": "162-76",
       "runningATS": "119-112",
       "games": [
         {
@@ -2318,6 +2318,14 @@
           "pick": "Jacksonville Jaguars",
           "confidence": 64.80810154371223,
           "result": "Dallas Cowboys 24-30 Jacksonville Jaguars",
+          "correct": true
+        },
+        {
+          "gameId": 3037481900,
+          "matchup": "New York Giants @ Detroit Lions",
+          "pick": "Detroit Lions",
+          "confidence": 74.11497388553543,
+          "result": "Detroit Lions 17-10 New York Giants",
           "correct": true
         }
       ]
