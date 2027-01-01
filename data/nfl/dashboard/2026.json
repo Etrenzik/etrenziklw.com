@@ -1,11 +1,11 @@
 {
   "league": "nfl",
   "season": 2026,
-  "n": 238,
-  "suWins": 162,
+  "n": 239,
+  "suWins": 163,
   "suLosses": 76,
   "atsWins": 119,
-  "atsLosses": 110,
+  "atsLosses": 111,
   "atsPushes": 9,
   "confidenceBuckets": [
     {
@@ -78,12 +78,12 @@
       "bucket": "80-85",
       "min": 80,
       "max": 85,
-      "n": 17,
-      "suWins": 14,
+      "n": 18,
+      "suWins": 15,
       "suLosses": 3,
-      "suWinPct": 0.8235294117647058,
-      "avgPredictedProb": 81.9033964307957,
-      "actualWinRate": 0.8235294117647058
+      "suWinPct": 0.8333333333333334,
+      "avgPredictedProb": 81.8490739988412,
+      "actualWinRate": 0.8333333333333334
     },
     {
       "bucket": "85-90",
@@ -147,14 +147,14 @@
     {
       "key": "AFC North",
       "label": "AFC North",
-      "n": 31,
-      "suWins": 19,
+      "n": 32,
+      "suWins": 20,
       "suLosses": 12,
-      "suWinPct": 0.6129032258064516,
+      "suWinPct": 0.625,
       "atsWins": 14,
-      "atsLosses": 14,
+      "atsLosses": 15,
       "atsPushes": 3,
-      "atsWinPct": 0.5
+      "atsWinPct": 0.4827586206896552
     },
     {
       "key": "AFC South",
@@ -221,14 +221,14 @@
     {
       "key": "favorite",
       "label": "Picked the favorite",
-      "n": 237,
-      "suWins": 162,
+      "n": 238,
+      "suWins": 163,
       "suLosses": 75,
-      "suWinPct": 0.6835443037974683,
+      "suWinPct": 0.6848739495798319,
       "atsWins": 119,
-      "atsLosses": 109,
+      "atsLosses": 110,
       "atsPushes": 9,
-      "atsWinPct": 0.5219298245614035
+      "atsWinPct": 0.519650655021834
     },
     {
       "key": "underdog",
@@ -247,14 +247,14 @@
     {
       "key": "home",
       "label": "Picked home team",
-      "n": 134,
-      "suWins": 90,
+      "n": 135,
+      "suWins": 91,
       "suLosses": 44,
-      "suWinPct": 0.6716417910447762,
+      "suWinPct": 0.674074074074074,
       "atsWins": 65,
-      "atsLosses": 63,
+      "atsLosses": 64,
       "atsPushes": 6,
-      "atsWinPct": 0.5078125
+      "atsWinPct": 0.5038759689922481
     },
     {
       "key": "neutral",
@@ -2326,6 +2326,22 @@
           "pick": "Detroit Lions",
           "confidence": 74.11497388553543,
           "result": "Detroit Lions 17-10 New York Giants",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "columnId": "2026-week-w17",
+      "label": "Week 17",
+      "runningSU": "163-76",
+      "runningATS": "119-113",
+      "games": [
+        {
+          "gameId": 230293669,
+          "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+          "pick": "Cincinnati Bengals",
+          "confidence": 80.92559265561479,
+          "result": "Cincinnati Bengals 37-30 Baltimore Ravens",
           "correct": true
         }
       ]
